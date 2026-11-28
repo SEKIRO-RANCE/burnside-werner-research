@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020874752, "job_commit_bytes": 1059155968}
+EXPORTING LocalDiscardAncillaCovariance declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 5052121088, "job_commit_bytes": 5107974144}
+EXPORT_BYTES 113271998
+COMPARATOR_BEGIN LocalDiscardAncillaCovariance limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=364484 COMPARATOR_SECONDS=24.57
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN LocalDiscardAncillaCovariance
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=291716 DEFAULT_KERNEL_SECONDS=12.60
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN LocalDiscardAncillaCovariance
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 273891328, "job_commit_bytes": 284086272}
+NANODA_EXIT 0 NANODA_SECONDS=8.3955723
+STAGE12_BATCH_PASS LocalDiscardAncillaCovariance declarations=2

@@ -1,0 +1,35 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020801024, "job_commit_bytes": 1058947072}
+COMPILING Fam2Bareiss1
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+'WernerStage12.fam2Bareiss_pos_1_0_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_0_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_1_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_1_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_2_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_3_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_1_4_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4711960576, "job_commit_bytes": 4723601408}
+ELAPSED_SECONDS Fam2Bareiss1 53.5495799
+COMPILING Fam2Bareiss0
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+'WernerStage12.fam2Bareiss_pos_0_0_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_0_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_1_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_1_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_2_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_3_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_0_4_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4882595840, "job_commit_bytes": 4894089216}
+ELAPSED_SECONDS Fam2Bareiss0 183.9858709
+COMPILING Fam2Bareiss2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+'WernerStage12.fam2Bareiss_pos_2_0_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_0_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_1_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_1_zero_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_2_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_3_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage12.fam2Bareiss_pos_2_4_constant' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4947795968, "job_commit_bytes": 4959305728}
+ELAPSED_SECONDS Fam2Bareiss2 336.8354119

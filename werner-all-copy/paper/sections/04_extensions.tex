@@ -1,0 +1,142 @@
+\section{Exact extensions of the obstruction}
+\label{sec:extensions}
+
+\subsection{A1, the full unaveraged two-copy family}
+
+Let $L^{(2)}$ be in the span of the four products in
+$\{\Delta,T\}^{\otimes2}$ and $M^{(2)}$ in the span of
+$\{\Delta,\id\}^{\otimes2}$. Both maps act on two local registers.
+The A1 family allows independent real coefficients in the two
+four-term expansions.
+
+\begin{proposition}[Unaveraged tensor maps]\label{prop:a1}
+For $2\le d\le7$ and $-1\le\alpha<-1/d$, suppose that the two A1
+maps are completely positive and that
+$\mathcal C^{(2)}=L^{(2)}\otimes M^{(2)}$ sends the projector of
+$u\otimes u$ to a positive multiple of $\rhoW(d,\alpha)^{\otimes2}$.
+Then the restricted block for $\mathcal C^{(2)}$ has a strictly
+negative quadratic form for a split of $u\otimes u$.
+\end{proposition}
+
+Compress the second output to $e_0\otimes\sum_j e_j$.
+For the four pairs of elementary maps on the second input
+$uu^*$, the compression gives
+\[
+  K=\begin{pmatrix}d^2&d\\d&1\end{pmatrix}
+    =d^2 rr^T,\qquad r=(1,1/d)^T .
+\]
+For example, the pairs $(\Delta,\Delta)$ and $(T,\id)$
+give $dI$ and $F$, producing $d^2$ and $1$ on the spectator
+vector. If the local coefficients are $\ell_{\mu p}$ and
+$m_{\nu q}$, the compressed map on the first copy is
+$d^2(\widetilde L\otimes\widetilde M)$ with coefficients
+$\widetilde\ell_\mu=\sum_p\ell_{\mu p}r_p$ and
+$\widetilde m_\nu=\sum_q m_{\nu q}r_q$. The effective maps are CP
+because each can be implemented by supplying $I/d$ to the second
+input of its original map and compressing the second output
+onto the corresponding normalized spectator vector.
+The expectation of the second Werner state on the unnormalized
+spectator vector is $(d+\alpha)/(d^2+d\alpha)=1/d$.
+Thus the first-copy output is proportional to the same NPT Werner
+state. Theorem~\ref{thm:nogo} gives a negative witness for
+$\widetilde L\otimes\widetilde M$. Tensor its split vectors with $u$
+and its output tests with the spectator vector to obtain the
+two-copy witness with a positive factor $d^2$ in its margin.
+
+Lean checks the spectator-factor identity in \texttt{Stage7A1.lean}.
+The full matrix reduction above uses that identity and
+Theorem~\ref{thm:nogo}. The arithmetic replay verifies the compression
+on all six dimensions, including 240 Gaussian-rational matrix-entry
+comparisons, and recomputes the witness signs. Gaussian-rational
+entries have rational real and imaginary parts. Table~\ref{tab:a1}
+shows representative exact margins.
+\begin{table}[htbp]
+ \centering
+ \caption{Exact A1 two-copy negative quadratic forms for selected NPT
+ parameters. The forms use the unnormalized local map output.}
+ \label{tab:a1}
+ \begin{tabular}{@{}rcc@{}}
+ \toprule
+ $d$ & $\alpha$ & Two-copy margin \\
+ \midrule
+ 3 & $-187/552$ & $-3911947/133225$ \\
+ 4 & $-47/184$ & $-899145/18769$ \\
+ 7 & $-191/1288$ & $-39858859545075/630932897792$ \\
+ \bottomrule
+ \end{tabular}
+\end{table}
+\FloatBarrier
+
+\subsection{A2 and B2, specified perturbations}
+
+In the broader two-copy A2 construction, simultaneous local
+unitaries act on both copies. With fixed covariant local maps, mixed
+Schur--Weyl decomposition groups the Choi certificate by the
+irreducible unitary representations and their multiplicity
+spaces~\cite{grinko2023}. The exact calculation for $d=3,\ldots,7$
+gives largest multiplicity orders $80,90,90,90,90$. In dimension
+seven one largest block comes from a $3656$-dimensional weight space.
+Rational elimination of the raising-operator constraints produces a
+90-dimensional highest-weight block. The checker verifies the reduced
+swap and contraction relations $s^2=I$ and $e^2=de$.
+
+An invertible input transform $G$ accompanied by $G^{-T}$ on the
+opposite side preserves $u_D$ in dimension $D$. The two factors thus
+preserve the target output, and they carry a split and a negative
+witness to the transformed maps. Applying this to A1 gives
+an excluded A2 subfamily. For $G=2I+F_{12}$, with $F_{12}$ swapping
+the two local copies, $G$ commutes with the diagonal unitary action
+and $G^*G=5I+4F_{12}$. The trace of the transformed output varies
+over trace-normalized inputs because $G^*G$ is nonscalar. A CP A1
+map has a fixed trace multiplier, so the exclusion covers additional
+covariant maps.
+
+For the non-paired A2 perturbation take
+\[
+ \beta=-\frac{(d-1)\alpha}{1+\alpha},\qquad
+ \mathcal P=\Ad_{F_{12}},\qquad \Ad_G(X)=GXG^*.
+\]
+The two maps are
+\begin{align*}
+ L_\epsilon&=(\Delta-T)^{\otimes2}\circ(\id+\epsilon\mathcal P),\\
+ M_\epsilon&=(\Delta+\beta\id)^{\otimes2}\circ(\id-\epsilon\mathcal P),
+ &0<\epsilon\le(1+d\beta)^{-2}.
+\end{align*}
+For B2 take $\lambda=3/5$, $\beta=-\alpha(d-\lambda)/(\lambda+\alpha)$
+and $\mathcal U=\Ad_{\operatorname{diag}(-1,1,\ldots,1)}$. The single-copy
+maps are
+\begin{align*}
+ L_\epsilon&=(\Delta-\lambda T)\circ(\id+\epsilon\mathcal U),\\
+ M_\epsilon&=(\Delta+\beta\id)\circ(\id-\epsilon\mathcal U),
+ &0<\epsilon\le(1+d\beta)^{-1}.
+\end{align*}
+Both parameter ranges use $d=3,\ldots,7$ and
+$-1/2\le\alpha<-1/d$. The involutions are self-transpose as
+superoperators in matrix-unit coordinates. Consequently the two
+factors $\id+\epsilon\mathcal P$ and $\id-\epsilon\mathcal P$,
+or their B2 counterparts, cancel to the positive multiplier
+$1-\epsilon^2$ in the fixed-target equation. The caps follow by
+comparing the smallest and largest Choi eigenvalues of the
+unperturbed second map. The B2 perturbation changes the Choi
+spectrum beyond unitary input conjugation.
+
+For each family the checker contracts a fixed block witness
+with four variants of the two local operations. The resulting
+margin has the form $c_0(\beta)+\epsilon c_1(\beta)
++\epsilon^2 c_2(\beta)$. It checks the Bernstein coefficients
+first over the allowed $\epsilon$ interval and then, after
+clearing positive denominators, over the full $\beta$ interval.
+The strict signs exclude every point in these parameter ranges.
+At $d=7$ and $\alpha=-191/1288$ the A2 cap is $1203409/83156161$,
+with first coefficient $-102696525/1203409$. The B2 cap at the
+same point is $2909/45693$, and its three coefficients are
+\[
+ -\frac{6090508469}{15251537920},\qquad
+ -\frac{97747214175551}{232296174059520},\qquad
+ -\frac{45273044740608881}{99509147637202944}.
+\]
+The supplied \texttt{verify\_break\_d7.py} checks these signs with
+exact rational arithmetic. The A2 and B2 interval statements
+have this arithmetic evidence and the displayed matrix
+argument. The Lean no-go theorem quantifies over the original
+one-copy family.

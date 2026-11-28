@@ -1,0 +1,55 @@
+\section{Formal Verification and Reproduction}\label{sec:artifacts}
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}l Y Y@{}}
+\toprule
+\((d,k)\) & Sufficient endpoint \(\alpha_0\) or local result & Verification and premises\\
+\midrule
+\(d\ge2,\ 1\) & \(-1/2\) & \Ltag\ Unconditional trace-rank bound\\
+\(d\ge3,\ 2,3\) & \(-1/2\) & Public low-copy inputs~\cite{fu2026,tomar2026}\\
+\(d\ge3,\ k\ge4\) & \(-k/[dk-(d-2)K_k]\) and \(-k/[d(k-3)+6]\) & \Etag\ One- to three-copy inputs. First value is tight for the qutrit single-site relaxation\\
+\(d\ge3,\ k\ge4\) & \(-k/[d(k-3)+6]\) & \Ltag\ \LeanUniversalStatus\\
+\((3,4)\) & Global \(-0.497911432857\ldots\) & \Ctag\ Public four-copy margin\\
+\((3,4)\) & Local nonnegativity at \(\alpha=-1/2\) & \Etag\ Exact Hessian at \(X_b\) and rank-two geometry\\
+\((3,5)\) & \(-235/498\) & \Ctag\ Public five-copy margin\\
+\((3,6)\) & \(\LeanKsixBound\) & \Ltag\ Premise is \LeanKsixScope\\
+\((3,6)\) & \(-207473/500000\) & \Etag\ Three-copy qutrit input, with grouped auxiliary effects\\
+\((3,6)\) & \(-25939/62500\) & \Etag\ Grouped rows with one- to three-copy inputs\\
+\((3,6)\) & \(-441358/10^6,\ -446457/10^6\) & \Ctag\ Grouped rows with four-copy, or four- and five-copy, inputs\\
+\((3,6)\) & \(-11645729816671/26388279066624\) & \Ltag\ \Ctag\ Single-site rows with transferred inputs\\
+\((3,7)\) & \(-6846938472929/17592186044416\) & \Ltag\ One- to three-copy inputs\\
+\((3,7)\) & \(-1855147117983/4398046511104\) & \Ctag\ Single-site rows with transferred inputs\\
+\bottomrule
+\end{tabularx}
+\caption{Result comparison by dimension and copy number. An endpoint certifies the interval \([\alpha_0,1]\) by \cref{lem:interval}. The complete finite comparison grid is in \cref{app:grid}.}
+\label{tab:summary}
+\end{table}
+
+The Lean entry point \texttt{IsUndistillable} quantifies over complex coefficient matrices on the base-\(d\) tensor indices, uses matrix rank directly, and evaluates the partial-trace quadratic form. The proof sources use Lean~4.36.0 and Mathlib, the Lean mathematics library. The verified lifting covers the complement and identity product decompositions, conjugated contractions and their rank bound, orthogonal sector projections, and exact finite row identities. The unconditional one-copy theorem gives the required trace-rank inequality even for the combined-register dimensions. The higher-copy formal declarations state their remaining low-copy hypotheses explicitly. \LeanUniversalStatus. \LeanRootStatus. The exact qutrit single-site optimum and asymptotic constant follow from the two-sided relaxation argument in \cref{thm:uniform}. \Cref{tab:summary} lists the physical implications and their premises.
+
+The signature export specifies the target declarations independently of the solution export. The Lean Comparator replays the proof terms under the Lean kernel and checks the expected types in a network-isolated Linux process. The replay accepted \LeanDeclarationCount{} declarations. The axiom audit identifies only \texttt{propext} (propositional extensionality), \texttt{Classical.choice} (classical choice), and \texttt{Quot.sound} (quotient soundness). The two-file replay invocation and the pinned proof sources are given in \cref{tab:artifacts}. The checker implementation is publicly available. \href{https://github.com/leanprover/comparator}{Lean Comparator source}.
+
+The exact arithmetic replay checks coefficients against the target polynomial without evaluation at floating-point sample points. The general finite grid checks 826 coefficient differences in 48 cases, and the earlier grouped replay checks 69 polynomial identities. The complex contraction audit checks 72 factorizations and rejects all 72 controls with the wrong conjugation. The Hessian replay checks all \(110\) tangent products and the complementary factorization independently of the previous numerical search. Python's \texttt{fractions.Fraction} provides rational arithmetic. The sharp relaxation proof uses symbolic polynomial arithmetic and exact Bernstein conversions. The kernel proof of the rational endpoint uses the power-series recurrence and summation by parts.
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{40mm} Y@{}}
+\toprule
+Result & Artifact path relative to \texttt{werner\_k4}\\
+\midrule
+Four-copy public margin & \path{stage4/master/outputs/stage1-replay.txt}\\
+Five-copy public margin & \path{stage4/master/outputs/stage3-five-replay.txt}\\
+Grouped certificate data & \path{stage3/track_b/outputs/selected_certificates.json}\\
+Grouped qutrit-input verifier & \path{stage5/master/verify_grouped_endpoints.py}\\
+Finite grid and baseline audit & \path{stage4/general/outputs/lean_export_certificates.json}, \path{stage4/general/outputs/verified_baselines.json}\\
+Uniform symbolic verification & \path{stage4/master/scripts/verify_qutrit_sequence.py}\\
+Four-copy local calculation & \path{stage4/formal/scripts/certify_k4_hessian_exact.py}, \path{stage4/formal/outputs/hessian_k4_exact.json}\\
+Five-copy profiles and replay & \path{stage4/general/outputs/nonlinear_k5.json}, \path{stage4/master/outputs/nonlinear-replay.txt}\\
+Lean verification entry points & \path{stage5/lean/Challenge.lean}, \path{stage5/lean/Solution.lean}, \path{stage5/master/}\\
+Complete Windows replay and SHA-256 checks & \path{scripts/reproduce_all.ps1}, \path{ARTIFACT_MANIFEST.json}\\
+\bottomrule
+\end{tabularx}
+\caption{Reproduction inputs and verification receipts. The source bundle includes the build entry point \texttt{build\_pdf.ps1}.}
+\label{tab:artifacts}
+\end{table}

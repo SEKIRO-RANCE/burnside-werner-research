@@ -1,0 +1,22 @@
+{
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "challenge_module": "Expected",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "WernerStage7Audit.npt_state",
+    "WernerStage7Audit.appendix_a",
+    "WernerStage7Audit.exact_annihilation",
+    "WernerStage7Audit.choi_sandwich",
+    "WernerStage7Audit.image_all_copies",
+    "WernerStage7Audit.restricted_block_all_copies",
+    "WernerStage7Audit.copies_psd",
+    "WernerStage7Audit.scalar_block_cauchy_schwarz",
+    "WernerStage7Audit.product_filter_population_split",
+    "WernerStage7Audit.branch_coherence_all_copies",
+    "WernerStage7Audit.main_a"
+  ]
+}

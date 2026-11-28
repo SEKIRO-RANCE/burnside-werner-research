@@ -1,0 +1,14 @@
+{
+  "theorem_names": [
+    "WernerStage7Master.negative_q_to_seed",
+    "WernerStage7Master.fidelity_bound_implies_undistillability",
+    "WernerStage7Master.two_to_seven_no_go"
+  ],
+  "challenge_module": "Stage7ClosureExpected",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Stage7ClosureSolution"
+}

@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020784640, "job_commit_bytes": 1059110912}
+EXPORTING CStarCompress declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4852699136, "job_commit_bytes": 4907659264}
+EXPORT_BYTES 214941381
+COMPARATOR_BEGIN CStarCompress limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=610276 COMPARATOR_SECONDS=47.63
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN CStarCompress
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=441588 DEFAULT_KERNEL_SECONDS=27.26
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN CStarCompress
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 536244224, "job_commit_bytes": 546119680}
+NANODA_EXIT 0 NANODA_SECONDS=23.9610519
+STAGE12_BATCH_PASS CStarCompress declarations=2

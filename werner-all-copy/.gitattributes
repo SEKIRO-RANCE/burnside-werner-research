@@ -1,0 +1,2 @@
+# Preserve the bytes listed in SHA256SUMS.txt on every platform.
+* -text

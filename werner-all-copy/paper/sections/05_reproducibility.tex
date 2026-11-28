@@ -1,0 +1,58 @@
+\section{Audit and reproducibility}
+
+The release pins Lean~4.36.0 and Mathlib, the Lean mathematics
+library, through Lake's dependency manifest~\cite{lean2021,mathlib436}.
+\texttt{Challenge.lean} defines the trust root, including the finite
+matrices and the quantified statements. The published source audit
+compiles each release module in dependency order and checks
+\texttt{\#print axioms} reports. The core declarations depend only on
+\texttt{propext} (propositional extensionality),
+\texttt{Classical.choice} (classical choice) and
+\texttt{Quot.sound} (quotient soundness). The proof sources contain
+zero \texttt{sorry} placeholders.
+
+Comparator compares theorem types and checks the exported declarations
+with the Lean kernel in a read-only, network-isolated Linux sandbox.
+Table~\ref{tab:audit} reports the Stage~7 verification records. The
+14-declaration total covers Main A and the supplementary replay.
+The master closure replays separately named statements for the seed,
+the implication and the low-dimensional theorem. A distinct helper
+replay includes the A1 spectator factorization.
+\begin{table}[htbp]
+ \centering
+ \caption{Stage~7 isolated kernel replays. Times measure the kernel
+ phase. The release includes the original receipts and configurations.}
+ \label{tab:audit}
+ \begin{tabularx}{\linewidth}{@{}lrrX@{}}
+ \toprule
+ Suite & Declarations & Seconds & Coverage\\
+ \midrule
+ Main A & 11 & 648.42 & State, certificate, tensor powers, and fidelity\\
+ Supplement & 3 & 439.41 & Implication, Main B, and low-dimensional no-go\\
+ Master closure & 3 & 680.34 & Named seed, implication, and covariant obstruction\\
+ \bottomrule
+ \end{tabularx}
+\end{table}
+
+The Python replays cover the rational low-dimensional certificates and
+eight exact two- and three-copy spot checks of the eight-dimensional
+state. The latter evaluate real rational joint filters, a finite
+branch sum and a zero branch directly on $\rho^{\otimes k}$.
+Each also evaluates the singlet expectation by partial transposition.
+The separate historical numerical regression uses twelve
+double-precision complex effect cases on two and three copies.
+The universal results use the kernel proofs in Sections~2 and~3.
+
+The source, replay scripts and receipts are available in the
+\href{\releaseurl}{artifact repository}. From the \path{werner-all-copy/} directory, the entry points are
+\path{scripts/verify.ps1} on Windows PowerShell and
+\path{scripts/verify.sh} on Linux. They run the exact arithmetic and
+build the Lean sources using pinned dependencies. Comparator replay
+uses the exported declarations and the configurations in
+\path{lean/comparator/}.
+
+\paragraph{Acknowledgements.}
+We thank Islam Faisal for the explicit eight-dimensional state, the
+certificate in Appendix A, and the all-copy mathematical proof
+in arXiv:2611.34921v1. We also thank the developers of Lean, Mathlib,
+and Comparator for the verification infrastructure.

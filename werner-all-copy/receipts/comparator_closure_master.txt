@@ -1,0 +1,26 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020862464, "job_commit_bytes": 1059229696}
+COMPILING Stage7ClosureExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4578893824, "job_commit_bytes": 4591128576}
+COMPILING Stage7ClosureSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+'WernerStage7Master.negative_q_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.fidelity_bound_implies_undistillability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.two_to_seven_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4581031936, "job_commit_bytes": 4593008640}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020829696, "job_commit_bytes": 1059180544}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12234752, "job_commit_bytes": 24100864}
+EXPORTING Stage7ClosureExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4964700160, "job_commit_bytes": 5019979776}
+EXPORTING Stage7ClosureSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4963708928, "job_commit_bytes": 5018595328}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=688616 LINUX_COMPARATOR_SECONDS=680.34
+MASTER_STAGE7_COMPARATOR_PASS declarations=3 seconds=799.019

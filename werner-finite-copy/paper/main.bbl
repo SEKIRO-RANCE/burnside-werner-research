@@ -1,0 +1,103 @@
+\begin{thebibliography}{14}
+\providecommand{\natexlab}[1]{#1}
+\providecommand{\url}[1]{\texttt{#1}}
+\expandafter\ifx\csname urlstyle\endcsname\relax
+  \providecommand{\doi}[1]{doi: #1}\else
+  \providecommand{\doi}{doi: \begingroup \urlstyle{rm}\Url}\fi
+
+\bibitem[Bharti et~al.(2026)Bharti, Gajjala, and Haug]{bharti2026}
+Kishor Bharti, Rishikesh Gajjala, and Tobias Haug.
+\newblock Two-copy nondistillability of {Werner} states: sharp partial-trace
+  inequalities and finite-copy extensions, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.24479v1}.
+\newblock arXiv:2607.24479v1.
+
+\bibitem[Clarisse(2006)]{clarisse2006}
+Lieven Clarisse.
+\newblock The distillability problem revisited.
+\newblock \emph{Quantum Information and Computation}, 6\penalty0 (6):\penalty0
+  539--560, 2006.
+\newblock URL \url{https://arxiv.org/abs/quant-ph/0510035}.
+
+\bibitem[Costa~Rico(2025)]{costarico2025}
+Pablo Costa~Rico.
+\newblock New partial trace inequalities and distillability of {Werner} states.
+\newblock \emph{Letters in Mathematical Physics}, 115:\penalty0 47, 2025.
+\newblock \doi{10.1007/s11005-025-01935-y}.
+
+\bibitem[DiVincenzo et~al.(2000)DiVincenzo, Shor, Smolin, Terhal, and
+  Thapliyal]{divincenzo2000}
+David~P. DiVincenzo, Peter~W. Shor, John~A. Smolin, Barbara~M. Terhal, and
+  Ashish~V. Thapliyal.
+\newblock Evidence for bound entangled states with negative partial transpose.
+\newblock \emph{Physical Review A}, 61:\penalty0 062312, 2000.
+\newblock \doi{10.1103/PhysRevA.61.062312}.
+
+\bibitem[D{\"u}r et~al.(2000)D{\"u}r, Cirac, Lewenstein, and Bru{\ss}]{dur2000}
+W.~D{\"u}r, J.~I. Cirac, M.~Lewenstein, and D.~Bru{\ss}.
+\newblock Distillability and partial transposition in bipartite systems.
+\newblock \emph{Physical Review A}, 61:\penalty0 062313, 2000.
+\newblock \doi{10.1103/PhysRevA.61.062313}.
+
+\bibitem[Faisal(2026)]{faisal2026}
+Islam Faisal.
+\newblock Bound entanglement with negative partial transpose exists, 2026.
+\newblock URL \url{https://arxiv.org/abs/2611.34921v1}.
+\newblock Initial preprint, arXiv:2611.34921v1.
+
+\bibitem[Fraser et~al.(2026)Fraser, Huber, Pozsgay, and Vona]{fraser2026}
+Thomas~C. Fraser, Felix Huber, Bal{\'a}zs Pozsgay, and Istv{\'a}n Vona.
+\newblock On the two-copy distillability of {Werner} states and a new partial
+  trace inequality, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.24309v1}.
+\newblock arXiv:2607.24309v1.
+
+\bibitem[Fu et~al.(2026)Fu, Gao, and Park]{fu2026}
+Jinshi Fu, Li~Gao, and Sang-Jun Park.
+\newblock A solution to 2-copy distillability of {Werner} states, 2026.
+\newblock URL \url{https://arxiv.org/abs/2607.21367v3}.
+\newblock arXiv:2607.21367v3.
+
+\bibitem[Pankowski et~al.(2010)Pankowski, Piani, Horodecki, and
+  Horodecki]{pankowski2010}
+{\L}ukasz Pankowski, Marco Piani, Micha{\l} Horodecki, and Pawe{\l} Horodecki.
+\newblock A few steps more towards {NPT} bound entanglement.
+\newblock \emph{IEEE Transactions on Information Theory}, 56:\penalty0
+  4085--4100, 2010.
+\newblock \doi{10.1109/TIT.2010.2050810}.
+
+\bibitem[Qi et~al.(2024)Qi, Gupur, Wu, and Guo]{qi2024}
+Si-Yuan Qi, Geni Gupur, Yu-Chun Wu, and Guo-Ping Guo.
+\newblock Nonpositive-transpose entanglement and bound entanglement: From
+  distillability sets to inequalities and multivariable insights.
+\newblock \emph{Physical Review A}, 110:\penalty0 012406, 2024.
+\newblock \doi{10.1103/PhysRevA.110.012406}.
+
+\bibitem[Song and Chen(2026)]{song2026}
+Zhiwei Song and Lin Chen.
+\newblock A partial-trace matrix inequality and {Werner}-state distillability,
+  2026.
+\newblock URL \url{https://arxiv.org/abs/2607.23416v1}.
+\newblock arXiv:2607.23416v1.
+
+\bibitem[Tomar(2026{\natexlab{a}})]{tomar2026}
+Tejasvi~Singh Tomar.
+\newblock Undistillability of {Werner} states from three, four and five copies,
+  2026{\natexlab{a}}.
+\newblock URL \url{https://hexagonmath.org/2611.00464v1}.
+\newblock Hexagon:2611.00464v1.
+
+\bibitem[Tomar(2026{\natexlab{b}})]{tomarartifacts2026}
+Tejasvi~Singh Tomar.
+\newblock {werner-copies} certificate repository, 2026{\natexlab{b}}.
+\newblock URL \url{https://github.com/tejasvi/werner-copies/tree/v5}.
+\newblock Repository release v5.
+
+\bibitem[Tomar(2026{\natexlab{c}})]{tomarequality2026}
+Tejasvi~Singh Tomar.
+\newblock Equality cases and every-copy results for the {Werner} endpoint
+  inequality, 2026{\natexlab{c}}.
+\newblock URL \url{https://hexagonmath.org/2611.00466v1}.
+\newblock Hexagon:2611.00466v1.
+
+\end{thebibliography}

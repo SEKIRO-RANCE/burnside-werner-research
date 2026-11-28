@@ -1,0 +1,73 @@
+\section{State and principal results}
+
+A bipartite Werner state is a normalized linear combination of the
+identity $I$ and the swap $F\ket{i,j}=\ket{j,i}$. We use the
+parameterization for $d\ge2$~\cite{werner1989}
+\begin{equation}
+  \rhoW(d,\alpha)=\frac{I+\alpha F}{d^2+d\alpha},\qquad -1\le\alpha\le 1 .
+  \label{eq:werner}
+\end{equation}
+Partial transpose, denoted by $\Gamma$, transposes the second party's
+matrix indices in the computational basis. If
+$u=\sum_{i=0}^{d-1}\ket{i,i}$, then $F^\Gamma=uu^*$ and
+$u^*u=d$. The state in \eqref{eq:werner} consequently has negative partial
+transpose (NPT) exactly when $\alpha<-1/d$. The rank-two distillability
+criterion tests the partially transposed tensor powers on vectors of
+Schmidt rank at most two, meaning vectors that are sums of at most two
+product vectors~\cite{horodecki1998,dur2000}.
+
+Faisal's Theorem~1 supplies the state $\rho=\rhoW(8,-3/23)$ and a
+certificate valid for all copy counts~\cite{faisal2026}. Our Lean~4
+formalization checks the state and the fidelity argument and derives the
+rank-two criterion by an explicit finite purification construction.
+To our knowledge, this is the first end-to-end unconditional Lean~4
+formalization of Faisal's result checked by Comparator, the tool that
+compares declaration statements and replays proofs in an isolated Lean
+kernel. The low-dimensional theorems in Sections~\ref{sec:nogo}
+and~\ref{sec:extensions} are separate contributions concerning the
+scope of the local-map certificate.
+
+\begin{theorem}[Eight dimensions, Faisal]\label{thm:main-a}
+The matrix $\rho=(23I-3F)/1448$ is a state, and $\rho^\Gamma u=-u/1448$.
+Let $k\ge 1$ and let $A_i,B_i$ be finitely many complex maps from
+$k$ local eight-dimensional registers to a qubit. If the sum of
+product Kraus branches
+\[
+  \tau=\sum_i(A_i\otimes B_i)\rho^{\otimes k}(A_i\otimes B_i)^*
+\]
+has positive trace, then
+\[
+  \frac{\langle\Bell|\tau|\Bell\rangle}{\tr\tau}
+    \le f_*=\frac{1+\sqrt{2}}4,\qquad
+  \ket{\Bell}=\frac{\ket{00}+\ket{11}}{\sqrt{2}}.
+\]
+\end{theorem}
+
+Each branch is a matrix congruence, so it preserves positive
+semidefiniteness. The sum covers every finite-dimensional separable
+operation with a two-qubit output, including each successful operation
+implemented by local operations and classical communication.
+The Lean statement \texttt{MainA} is the fidelity inequality, with
+the state and NPT witness checked as separate declarations.
+
+The release also uses the partial-trace form
+\begin{equation}
+ Q_{d,k}(\alpha;X)=
+ \sum_{S\subseteq\{1,\ldots,k\}}\alpha^{|S|}
+     \|\tr_S X\|_{\mathrm F}^2 .
+ \label{eq:q}
+\end{equation}
+Here $\tr_S$ contracts the row and column indices on the sites in $S$,
+and $\|\cdot\|_{\mathrm F}$ is the Frobenius norm, the square root of the
+sum of squared entry magnitudes.
+
+\begin{theorem}[Rank-two undistillability]\label{thm:main-b}
+For every integer $k\ge 1$ and complex $8^k\times 8^k$ matrix $X$ of
+rank at most two, $Q_{8,k}(-3/23;X)\ge 0$.
+\end{theorem}
+
+This is \texttt{MainB} in the release. In the product basis the coefficient
+matrix $X$ vectorizes to a vector of Schmidt rank $\rank X$.
+Thus the negative eigenvalue in Theorem~\ref{thm:main-a} certifies
+entanglement, and Theorem~\ref{thm:main-b} certifies undistillability for
+every copy count by the rank-two criterion.

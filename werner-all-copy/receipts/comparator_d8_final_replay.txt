@@ -1,0 +1,9 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020284928, "job_commit_bytes": 1058918400}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12234752, "job_commit_bytes": 23953408}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=678932 LINUX_COMPARATOR_SECONDS=628.52
+STAGE7_LEAN_D8_COMPARATOR_PASS declarations=11 elapsed_seconds=633.5386201

@@ -1,0 +1,33 @@
+\section{Classical exponents and reductions for the remaining cases}
+\label{sec:classical}
+
+\begin{theorem}
+\label{thm:classical}
+For every finite \(r\) and \(n\in\{1,2,3,4,6\}\), \(B(r,n)\) is finite. At rank two its orders in this exponent order are \(1,4,27,4096,2^{28}3^{25}\).
+\end{theorem}
+
+\begin{theorem}
+\label{thm:frontier}
+An exponent belongs to \(\{1,2,3,4,6\}\) exactly when it is divisible by none of \(5,7,8,9,12\) and by no prime at least \(11\).
+If \(B(r,n)\) is infinite and \(5,7,8\) all fail to divide \(n\), then \(9\mid n\), \(12\mid n\), or \(p\mid n\) for a prime \(p\ge11\). For \(0<n\le8\), infinitude is possible only for \(n\in\{5,7,8\}\).
+\end{theorem}
+
+The arithmetic proof bounds the valuations at two and three by two and one. The other prime factors are excluded, so \(n\mid12\), and the remaining divisor \(12\) is excluded directly. Natural marked surjections propagate infinitude from a smaller rank and a divisor exponent to the larger parameters.
+
+Write \(B_L(r,n)\) for the quotient imposing the \(n\)-th power relations for all free words of length at most \(L\).
+
+\begin{theorem}
+\label{thm:termination}
+For \(n\in\{5,7,8\}\), \(B(r,n)\) is finite exactly when, at some positive \(L\) at or above any prescribed lower bound, \(\gamma_{c+1}(B_L(r,n))=1\) for some \(c>0\).
+\end{theorem}
+
+\subsection{An arithmetic criterion at exponent five}
+
+Let \(G=B_7(2,5)\) and write \(G^{(i)}\) for the \(i\)-th derived subgroup, obtained by taking the commutator subgroup \(i\) times. The finite fourth derived quotient has order \(5^{34}m\) in the archived analysis. Here \(m\) is the positive factor coprime to five. For a prime \(q\ne5\), let \(d_q\) be the multiplicative order of \(q\) modulo five and write \(v_q(m)\) for its valuation in \(m\).
+
+\begin{theorem}[Arithmetic implication]
+\label{thm:arithmetic}
+Let \(m>1\) be coprime to five. Assume \(125d_q\mid v_q(m)\) at every prime \(q\mid m\). Assume \(625d_q\mid v_q(m)\) at each \(q\in\{2,3,7,11\}\) dividing \(m\), and \(625\mid v_{31}(m)\) if \(31\mid m\). Then \(m\ge 41^{125}\).
+\end{theorem}
+
+At a prime divisor of \(m\) the valuation is positive. For \(q\ge41\), the first divisibility alone gives \(q^{v_q(m)}\ge41^{125}\). For \(q<41\) outside the special cases \(2,11,31\), \(q^{d_q}\ge41\) by the small-prime split. For \(2,11,31\) the strengthened divisibilities give the bound. Application to the actual \(m\) uses archived coverage of the relevant absolute \(125\)-dimensional components. This coverage and the arithmetic implication have separate entries in Tables~\ref{tab:main-audit} and~\ref{tab:archive}.

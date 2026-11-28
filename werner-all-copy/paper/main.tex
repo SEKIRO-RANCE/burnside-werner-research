@@ -1,0 +1,65 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs,tabularx}
+\usepackage{placeins}
+\usepackage{microtype}
+\usepackage[hidelinks]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\DeclareMathOperator{\tr}{Tr}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Ad}{Ad}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\rhoW}{\rho_{\mathrm W}}
+\newcommand{\Bell}{\Phi^+}
+\newcommand{\preprinttitle}{Machine-Checked Formalization of All-Copy 8D NPT Bound Entanglement and Exact No-Go Obstructions for Dimensions 2--7}
+% Supply publication metadata here and mirror it in CITATION.cff.
+\newcommand{\releaseauthor}{Xinchen Yang}
+\newcommand{\releaseaffiliation}{Wuhan University of Technology}
+\newcommand{\releaseemail}{skywalker20060728@163.com}
+\newcommand{\releaseurl}{https://github.com/SEKIRO-RANCE/burnside-werner-research/tree/main/werner-all-copy}
+\hypersetup{
+  pdftitle={\preprinttitle},
+  pdfauthor={\releaseauthor},
+  pdfsubject={Quantum information theory and formal verification},
+  pdfkeywords={Werner states, bound entanglement, Lean 4, quant-ph}
+}
+\title{\preprinttitle}
+\author{\releaseauthor\\\small\releaseaffiliation\\\small\texttt{\releaseemail}}
+\date{27 November 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Islam Faisal proved that the eight-dimensional Werner state
+$(23I-3F)/1448$, with $F$ the swap operator, has negative partial transpose
+(NPT) and is bound entangled. We formalize this result in Lean~4. For any
+positive number of copies and any finite sum of product Kraus branches
+with positive output trace, the normalized two-qubit Bell fidelity is at
+most $(1+\sqrt{2})/4$. We also check the rank-two undistillability
+criterion by proving the local filter, finite twirl, and purification
+steps that connect it to the fidelity bound. The proof uses the three
+standard Lean axioms and passes isolated kernel replay with Comparator.
+For the original covariant map construction in dimensions $2$ through
+$7$, we prove that complete positivity and an NPT output force a
+strictly negative one-copy block quadratic form. A spectator
+compression extends the obstruction to the full unaveraged two-copy
+tensor-map family. We give exact rational certificates for specified
+extensions of these maps, including a two-copy swap perturbation and a
+single-copy noncovariant perturbation.
+\end{abstract}
+
+\input{sections/01_results}
+\input{sections/02_formalization}
+\input{sections/03_no_go}
+\input{sections/04_extensions}
+\input{sections/05_reproducibility}
+\clearpage
+\input{references}
+\end{document}

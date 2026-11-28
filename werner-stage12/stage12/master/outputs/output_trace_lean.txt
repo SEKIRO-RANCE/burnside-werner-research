@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020772352, "job_commit_bytes": 1058869248}
+EXPORTING OutputTraceCones declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4217503744, "job_commit_bytes": 4257755136}
+EXPORT_BYTES 60979356
+COMPARATOR_BEGIN OutputTraceCones limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=235728 COMPARATOR_SECONDS=11.43
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN OutputTraceCones
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=190472 DEFAULT_KERNEL_SECONDS=6.72
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN OutputTraceCones
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 138227712, "job_commit_bytes": 148381696}
+NANODA_EXIT 0 NANODA_SECONDS=3.6876155
+STAGE12_BATCH_PASS OutputTraceCones declarations=2

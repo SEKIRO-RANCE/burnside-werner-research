@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020280832, "job_commit_bytes": 1058959360}
+EXPORTING OrbitRecovery declarations=3
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4891893760, "job_commit_bytes": 4947107840}
+EXPORT_BYTES 236574715
+COMPARATOR_BEGIN OrbitRecovery limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=634688 COMPARATOR_SECONDS=53.98
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN OrbitRecovery
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=460228 DEFAULT_KERNEL_SECONDS=34.96
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN OrbitRecovery
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 536186880, "job_commit_bytes": 546287616}
+NANODA_EXIT 0 NANODA_SECONDS=19.8718496
+STAGE12_BATCH_PASS OrbitRecovery declarations=3

@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020260352, "job_commit_bytes": 1058988032}
+EXPORTING BareissBlock declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4810432512, "job_commit_bytes": 4866633728}
+EXPORT_BYTES 104255681
+COMPARATOR_BEGIN BareissBlock limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=340984 COMPARATOR_SECONDS=18.48
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN BareissBlock
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=274104 DEFAULT_KERNEL_SECONDS=14.94
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN BareissBlock
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 137723904, "job_commit_bytes": 147935232}
+NANODA_EXIT 0 NANODA_SECONDS=7.6564382
+STAGE12_BATCH_PASS BareissBlock declarations=2

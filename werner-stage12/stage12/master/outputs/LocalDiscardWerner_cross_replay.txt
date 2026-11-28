@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020313600, "job_commit_bytes": 1058971648}
+EXPORTING LocalDiscardWerner declarations=1
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 5141856256, "job_commit_bytes": 5197516800}
+EXPORT_BYTES 254846673
+COMPARATOR_BEGIN LocalDiscardWerner limit_bytes=8589934592
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=666020 COMPARATOR_SECONDS=71.98
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN LocalDiscardWerner
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=552640 DEFAULT_KERNEL_SECONDS=51.83
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN LocalDiscardWerner
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 670445568, "job_commit_bytes": 680656896}
+NANODA_EXIT 0 NANODA_SECONDS=31.4324566
+STAGE12_BATCH_PASS LocalDiscardWerner declarations=1

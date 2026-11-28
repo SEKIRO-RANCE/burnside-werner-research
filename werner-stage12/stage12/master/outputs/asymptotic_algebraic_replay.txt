@@ -1,0 +1,7 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 2147483647
+ALGEBRAIC_CONES_PASS kind=0 cumulative_pivots=35
+ALGEBRAIC_CONES_PASS kind=1 cumulative_pivots=67
+ALGEBRAIC_CONES_PASS kind=2 cumulative_pivots=102
+ALGEBRAIC_ATTAINMENT_PASS blocks=21 pivots=102 precision=17 u=v^3 irreducible=true
+AUDIT_REPLAY_PASS elapsed_seconds=45.422 gpu_used=false
+WINDOWS_JOB_PEAK {"process_commit_bytes": 58138624, "job_commit_bytes": 67649536}

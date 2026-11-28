@@ -1,0 +1,16 @@
+\section{Introduction and related work}
+\label{sec:intro}
+
+Burnside asked in 1902 whether a finitely generated torsion group, in which every element has finite order, must be finite~\cite{burnside1902}. The bounded-exponent question fixes a common law \(x^n=1\). Every \(r\)-generator group satisfying this law is an image of the free Burnside group \(B(r,n)\). Determining its order requires both a bound for this universal group and a model attaining the bound.
+
+Levi and van der Waerden established the cubic order formula~\cite{levi1933}. Sanov proved local finiteness in exponent four, meaning that every finitely generated subgroup is finite~\cite{sanov1940}. Tobin computed the rank-two order, and Wright established the sharp class bound~\cite{tobin1982,wright1961}. Hall proved local finiteness in exponent six, for which Hall and Higman's work supplies an order formula~\cite{hall1957,hall1958,hallhigman1956}. Vaughan-Lee treats these exponents systematically~\cite{vaughanlee1993}, and Havas et al.\ investigate presentations in rank two and exponent six~\cite{havas1999}.
+
+For \(n=1,2,3\) we compute the order at every finite rank, including zero. The cubic proof matches a bound from marked commutators with a coordinate model over the field of three elements. At \(n=4\), a rank induction proves general finiteness. Seven checked word identities bound three central factors at rank two, and a permutation model attains the bound and witnesses class five. At \(n=6\), a reverse kernel inclusion yields the marked diagonal model. Exact free subgroup ranks make the order computation uniform in the rank. The classical finiteness theorem and the unresolved exponent criteria are assembled in Section~\ref{sec:classical}.
+
+\subsection{Related formalizations}
+
+Piterman and Vendramin compute \(B(2,3)\) and \(B(2,4)\) in GAP, a computer algebra system, using finite presentations from sampled power relators and checking the power laws on the resulting groups~\cite{pitermanvendramin}. Havas et al.\ give a power-conjugate presentation of \(B(2,6)\), specifying powers and conjugation of its generators~\cite{havas1999}. Our Lean development checks the passage from the universal power laws to the models, and includes the arbitrary-rank cubic formula and the class-five witness.
+
+The Lean 4 kernel checks terms produced by its elaborator~\cite{lean4}. Mathlib supplies group presentations, lower central series and finite-group theory~\cite{mathlib}. It includes orbit counting and transfer results. \emph{Formal Conjectures} states the negative answer to the universally quantified bounded Burnside question with a proof placeholder~\cite{formalconjectures}. The \emph{PeriodicGroups} library uses certified word reductions in a formalization of an infinite finitely presented periodic group~\cite{periodicgroups}.
+
+Coq's Mathematical Components library proves solvability of finite groups of order \(p^a q^b\) in \lean{Burnside_p_a_q_b}. Its finite-group theory underlies the machine-checked odd order theorem~\cite{mathcomp,gonthier2013}. Isabelle's Archive of Formal Proofs supplies free groups, while Isabelle's algebra library proves the orbit-counting lemma~\cite{afpfree,isabelleaction}. The comparison of exact orders is limited to these sources, the surveyed library revisions and their public code indexes.

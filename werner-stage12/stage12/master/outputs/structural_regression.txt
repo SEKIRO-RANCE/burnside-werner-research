@@ -1,0 +1,15 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 2147483647
+G2_NONPRODUCT_PASS branches=4 edge_sectors=8 product_rank=4 bell_fidelity_k1_k2=1
+G2_WERNER_OUTSIDE_PASS alpha=-51/100 recurrence_rounds=16 fidelity_lower=63151349/100000000
+D3_RANK_STRATUM_PASS source_rank=5 branch_columns=15 correction_nonzero=true
+D3_RANK_STRATUM_PASS source_rank=6 branch_columns=18 correction_nonzero=true
+D3_RANK_STRATUM_PASS source_rank=7 branch_columns=21 correction_nonzero=true
+D3_RANK_STRATUM_PASS source_rank=8 branch_columns=24 correction_nonzero=true
+D3_RANK_STRATUM_PASS source_rank=9 branch_columns=27 correction_nonzero=true
+ANCILLA_PROJECTION_PASS d=3 alpha=-1/76 nonproduct_minor=1/12 marginal_min=73/681
+ANCILLA_PROJECTION_PASS d=4 alpha=-1/134 nonproduct_minor=1/16 marginal_min=13/214
+ANCILLA_PROJECTION_PASS d=5 alpha=-1/208 nonproduct_minor=1/20 marginal_min=203/5195
+ANCILLA_PROJECTION_PASS d=6 alpha=-1/298 nonproduct_minor=1/24 marginal_min=146/5361
+ANCILLA_PROJECTION_PASS d=7 alpha=-1/404 nonproduct_minor=1/28 marginal_min=397/19789
+STAGE12_STRUCTURAL_PASS elapsed_ns=3506200 gpu_used=false
+WINDOWS_JOB_PEAK {"process_commit_bytes": 9932800, "job_commit_bytes": 18108416}

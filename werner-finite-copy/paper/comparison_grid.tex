@@ -1,0 +1,89 @@
+\section{Full Finite-Copy Comparison Grid}\label[appendix]{app:grid}
+
+This appendix reports positive endpoint magnitudes \(t=-\alpha_0\). Larger magnitudes give stronger sufficient intervals. Decimal values are rounded for presentation. The exact comparisons use rational certificates or isolating endpoints, as recorded in \cref{tab:artifacts}.
+
+For each cell of \cref{tab:public-grid}, the public reference is the strongest explicit bound in the audited inventory. The four- and five-copy entries come from Tomar's qutrit or all-dimension results. The six-copy entries and the seven-copy entries at \(d\ge4\) use the optimized inequalities of Tomar's Section~9. For \(d=3\) and \(k\ge7\), the explicit bound of Dür et al.\ is \((1+1/(4^k-2^k))/3\). The \(k\ge9\) entries at higher dimensions use the largest applicable certified magnitude from the inventory, including \(56/(25k)\) and the dimension-dependent bound of Dür et al.~\cite{dur2000,tomar2026}.
+
+For \(k\ge4\), the polynomials defining the dimension-independent magnitudes of Qi et al.\ and Bharti et al.\ are bounded above by \(1-2kt+2t^k\). Indeed, the singleton term is \(-2kt\), and the only positive nonconstant term allowed by the formulas is \(2t^k\) in the even-copy bound of Bharti et al. At \(t=1/k\) this upper bound is negative, so the unique positive roots are smaller than \(1/k\)~\cite[Thm.~IV.2]{qi2024}\cite[Eqs.~(85)--(86)]{bharti2026}. Tomar's magnitudes exceed \(1/k\) throughout the displayed grid.
+
+\Cref{tab:singleton-grid} reports the exact arithmetic certificate's rational endpoint in each of the forty sampled cells. For all remaining cells the table gives the explicit universal rational bound in \eqref{eq:uniform}. For each sampled cell, the replay also gives a feasible profile with negative objective at the deeper end of its rational isolator. At \(d=4\), \(k=7,8\), the single-site certificate improves on the audited public magnitude. For the qutrit cells with \(k\ge7\), it improves on the explicit bound of Dür et al. The grouped qutrit result at \(k=6\) and the conditional low-copy transfers are compared separately in \cref{tab:summary,tab:conditional-grid}.
+
+\paragraph{An upper obstruction in every dimension.}
+For \(u=d/2-1\), the nonnegative profile \(p_0=1\), \(p_1=1/(3u)\), \(p_j=0\) for \(j\ge2\) gives \(L_{m,q}=1+(q-mu)/(3u)\ge0\) for all \(m\le3\). Its objective is \(1-kx/(3u)\). Thus the greatest magnitude certified by this single-site relaxation is at most \(1/d+3u/(dk)\). Together with \eqref{eq:uniform}, this places its gap below the PPT endpoint at order \(1/k\) for each fixed dimension.
+
+\paragraph{An exact characterization of the sampled relaxation thresholds.}
+For \(k=4\) in dimensions \(d\ge4\), put \(u=d/2-1\) and \(D=u^3+3u^2-3u+3\). The active profile has
+\[
+ (p_0,\dots,p_4)=
+ \left(1,\frac{u^3+3u^2-3u+1}{uD},
+ \frac{u^2+3u-2}{uD},\frac{u+3}{uD},0\right).
+\]
+At the relevant root \(x\) of \(1-4p_1x+6p_2x^2-4p_3x^3\), the relaxation certifies \(t=(1+x)/d\). The root isolators are \((3/5,5/8)\) for \(d=4\), \((21/25,15/16)\) for \(d=5\), and \((u/2,u/2+1/(3u))\) for \(d\ge6\). The symbolic certificate evaluates the dual multipliers supported on rows \((m,q)=(3,0),(1,2),(2,2)\) and sectors \(0,4\). It checks the identity and signs on these intervals by rational polynomial arithmetic.
+
+For \(k=5,\dots,8\) and any \(d\ge3\), the following finite description gives the relaxation threshold. The row \((m,q)=(1,j-1)\) has negative coefficient \(-u/\binom{k}{j}\) at \(e_j\) and no term of higher index. It recursively bounds \(e_j\) above, so \(e_0=0\) implies \(e_j=0\) for all \(j\). At \(e_0=1\), the same recursion makes the normalized feasible set compact. For each choice of \(k\) active or sector rows whose matrix is invertible together with \(e_0=1\), take the vector obtained by solving those equalities. Discard infeasible vectors. Every vertex occurs and its entries are ratios of determinants. For each remaining vertex \(e\), take the first boundary of a negative interval of \(\sum_{j=0}^k(-x)^je_j\) in \([0,u]\), or take \(u\) if no such interval occurs. If the minimum of these boundaries is \(r\), the relaxation endpoint is \(\alpha=-(1+r)/d\). A linear objective attains its minimum at a vertex. Continuity then certifies the interval on the near side of that first boundary.
+
+To see that a negative feasible objective obstructs every deeper point in the grid, retain each sector hit independently with probability \(a=(1+x')/(1+x)\) when moving from \(x'\) to \(x\ge x'\). The expected factor at a former hit is \(1-a-a x=-x'\), giving the same objective as before thinning. A miss effect pulls back to \(aM_d+(1-a)I\). An active effect pulls back to \(a(I+d\alpha_mP_d)+(1-a)I\). On expansion, a row with \(s\le m\) remaining active factors uses \(\alpha_m\). It decomposes into shallower active rows and identity factors because \(u_s\ge u_m\) for the input sequence used here. Thus the weight constraints remain feasible after thinning. The exact coefficient replay checks these pullbacks for the sampled row families.
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+\(k\) & \(d=3\) & \(d=4\) & \(d=5\) & \(d=6\) & \(d=8\) & \(d=10\) & \(d=20\)\\
+\midrule
+4 & 0.497900 & 0.493750 & 0.493750 & 0.493750 & 0.493750 & 0.493750 & 0.493750\\
+5 & 0.470000 & 0.450000 & 0.450000 & 0.450000 & 0.450000 & 0.450000 & 0.450000\\
+6 & 0.368683 & 0.368683 & 0.368683 & 0.368683 & 0.368683 & 0.368683 & 0.368683\\
+7 & 0.333354 & 0.318076 & 0.318076 & 0.318076 & 0.318076 & 0.318076 & 0.318076\\
+8 & 0.333338 & 0.275000 & 0.275000 & 0.275000 & 0.275000 & 0.275000 & 0.275000\\
+9 & 0.333335 & 0.250066 & 0.248889 & 0.248889 & 0.248889 & 0.248889 & 0.248889\\
+10 & 0.333334 & 0.250026 & 0.224000 & 0.224000 & 0.224000 & 0.224000 & 0.224000\\
+12 & 0.333333 & 0.250004 & 0.200049 & 0.186667 & 0.186667 & 0.186667 & 0.186667\\
+16 & 0.333333 & 0.250000 & 0.200003 & 0.166688 & 0.140000 & 0.140000 & 0.140000\\
+20 & 0.333333 & 0.250000 & 0.200000 & 0.166669 & 0.125038 & 0.112000 & 0.112000\\
+\bottomrule
+\end{tabular}
+\caption{Strongest explicit public endpoint magnitudes in the audited inventory. Algebraic endpoints use the lower end of the exact magnitude isolator.}
+\label{tab:public-grid}
+\end{table}
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabular}{@{}rrrrrrrr@{}}
+\toprule
+\(k\) & \(d=3\) & \(d=4\) & \(d=5\) & \(d=6\) & \(d=8\) & \(d=10\) & \(d=20\)\\
+\midrule
+4 & 0.444587 & 0.401457 & 0.369406 & 0.346622 & 0.318891 & 0.303435 & 0.275461\\
+5 & 0.416929 & 0.359486 & 0.320571 & 0.294202 & 0.261844 & 0.242561 & 0.194996\\
+6 & 0.400306 & 0.337531 & 0.299355 & 0.271251 & 0.236063 & 0.215250 & 0.167207\\
+7 & 0.389203 & 0.322272 & 0.281794 & 0.255064 & 0.218879 & 0.197059 & 0.149807\\
+8 & 0.381261 & 0.311739 & 0.269526 & 0.241782 & 0.206260 & 0.184005 & 0.137659\\
+9 & 0.375297 & \textit{0.300000} & \textit{0.250000} & \textit{0.214286} & \textit{0.166667} & \textit{0.136364} & \textit{0.071429}\\
+10 & 0.370653 & \textit{0.294118} & \textit{0.243902} & \textit{0.208333} & \textit{0.161290} & \textit{0.131579} & \textit{0.068493}\\
+12 & 0.363890 & \textit{0.285714} & \textit{0.235294} & \textit{0.200000} & \textit{0.153846} & \textit{0.125000} & \textit{0.064516}\\
+16 & 0.355763 & \textit{0.275862} & \textit{0.225352} & \textit{0.190476} & \textit{0.145455} & \textit{0.117647} & \textit{0.060150}\\
+20 & 0.351050 & \textit{0.270270} & \textit{0.219780} & \textit{0.185185} & \textit{0.140845} & \textit{0.113636} & \textit{0.057803}\\
+\bottomrule
+\end{tabular}
+\caption{\Etag\ Single-site endpoint magnitudes with one- to three-copy inputs. Italic cells display the universal rational formula of \eqref{eq:uniform}.}
+\label{tab:singleton-grid}
+\end{table}
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabular}{@{}rll@{}}
+\toprule
+\(k\) & Single-site endpoint magnitude & Grouped endpoint magnitudes\\
+\midrule
+6 & 0.441322 & 0.441358, 0.446457\\
+7 & 0.421812 & \textemdash\\
+8 & 0.408276 & \textemdash\\
+9 & 0.398334 & \textemdash\\
+10 & 0.390722 & \textemdash\\
+12 & 0.379833 & \textemdash\\
+16 & 0.367042 & \textemdash\\
+20 & 0.359771 & \textemdash\\
+\bottomrule
+\end{tabular}
+\caption{\Ctag\ Dimension-three finite-copy endpoints using the extra four- and five-copy inputs specified in \cref{prop:transfer}. A dash denotes a cell without a grouped result in this table.}
+\label{tab:conditional-grid}
+\end{table}

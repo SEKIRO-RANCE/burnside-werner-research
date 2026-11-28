@@ -1,0 +1,14 @@
+{
+  "challenge_module": "SupplementExpected",
+  "theorem_names": [
+    "WernerStage7SupplementAudit.main_a_implies_main_b",
+    "WernerStage7SupplementAudit.main_b",
+    "WernerStage7SupplementAudit.lower_no_go"
+  ],
+  "solution_module": "SupplementSolution",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ]
+}

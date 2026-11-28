@@ -1,0 +1,19 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+A1 d=2 alpha=-51/100: exact two-copy margin -30992/2401
+A1 d=3 alpha=-51/100: exact two-copy margin -243771/2401
+A1 d=3 alpha=-1/2: exact two-copy margin -95
+A1 d=3 alpha=-187/552: exact two-copy margin -3911947/133225
+A1 d=4 alpha=-51/100: exact two-copy margin -807237/2401
+A1 d=4 alpha=-1/2: exact two-copy margin -315
+A1 d=4 alpha=-47/184: exact two-copy margin -899145/18769
+A1 d=5 alpha=-51/100: exact two-copy margin -1890290/2401
+A1 d=5 alpha=-1/2: exact two-copy margin -738
+A1 d=5 alpha=-189/920: exact two-copy margin -34891010/534361
+A1 d=6 alpha=-51/100: exact two-copy margin -3661830/2401
+A1 d=6 alpha=-1/2: exact two-copy margin -1430
+A1 d=6 alpha=-95/552: exact two-copy margin -16438870/208849
+A1 d=7 alpha=-51/100: exact two-copy margin -2872828205379/1258815488
+A1 d=7 alpha=-1/2: exact two-copy margin -1121604003/524288
+A1 d=7 alpha=-191/1288: exact two-copy margin -39858859545075/630932897792
+Stage 6 interval signs, Gaussian-rational A1 contraction, B2 exact intervals, and boundary regression passed.
+WINDOWS_JOB_PEAK {"process_commit_bytes": 13266944, "job_commit_bytes": 23150592}

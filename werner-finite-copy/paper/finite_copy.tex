@@ -1,0 +1,173 @@
+\section{Finite-Copy Thresholds}\label{sec:bounds}
+\subsection{Single-site thresholds}
+
+\begin{theorem}[A uniform finite-copy bound and a sharp relaxation threshold]\label{thm:uniform}
+\Etag\ For every \(k\ge4\), let \(K_k\) be the unique root in \((3,243/80)\) of
+\begin{equation}\label{eq:root}
+ 3(1-K_k/k)^k+12-4K_k=0.
+\end{equation}
+For every \(d\ge3\), each of the following is a sufficient condition for \(k\)-copy undistillability:
+\begin{equation}\label{eq:uniform}
+ \alpha\ge-\frac{k}{dk-(d-2)K_k},
+ \qquad
+ \alpha\ge-\frac{k}{d(k-3)+6}.
+\end{equation}
+Both intervals extend strictly below \(-1/d\). For \(d=3\) the first endpoint is optimal among bounds obtained from the nonnegative sector weights and the rows \eqref{eq:row} with \(m\le3\) at \(\alpha_m=-1/2\). The positive magnitude of that optimal endpoint is
+\[
+ \frac{1}{3}+\frac{K_\infty}{9k}+o(k^{-1}),
+ \qquad K_\infty=3+\frac34 e^{-K_\infty}.
+\]
+\end{theorem}
+
+\begin{proof}
+Write \(u=d/2-1\), \(c=1+1/u=d/(d-2)\), and use the coordinates
+\[
+ b_q=\sum_{j=0}^q\binom qj p_j,\qquad s_q=b_q/c^q,\qquad
+ D^m s_q=\sum_{i=0}^m(-1)^i\binom mi s_{q+i}.
+\]
+Here \(D\) is the forward difference with sign \(Ds_q=s_q-s_{q+1}\). Binomial expansion gives \(D^m s_q=c^{-q}(1+u)^{-m}L_{m,q}\), which is nonnegative for \(m=1,2,3\) and \(m+q\le k\). In fact the shift \(Ep_j=p_{j+1}\) gives \(b_q=(1+E)^qp_0\) and \(1-(1+E)/c=(1-uE)/(1+u)\). For \(x=-(1+d\alpha)\), binomial inversion in \eqref{eq:sector-objective} gives
+\begin{equation}\label{eq:rescaling}
+ Q_{d,k}(\alpha;X)=(1+x)^k\sum_{j=0}^k(-1)^ja_js_j,\qquad
+ a_j=\binom kj (K/k)^j,\qquad K=\frac{kcx}{1+x}.
+\end{equation}
+For \(d=3\) consider
+\[
+ p_j^\star=\frac{2^j+4(1-j)(-1)^j}{5},\qquad
+ (s_0^\star,s_1^\star,s_2^\star,\dots,s_k^\star)
+ =(1,7/15,1/5,\dots,1/5).
+\]
+The values \(p_j^\star\) are nonnegative by inspection for \(j\le3\), by the sign of the second term for odd \(j\), and by \(2^j\ge4(j-1)\) for even \(j\ge4\). The transformed values follow from the binomial theorem and have nonnegative differences of orders one through three. Substitution gives \(\sum_j(-1)^ja_js_j^\star=[3(1-K/k)^k+12-4K]/15\). This expression is strictly decreasing on \([0,k]\). At \(K=3\) it is positive. At \(K=243/80\) it is negative because \((1-3/k)^k\le e^{-3}<1/20\). The last bound follows by summing the exponential series through degree eight. Thus the unique root exists and \(p^\star\) excludes every \(K\in(K_k,k]\) in the relaxation.
+
+For the opposite inequality, set \(K=K_k\), \(\lambda=2-K/3\), \(\mu=K/3-1\), and \(P_2(s)=9s_2-6s_1+s_0\). Subtract \(\lambda D^3s_0+\mu P_2(s)\) from the normalized objective in \eqref{eq:rescaling}. Its remaining coefficients at \(s_0,s_1\) are zero. Their total sum is also zero since \((1-K/k)^k=4\mu\) by \eqref{eq:root} and \(P_2(s)=4\) at the constant sequence \(s_j=1\). Hence the remainder is \(\sum_{j=2}^{k-1}\nu_j Ds_j\) with
+\begin{equation}\label{eq:nu}
+ \nu_2=a_2-2K+3,\qquad
+ \nu_j=-\sum_{i=j+1}^k(-1)^ia_i\quad (j\ge3).
+\end{equation}
+In particular \(v=\nu_2\) and \(w=-\nu_3\) satisfy \(w=a_3-a_2+7K/3-5\). The tail \(a_i\) for \(i\ge4\) is decreasing, since \(a_{i+1}/a_i=K(1-i/k)/(i+1)\). Thus \(w\ge0\).
+
+For \(k\ge5\) write \(B=2a_4-a_5-2w=\nu_4+\nu_5\), with \(\nu_5=0\) when \(k=5\). The four expressions \(v,2v-w,B,B-w+v\) are positive. To verify their signs for \(k\ge6\), substitute
+\(a_j=K^j\prod_{i=0}^{j-1}(1-iR)/j!\), where \(R=1/k\), on the box \([3,243/80]\times[0,1/6]\). The respective minimum Bernstein coefficients are
+\begin{equation}\label{eq:coeff-minima}
+ \frac34,\quad\frac{143479}{204800},\quad
+ \frac{4971585197}{52428800000},\quad
+ \frac{1366849197}{52428800000}.
+\end{equation}
+For clarity, a Bernstein coefficient is the coefficient in the basis \(\binom nj z^j(1-z)^{n-j}\) at fixed degree \(n\). The numbers follow by affine rescaling the box to \([0,1]^2\) and replacing each power \(z^i\) by the sum of these basis elements for \(j\ge i\) with weights \(\binom ji/\binom ni\). This basis is nonnegative and sums to one on the unit interval. At \(k=5\), the same substitution in one variable on \([3,3+\tfrac34(1-3/5)^5]\) gives the minima
+\[
+ \frac35,\quad \frac{480724697352}{762939453125},\quad
+ \frac{72987963880176521751}{931322574615478515625},\quad
+ \frac{98133563827686287376}{931322574615478515625}.
+\]
+The smaller interval contains the root by \eqref{eq:root}. At \(k=4\), use \([3,3+\tfrac34(1-3/4)^4]\) to obtain \(v-w\ge997223397/17179869184>0\).
+
+For \(k\ge5\), subtract \(\gamma D^3s_2\) with \(\gamma=\max\{0,w-v\}\). The terms at indices two and three of the remainder become
+\[
+ (v-w+\gamma)Ds_2+(w-2\gamma)D^2s_2,
+\]
+with nonnegative coefficients. At indices four and five the odd coefficient is nonpositive by the alternating-tail bound, and the sum \(B-\gamma\) is nonnegative. At \(k=5\) this sum is the coefficient at index four. For each even \(j\ge6\) with \(j+1\le k-1\),
+\[
+ 0\le-\nu_{j+1}\le a_{j+2},\qquad
+ \nu_j+\nu_{j+1}=a_{j+1}+2\nu_{j+1}\ge0,
+\]
+since \(a_{j+2}/a_{j+1}\le K/(j+2)<1/2\). A pair with this sign pattern is a nonnegative combination of \(Ds_j\) and \(D^2s_j\). A terminal even index has a positive coefficient by \eqref{eq:nu}. At \(k=4\), use \((v-w)Ds_2+wD^2s_2\). This proves that the normalized objective is nonnegative at the root whenever \(P_2(s)\ge0\).
+
+For \(d=3\), \(P_2(s)=p_2\). For general \(d\ge3\), put \(z=3/c\ge1\) and use
+\[
+ P_2(s)=(z-1)^2p_0+2z(z-1)p_1+z^2 p_2\ge0.
+\]
+Consequently the same proof applies for all \(d\ge3\). Solving \eqref{eq:rescaling} for \(\alpha\) at \(K=K_k\) gives the first formula in \eqref{eq:uniform}. The interval extension follows from \cref{lem:interval}, as does the rational formula because \(K_k>3\). The denominators in \eqref{eq:uniform} are positive, with \(k>K_k>3\), and each is smaller than \(dk\).
+
+Finally, \((1-K/k)^k\) converges uniformly to \(e^{-K}\) on \([3,243/80]\). Any subsequential limit of \(K_k\) solves the limiting equation, whose strictly monotone left-hand side gives a unique root. Expanding \(k/(3k-K_k)\) gives the asserted asymptotic.
+\end{proof}
+
+\Ltag\ \LeanUniversalStatus.
+
+The rational endpoint also admits a direct proof through summation by parts. At \(K=3\), set \(y=3/k\) and write \(B(z)=(1-yz)^k/(1-z)^3=\sum_{j\ge0}b'_jz^j\). Differentiation gives \((1-z)(1-yz)B'=3(1-y)zB\), so \(b'_0=1\), \(b'_1=0\), and, for \(n\ge1\),
+\[
+ (n+1)b'_{n+1}=(1+y)n b'_n+\bigl[3-(n+2)y\bigr]b'_{n-1}.
+\]
+Both coefficients on the right are nonnegative through \(n=k-2\). The coefficients \(b'_j\) are therefore nonnegative through \(j=k-1\). To evaluate the objective, subtract \((1-z)^3\sum_{j=0}^{k-3}b'_jz^j\) from its coefficient polynomial \((1-yz)^k\), then subtract \(b'_{k-2}z^{k-2}(1-z)^2\). The remainder is supported at degrees \(k-1,k\). Its value and derivative at \(z=1\) determine the two remaining weights, which gives the identity
+\[
+ \sum_{j=0}^k(-1)^ja_js_j
+ =\sum_{j=0}^{k-3}b'_jD^3s_j+b'_{k-2}D^2s_{k-2}
+   +k(1-y)^{k-1}Ds_{k-1}+(1-y)^ks_k .
+\]
+All terms are nonnegative by the single-site rows and \(s_k\ge0\). This proof concerns the rational endpoint and uses neither the algebraic root nor any Bernstein sign check.
+
+\subsection{Grouped qutrit registers}\label{sec:grouped}
+
+Combining \(r\) qutrit sites into one register gives dimension \(3^r\) and \(3^rP_{3^r}=\bigotimes_{i=1}^r(3P_3)\) after reordering. To transport an \(m\)-copy endpoint to unequal active dimensions, embed each register by a coordinate isometry \(J_i\) into the same dimension \(D\ge3\). On the coefficient matrix \(Y\), the tensor isometry \(J=\bigotimes_iJ_i\) preserves rank under \(Y\mapsto JYJ^*\). Tracing a subset of the embedded factors gives \(J_{S^c}(\Tr_S Y)J_{S^c}^*\) because each traced index outside the original coordinate range contributes zero. Each Frobenius norm in \eqref{eq:objective} is unchanged. This justifies using published dimension-uniform inputs on grouped tuples.
+
+For a system of six qutrits, put \(a_j'=\binom6j^{-1}\sum_{|S|=j}\norm{\Tr_S X}^2\). A polynomial \(f(z)\) represents the form \(\sum_j[z^j]f(z)a_j'\), where \([z^j]\) extracts the coefficient. A tuple of active groups of sizes \(r_i\) at endpoint \(-t_m\) gives factors \(1-t_m z^{r_i}\), one per group. An auxiliary group of size \(r\) contributes \(1-z^r/3^r\) for \(I-P_{3^r}\), or \(1+z^r\) for \(I+3^rP_{3^r}\). The grouped products represent the placement averages because a monomial of degree \(j\) represents a partial trace over \(j\) sites. Their forms are nonnegative by \cref{lem:product-frame,lem:compression} and coordinate embedding.
+
+\begin{proposition}[Six-copy grouped bound]\label[proposition]{prop:grouped}
+\Etag\ The one-, two-, and three-copy endpoints imply that six qutrit copies are undistillable for \(\alpha\ge-25939/62500\).
+\end{proposition}
+\begin{proof}
+For \(t=25939/62500\), use the six polynomials
+\begin{align*}
+ (z/3)^2(1-z/3)^4,\quad &1-z^6/2,\quad (1-z^3/2)^2,\\
+ (1-z/2)^3(1-z/3)(1+z^2),\quad &(1-z/2)^3(1-z/3)^3,\quad
+ (1-z/2)(1-z^2/2)(1-z^3/2).
+\end{align*}
+The first is the averaged quadratic form of a two-hit sector. The others are placement averages of valid grouped forms as just shown. The coefficients of \((1-tz)^6\) are the coefficients of their nonnegative rational linear combination from \cref{tab:grouped-coeff} plus the positive constant
+\[
+ \delta=\frac{22690912899378666892195419}{16952864825725555419921875000000}.
+\]
+This identity is checked by expanding the seven coefficients and clearing rational denominators. Therefore \(Q_{3,6}(-t;X)\ge\delta\norm{X}^2\) at rank at most two. \Cref{lem:interval} extends the endpoint.
+\end{proof}
+
+\begin{table}[tbp]
+\centering\small
+\begin{tabular}{@{}crr@{}}
+\toprule
+Polynomial in display order & Numerator & Denominator\\
+\midrule
+1 & 534083573731660768262031651 & 8679866790771484375000000000\\
+2 & 25897923611957648002858482671 & 271245837211608886718750000000000\\
+3 & 1020345731328978880587189 & 3471946716308593750000000000\\
+4 & 51257285089883331623304921 & 4339933395385742187500000000\\
+5 & 4284798582173939392311339417 & 4339933395385742187500000000\\
+6 & 1090960153132338328925769 & 2169966697692871093750000000\\
+\bottomrule
+\end{tabular}
+\caption{Exact multipliers in the six-copy grouped certificate at \(t=25939/62500\).}
+\label{tab:grouped-coeff}
+\end{table}
+
+A restriction to qutrit dimensions for all multi-copy active inputs yields a different row family. In that restricted six-copy relaxation the sector vector
+\[
+ (1,16107/4106,0,6340/2053,3300/2053,0,0)
+\]
+satisfies all 198 active rows and gives objective \(-320819758487356507/313262939453125000000\) at \(t=25939/62500\). The same exact replay finds negative feasible objectives in the corresponding 206- and 209-row conditional models. The stronger grouped certification therefore uses a row family with genuine higher-dimensional multi-copy active inputs.
+
+\begin{proposition}[Six-copy bound from the qutrit three-copy endpoint]\label[proposition]{prop:grouped3}
+\Etag\ The three-copy qutrit endpoint alone suffices to prove six-copy qutrit undistillability for \(\alpha\ge-207473/500000\).
+\end{proposition}
+\begin{proof}
+Use the averaged three-qutrit form with three singleton \(M_3\) factors, the same active form with one singleton \(M_3\) factor and an \(I+9P_9\) auxiliary pair, and a one-copy active form on a combined four-site register with two singleton \(M_3\) factors. The active form in the third row is nonnegative by the unconditional one-copy trace-rank estimate. The first two rows use the given three-copy qutrit endpoint. Each auxiliary effect is separable by \cref{lem:product-frame}. Thus the three rows give nonnegative forms by \cref{lem:compression}. The respective polynomial descriptions are
+\[
+ (1-z/2)^3(1-z/3)^3,\qquad
+ (1-z/2)^3(1-z/3)(1+z^2),\qquad
+ (1-z^4/2)(1-z/3)^2 .
+\]
+The verifier in \cref{tab:artifacts} uses rational row weights and nonnegative sector remainders. At \(t=207473/500000\) it checks the identity with sector coefficients \((1-3t)^h\) for each hit count \(0\le h\le6\), and checks their placement averages for all \(64\) actual hit sets. The same script verifies a second rational decomposition at \(t=206770143/500000000\) using one-copy groups of sizes three and five and a three-qutrit row. The first decomposition gives the stated bound by \cref{lem:interval}.
+\end{proof}
+
+\subsection{Transfers from public certificate margins}
+\begin{proposition}[Qutrit margin transfers]\label[proposition]{prop:transfer}
+\Ctag\ The positive normalized margins of Tomar's published four- and five-copy certificates imply qutrit endpoints \(\alpha_4^\ast=-0.497911432857\ldots\) and \(\alpha_5^\ast=-235/498\), respectively. Additional active rows with these or the original public inputs give the conditional endpoints in \cref{tab:summary}.
+\end{proposition}
+\begin{proof}
+At the public endpoint \(\alpha_0<0\), the certificate implies \(Q_{3,k}(\alpha_0;X)\ge m\norm{X}^2\) for rank at most two, with strictly positive rational margin \(m\). The four-copy margin is \(2(\nu-\eta)\), where \(\nu\) is the public trace slack and \(\eta\) is the rational residual bound. Exact recomputation from the five residual arrays gives \(m=0.000022961628112899793730\ldots\) at \(\alpha_0=-4979/10000\). For five copies the public trace slack and residual bound allow \(m=1/250\) at \(\alpha_0=-47/100\)~\cite{tomar2026,tomarartifacts2026}.
+
+Put \(\alpha^\ast=\alpha_0/(1-m)\), \(s=-1-3\alpha^\ast\), \(r=-1-3\alpha_0\), and \(\ell=(1+s)/(1+r)\). For each \(j\) the spectral remainder is \(b_j=(-s)^j-\ell(-r)^j+\ell-1\). One has \(b_0=b_1=0\). For \(j=2,3,4\), the factors after division by \((s-r)(1+s)\) are respectively \(1\), \(1-s-r\), and \(1-s-r+s^2+sr+r^2\). These are nonnegative because \(0\le r\le s\le1/2\). At the five-copy endpoint the \(j=5\) remainder is \(510518686049507/157561625720000000>0\) by direct rational substitution. Since \(\ell(1-m)=1\), the target form equals \(\ell[Q_{3,k}(\alpha_0;X)-m\norm{X}^2]+\sum_jb_je_j\). Each term is nonnegative. In particular the exact definition \((-4979/10000)/(1-m)\) gives the displayed four-copy number, and \((-47/100)/(1-1/250)=-235/498\).
+
+The six-copy targets \(-441358/10^6\) and \(-446457/10^6\) are verified by the grouped coefficient identity used in \cref{prop:grouped}. The former adds the four-copy input \(-497911/10^6\) and the latter uses the original public four- and five-copy endpoints. The conditional single-site targets in \cref{app:grid} add \(-497911/10^6\) and \(-235/498\) as explicit inputs to \eqref{eq:row}. Their rational coefficients are checked against each of the target sector coefficients. The respective six- and seven-copy single-site instances certify
+\[
+ \alpha\ge-\frac{11645729816671}{26388279066624},
+ \qquad
+ \alpha\ge-\frac{1855147117983}{4398046511104}.
+\]
+All these statements about physical matrices use the input inequalities advertised by their rows.
+\end{proof}

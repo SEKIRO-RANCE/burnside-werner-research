@@ -1,0 +1,9 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 4294967296
+NEAR_PRODUCT_INDEPENDENT_PASS d=4 sufficient_defect=1/1000
+NEAR_PRODUCT_INDEPENDENT_PASS d=5 sufficient_defect=1/1000
+NEAR_PRODUCT_INDEPENDENT_PASS d=6 sufficient_defect=1/1000
+NEAR_PRODUCT_INDEPENDENT_PASS d=7 sufficient_defect=1/1000
+LOW_DIM_EXACT_PASS a2_swap=20/143 a2_pt_min=20/1001 qutrit_strata=5 nonproduct_and_sector_pins=true
+G3_ARCHIVE_REVIEW trials=136 past_certain_cutoff=30 past_lower_cutoff=30 cone_screen_fail=136 numerical_only=true
+STAGE12_LOW_DIM_REPLAY_PASS elapsed_ns=49374777200 gpu_used=false
+WINDOWS_JOB_PEAK {"process_commit_bytes": 71290880, "job_commit_bytes": 81367040}

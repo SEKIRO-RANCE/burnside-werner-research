@@ -1,0 +1,6 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 4294967296
+QUBIT_REPLAY_ALLOCATION_ESTIMATE_BYTES <= 65536, at most 4 coordinates per Bell vector
+EXACT_SINGLET_PT_PASS I/2-PhiPlus projection
+EXACT_TWIRL_PASS Pauli characters orthogonal, cycling map {(0, 0): (0, 0), (0, 1): (1, 1), (1, 0): (0, 1), (1, 1): (1, 0)}
+EXACT_RECURRENCE_PASS all computational-basis branch entries
+WINDOWS_JOB_PEAK {"process_commit_bytes": 9879552, "job_commit_bytes": 17817600}

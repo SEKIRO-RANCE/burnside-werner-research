@@ -1,0 +1,73 @@
+\section{Separable Compression and the Result Family}\label{sec:compression}
+\begin{figure}[!htbp]
+\centering
+\begin{tikzpicture}[
+  node distance=6mm,
+  box/.style={draw=MidnightBlue!60,fill=MidnightBlue!4,rounded corners=2pt,
+    align=center,minimum height=10mm,inner sep=4pt,font=\small},
+  branch/.style={box,text width=41mm},
+  arr/.style={-{Stealth[length=2mm]},semithick,draw=MidnightBlue!75}
+]
+\node[box,text width=53mm] (endpoints) {One-, two-, and three-copy\\endpoint inequalities};
+\node[box,text width=59mm,right=8mm of endpoints] (frame) {All-dimension product decomposition\\of \(P_d^\perp=I-P_d\) over \(\GQ\)};
+\path (endpoints.south) -- coordinate[midway] (mid) (frame.south);
+\node[box,text width=60mm,below=11mm of mid] (compression) {Rank-nonincreasing compression\\and averaged lifting rows};
+\node[branch,below=10mm of compression] (single) {Qutrit threshold equation\\and transcendental limit};
+\node[branch,left=5mm of single] (uniform) {All dimensions and finite\\copy numbers \(k\ge4\)};
+\node[branch,right=5mm of single] (groups) {Grouped bounds for\\six qutrit copies};
+\draw[arr] (endpoints.south) -- (compression.155);
+\draw[arr] (frame.south) -- (compression.25);
+\draw[arr] (compression.south) -- (single.north);
+\draw[arr] (compression.198) -- (uniform.north);
+\draw[arr] (compression.342) -- (groups.north);
+\draw[arr] (single.west) -- (uniform.east);
+\end{tikzpicture}
+\caption{Directed acyclic graph of the one- to three-copy result family. Arrows indicate the premises used in the downstream argument. The four-copy neighborhood theorem and the public-margin transfers have separate premises.}
+\label{fig:dependencies}
+\end{figure}
+
+\begin{lemma}[Finite product decomposition]\label[lemma]{lem:product-frame}
+For every \(d\ge2\), the projection \(M_d\) has a finite product decomposition with Gaussian-integer vector coordinates and positive rational coefficients. More precisely, with \(\epsilon\in\{1,-1,\mathrm i,-\mathrm i\}\) and \(v_{ij,\epsilon}=(e_i+\epsilon e_j)\otimes(e_i-\bar\epsilon e_j)\),
+\begin{equation}\label{eq:frame}
+ M_d=\frac{1}{4d}\sum_{i<j,\epsilon}|v_{ij,\epsilon}\rangle\langle v_{ij,\epsilon}|
+     +\frac{d-1}{d}\sum_{i\ne j}|ij\rangle\langle ij|.
+\end{equation}
+The identity operator and \(I+DP_D\) in any local dimension \(D\ge2\) also admit finite product decompositions with nonnegative coefficients.
+\end{lemma}
+\begin{proof}
+The coordinates of \(v_{ij,\epsilon}\) at \(ii,ij,ji,jj\) are \(1,-\bar\epsilon,\epsilon,-1\). Averaging the outer product over the four phases leaves the outer product of \(|ii\rangle-|jj\rangle\) and the two off-diagonal basis projectors. Summing the diagonal differences gives \(d\sum_i|ii\rangle\langle ii|-\sum_{i,j}|ii\rangle\langle jj|\). The off-diagonal projectors from the first sum each occur once with weight \(1/d\). This proves \eqref{eq:frame}. For \(I\), use all standard pair-basis projectors.
+
+For \(I+DP_D\), choose the unit vector \(a=(\epsilon_1,\dots,\epsilon_D)/\sqrt D\) with probability \(D/(D+1)\), with independent uniform fourth-root phases. Otherwise choose a uniform basis vector. The mean outer product of \(a\otimes\bar a\) is \((I+DP_D)/(D(D+1))\). Indeed, phase averaging pairs exponents to give \(I+DP_D\) except that a coordinate with all indices equal is counted twice by the pairings and occurs only once in the actual phase mean. The basis-vector component adds back exactly this diagonal contribution after the mixture is formed.
+\end{proof}
+
+\begin{lemma}[Rank-nonincreasing product compression]\label[lemma]{lem:compression}
+Let an active Hermitian operator have nonnegative quadratic form on rank-at-most-two coefficient matrices. Its tensor product with an auxiliary finite nonnegative sum of product projectors has the same property.
+\end{lemma}
+\begin{proof}
+After ordering the active indices first, contraction against \(a\otimes b\) on the auxiliary indices replaces \(X\) by \(Y=(I\otimes a^*)X(I\otimes\bar b)\). The factor in entry \((u,v)\) multiplying \(X_{(u,i),(v,j)}\) is \(\bar a_i\bar b_j\), which establishes the formula in the convention of \eqref{eq:objective}. Matrix multiplication bounds \(\rank Y\) by \(\rank X\). Each product-projector term therefore evaluates to a nonnegative active quadratic form on \(Y\). Summing with the nonnegative weights proves the lemma.
+\end{proof}
+
+Let \(w_T=\|E_T\psi_X\|^2\), where \(E_T\) tensors \(P_d\) at the sites of \(T\) with \(M_d\) at the remaining sites. Put \(e_j=\sum_{|T|=j}w_T\) and \(p_j=e_j/\binom{k}{j}\). These are nonnegative weights since \(E_T\) are orthogonal projections. They sum to \(\sum_j e_j=\norm{X}^2\), and with \(x=-(1+d\alpha)\) the objective is
+\begin{equation}\label{eq:sector-objective}
+ Q_{d,k}(\alpha;X)=\sum_{j=0}^k(-x)^j e_j.
+\end{equation}
+
+\begin{lemma}[Single-site rows]\label[lemma]{lem:rows}
+Suppose that the \(m\)-copy form is nonnegative on rank-at-most-two matrices at \(\alpha_m\), and set \(u_m=-1-d\alpha_m\). For \(0\le q\le k-m\),
+\begin{equation}\label{eq:row}
+ L_{m,q}(p)=\sum_{j=0}^{m+q}p_j
+   \sum_{i=0}^m\binom mi\binom q{j-i}(-u_m)^i\ge0.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Place the \(m\) active factors \(I+d\alpha_m P_d\), \(q\) identity factors, and \(k-m-q\) complement factors in distinct sites. \Cref{lem:product-frame,lem:compression} give a nonnegative expectation for each placement. A fixed placement allows \(\binom mi\binom q{j-i}\) sectors with \(j\) maximally entangled hits of which \(i\) are active. Each allowed term has weight \((-u_m)^i\). Permutation averaging makes the coefficient equal for all hit sets of size \(j\) and replaces their individual weights by \(p_j\). Binomial coefficients with out-of-range lower indices are zero.
+\end{proof}
+
+\begin{lemma}[Extension from an endpoint]\label[lemma]{lem:interval}
+If the form in \eqref{eq:objective} is nonnegative on rank at most two at \(\alpha_0<0\) for \(k\) copies, then it is nonnegative on that rank class at all \(\alpha\in[\alpha_0,1]\) for \(k\) copies.
+\end{lemma}
+\begin{proof}
+Padding by copies of the traceless rank-one matrix \(E_{01}=|0\rangle\langle1|\) preserves rank and multiplies the form by \(1\) per copy. Thus the endpoint holds at each shorter copy number. For \(\alpha\in[\alpha_0,0]\), express every local factor as the convex combination of \(I+d\alpha_0P_d\) and \(I\) with first weight \(\alpha/\alpha_0\). Expand the tensor product and apply \cref{lem:compression} to the identity sites. For \(\alpha\ge0\), the local operator is positive semidefinite.
+\end{proof}
+
+The one-copy endpoint is unconditional. If \(\Pi\) denotes the projection onto the column space of \(Y\), then \(\Tr Y=\Tr(\Pi Y)\) and \(\norm{\Pi}^2=\rank Y\). Frobenius Cauchy--Schwarz yields \(|\Tr Y|^2\le\rank(Y)\norm{Y}^2\), as required at \(\alpha=-1/2\). The two- and three-copy endpoints from \cref{sec:related} supply the remaining premises of the result family in \cref{fig:dependencies}.

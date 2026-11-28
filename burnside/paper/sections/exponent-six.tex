@@ -1,0 +1,135 @@
+\section{Exponent six at rank two}
+\label{sec:hall}
+
+Let \(F=F_2\), \(H=F^3\), \(K=F^2\), and set \(M=H^2\), \(N=K^3\). The diagonal model is \(E=F/(M\cap N)\), with the marking given by the images of the free generators. Equivalently \(E\) is the image of \(F\) in \(F/M\times F/N\) under the two quotient maps.
+
+\begin{theorem}
+\label{thm:hall}
+The natural marked map \(B(2,6)\to E\) is an isomorphism. The group \(B(2,6)\) is finite and has order \(2^{28}3^{25}\).
+\end{theorem}
+
+The equality \(x^6=(x^3)^2=(x^2)^3\) gives \(F^6\le M\cap N\) and the natural surjection to \(E\). To prove the reverse inclusion we first establish finiteness and then separate the actual iterated power subgroups of \(B(2,6)\).
+
+\subsection{The two branch orders}
+
+From \(F/H=B(2,3)\) and \(F/K=B(2,2)\) we have \([F:H]=27\) and \([F:K]=4\). The Schreier generating bound for an index-\(q\) subgroup of a two-generator group is \(q+1\). Thus \(H/M\) is an image of \(B(28,2)\), and \(K/N\) of \(B(5,3)\). For the reverse surjections Lean counts edge labelings on the quotient.
+
+Let \(f:F\twoheadrightarrow Q\), with \(Q\) finite, and \(S=\ker f\). Label each edge \(q\to qf(a_i)\) independently by \(\ell(q,i)\) in a finite group \(X\), with inverted labels on reverse edges. The label product \(P(q,g)\) along a free word is implemented by a lift to a wreath product, encoding the quotient action on the label coordinates. It satisfies
+\[
+ P(q,uv)=P(q,u)P(qf(u),v).
+\]
+Restricting to loops at \(1\) gives \(\rho:S\to X\), \(\rho(g)=P(1,g)\). Choose \(t_q\) over \(q\) with \(t_1=1\), and let \(p_q=P(1,t_q)\). The loop \(t_q a_i t_{q'}^{-1}\) with \(q'=qf(a_i)\) gives
+\[
+ \ell(q,i)=p_q^{-1}\,\rho(t_q a_i t_{q'}^{-1})\,p_{q'} .
+\]
+Counting records and evaluating on \(d\le 1+|Q|\) Schreier generators gives
+\[
+ |X|^{2|Q|}\le |\Hom(S,X)|\,|X|^{|Q|-1}\le |X|^{d+|Q|-1}.
+\]
+The second inequality uses injectivity of evaluation on generators.
+For \(|X|>1\) both inequalities are equalities, so \(d=1+|Q|\) and evaluation is bijective.
+Take \(X=B(28,2)\) for \(S=H\) and \(X=B(5,3)\) for \(S=K\), assigning the Schreier generators to the free marks. The resulting maps are onto and kill the appropriate power subgroup. Therefore
+\begin{equation}
+\label{eq:branches}
+ [H:M]=2^{28},\qquad [K:N]=3^{25},\qquad
+ [F:M]=2^{28}3^3,\qquad [F:N]=2^2 3^{25}.
+\end{equation}
+The exponent \(25=5+\binom52+\binom53\) is from the rank-five cubic proof in \lean{ExponentSixFull.lean}, which shares the ingredients of Section~\ref{sec:small}.
+
+\subsection{Cubic elements inverted by one involution}
+
+Let \(G\) satisfy \(g^6=1\) for all \(g\in G\). Fix \(t\) with \(t^2=1\), and let \(I_t=\{a:a^3=1,\ tat=a^{-1}\}\). In this subsection \(t\) may be the identity. The meaning of a cubic element is precisely that its cube is one. The Lean theorem \lean{HallInversion.inversionClosure_cube} proves
+\begin{equation}
+\label{eq:inverted}
+ x\in\langle I_t\rangle\quad\Longrightarrow\quad x^3=1 .
+\end{equation}
+
+The \lean{SixInvolutions} identities give \((ab)^3=1\) when \(a,b\in I_t\), or when \(a\in I_t\), \(b^3=1\) and \(tbt=b\). They also apply to either inverse. Collecting these cube laws shows that \([a,b]_{\mathrm R}\) has trivial cube and commutes with both entries. Conjugation by \(t\) fixes this commutator in the two-inverted case and inverts it in the mixed case, using centrality in the pair.
+
+For \(a,b,c\in I_t\), the triple right commutator alternates. The proof of the last transposition in \lean{HallInversion.third_swap} uses the cubes of \(c^{-1}aba^{-1}\) and \(aba c^{-1}\). The second word is a product of two inverted cubic elements \(aba\) and \(c^{-1}\). For the first, \([a,b]_{\mathrm R}\) is fixed by \(t\), and \(c^{-1}aba^{-1}\) is conjugate by \(b\) to \((bcb)^{-1}[a,b]_{\mathrm R}\). The mixed law therefore supplies its cube. Expanding the two cube laws and cancelling leads to
+\[
+ [[a,b]_{\mathrm R},c]_{\mathrm R}
+   = [[a,c]_{\mathrm R},b]_{\mathrm R}^{-1}.
+\]
+The first transposition follows from centrality for the outer pair and \([b,a]_{\mathrm R}=[a,b]_{\mathrm R}^{-1}\). Cyclic rotation now preserves the triple. The mixed pair result shows that the triple is itself inverted by \(t\) and commutes with the last entry. Rotation gives commutation with all three entries.
+
+Consider any four marks in \(I_t\). Every length-five marked commutator repeats a label. If the first four entries repeat, the commutator is already trivial at length four by triple alternation and commutation. If the last entry repeats the fourth, the pair centrality result applies to the inverted triple and the fourth entry. If it repeats one of the first three, rotate those three to put the repeated value \(c\) last. Write \(p=[[a,b]_{\mathrm R},c]_{\mathrm R}\). The remaining bracket \([[p,d]_{\mathrm R},c]_{\mathrm R}\) rotates to \([[c,p]_{\mathrm R},d]_{\mathrm R}=1\). These cases give vanishing of \(\gamma_5\) in the group generated by any four marks. That group is nilpotent and finitely generated by elements with trivial cubes. The nilpotent-group criterion of Section~\ref{sec:architecture} gives finiteness. In its product of Sylow subgroups, whose orders are the prime-power parts of its order, the marks project trivially to the factors at primes other than three. Its elements thus have orders dividing three by the sixth-power law. Applying the cubic weight-four identity in this subgroup shows that any four elements of \(I_t\) have trivial fourfold commutator.
+
+A finite subset of \(I_t\) now generates a nilpotent group of class at most three. The same finiteness and Sylow argument gives its cube law. Every element of \(\langle I_t\rangle\) uses only finitely many marks, by induction on closure membership, proving \eqref{eq:inverted}.
+
+\subsection{The cube-square law and finiteness}
+
+Put \(C=G^3\) and \(A=C^2\). The subgroup \(C\) is generated by elements with square one. For \(t\) one of these elements, write \(c_t(u)=[t,u]_{\mathrm R}\). It is inverted by \(t\), and \(c_t(v)=(tv)^2\) when \(v^2=1\). Consequently \(c_t(v)^3=1\) for these \(v\). Direct multiplication gives
+\[
+ c_t(uv)=c_t(v)v^{-1}c_t(u)v
+        =v^{-1}\bigl(c_t(v)^{-1}c_t(u)\bigr)v\quad (v^2=1).
+\]
+The two factors in parentheses belong to \(I_t\) once \(c_t(u)^3=1\), so the two-element identity proves the induction step along a word in the involutive marks. Thus \(D_t=\langle c_t(u):u\in C\rangle\) obeys the cube law by \eqref{eq:inverted}. It is normal in \(C\), since
+\[
+ g c_t(u)g^{-1} = c_t(g^{-1})^{-1}c_t(ug^{-1}) \qquad (g\in C).
+\]
+For two normal cube-law subgroups, the cube of a product element lies in the first subgroup after it maps to the identity in the quotient by that subgroup. Its ninth power is therefore one, and its sixth power is one by the law of \(G\). This gives its cube law. Apply this argument to finite products of the \(D_t\) and take their directed union \(D\). Every generating involution of \(C\) maps to a central involution in \(C/D\), so this quotient has the square law. Thus \(A\le D\) and \(A\) satisfies the cube law.
+
+Take \(G=B(2,6)\). Its quotient \(G/C\) is finitely generated and has the cube law, so it is finite by the cubic nilpotency bound. This makes \(C\) finitely generated by the finite-index generating theorem. Its quotient \(C/A\) is finitely generated with the square law, hence finite. Once more the finite-index argument makes \(A\) finitely generated, and the cube law gives its finiteness. The two extensions establish finiteness of \(G\) before the separation below.
+
+\subsection{A cyclic norm identity and Frattini separation}
+
+Let \(\rho(g)\) be the additive endomorphism of \(A/[A,A]\) given by conjugation by \(g\). This abelian group has exponent dividing three. Elements of \(A\) act trivially, so the image of \(C\) under \(\rho\) factors through the elementary abelian group \(C/A\).
+
+If \(k^3=1\) and \(a\in A\), then \((ak)^3\in A\) since the image of \(ak\) in \(G/A\) is \(kA\). Consequently \((ak)^9=1\), and the sixth-power law gives \((ak)^3=1\). Expanding this cube and then passing to \(A/[A,A]\) yields \(L=1+T+T^2=0\), where \(T=\rho(k)\) and \(1\) denotes the identity endomorphism. For \(h\in C\) set
+\[
+ U=\rho(h),\qquad V=\rho(khk^{-1}),\qquad W=\rho(k^2hk^{-2}).
+\]
+These three endomorphisms commute and square to the identity. They satisfy \(TU=VT\), \(TV=WT\) and \(TW=UT\). The ring calculation in \lean{HallSix.commute_of_cyclic_norm} uses the four consequences of \(L=0\)
+\begin{align*}
+ LU &= U+VT+WT^2=0,\\
+ ULUV &= V+UVWT+WT^2=0,\\
+ WLWU &= U+UVWT+VT^2=0,\\
+ VL &= V+VT+VT^2=0 .
+\end{align*}
+Taking the alternating sum gives \(2(U-V)=0\). The endomorphism group is killed additively by three, so \(U=V\). Thus the action of \(h\) commutes with the action of \(k\). It commutes with \(\rho(g)\) for every \(g\in G\), since \(g=g^3(g^2)^{-1}\), the first factor belongs to \(C\), and the second has cube one.
+
+An involution \(s\) with \(\rho(s)=1\) centralizes \(A\). To prove this, let \(\alpha\) be its conjugation on \(A\). For \(a\in A\), take \(d=a^{-1}\alpha(a)\in[A,A]\). Then \(\alpha(d)=d^{-1}\). Since \(d^3=1\),
+\[
+ \alpha(ad^2)=ad\,d^{-2}=ad^2 .
+\]
+Hence the fixed-point subgroup of \(\alpha\) contains a representative of every coset of \([A,A]\). The group \(A\) is a finite \(3\)-group, so its maximal subgroups are normal of index three. Each contains \([A,A]\). This places \([A,A]\) in the Frattini subgroup \(\Phi(A)\), the intersection of the maximal subgroups of \(A\). If the fixed-point subgroup were proper it would lie in some maximal subgroup. It could then generate only a subgroup of that maximal subgroup together with \([A,A]\), contradicting the fixed representatives. Therefore \(\alpha\) fixes \(A\) pointwise.
+
+Let \(P=\{s\in C:s^2=1,\ [s,a]=1\ \text{for all }a\in A\}\). For \(s,t\in P\), the element \((st)^2\) is in \(A=C^2\). Conjugating by \(s\) inverts \((st)^2\), since \(s,t\) are involutions, and also fixes it since \(s\) centralizes \(A\). Hence \((st)^2\) itself has square one. Its cube is one in \(A\), so \((st)^2=1\). This proves closure under products, and every element of \(P\) is its own inverse. Conjugation preserves the defining conditions because \(C\) and \(A\) are normal. Thus \(P\trianglelefteq G\) and \(P\cap A=1\).
+
+For \(h\in C\) and \(g\in G\), let \(c=hg(gh)^{-1}\). We have \(c\in C\) and \(\rho(c)=1\) by the cyclic norm argument. The involution \(c^3\) centralizes \(A\) by the preceding Frattini step, so \(c^3\in P\). Also \(c^2\in A\), hence \(c=c^3(c^2)^{-1}\in AP\). Thus \(C/AP\) is central in \(G/AP\). Its quotient \(G/C\) is nilpotent by the cube law, so \(G/AP\) is also nilpotent. It is finite and satisfies the sixth-power law. In its Sylow decomposition, squares vanish in the two-primary factor, and all elements in the three-primary factor have cube one. Therefore the square subgroup of \(G/AP\) satisfies the cube law. For \(x\in G^2\), we obtain \(x^3\in AP\). In \(G/P\), the image of \(x^3\) lies in the image of \(A\), so \(xP\) has ninth and sixth powers one. Hence \(x^3\in P\). We have proved
+\begin{equation}
+\label{eq:separation}
+ (G^2)^3\le P,\qquad (G^3)^2\cap(G^2)^3=1.
+\end{equation}
+
+\subsection{Reverse kernel and least common multiple}
+
+Under \(F\twoheadrightarrow B(2,6)\), \(M\) and \(N\) map into the two iterated subgroups in \eqref{eq:separation}. It follows that \(M\cap N\le F^6\). Together with the forward containment, this proves equality. Consequently the original marked surjection \(B(2,6)\to E\) is injective and identifies the marked groups.
+
+For the index calculation, \(HK=F\) since \(x=x^3(x^2)^{-1}\) for every \(x\). Also \(MN=H\cap K\): the inclusion into the intersection follows from the power definitions, and for \(x\in H\cap K\) the same decomposition has \(x^3\in N\) and \(x^2\in M\). The joint projection onto \(F/H\times F/K\) is surjective because \(HK=F\); its kernel is \(H\cap K\). Thus \([F:MN]=27\cdot4=108\). Put \(D=M\cap N\) and \(q=[F:MN]\). For these normal subgroups the second isomorphism theorem and index multiplication give
+\begin{align*}
+ [F:M]&=q[N:D], & [F:N]&=q[M:D],\\
+ [F:D]&=q[N:D][M:D].
+\end{align*}
+By \eqref{eq:branches}, the relative indices are \(2^{26}\) and \(3^{22}\) and are coprime. Consequently
+\[
+ |B(2,6)|=[F:F^6]=\lcm([F:M],[F:N])=2^{28}3^{25}.
+\]
+The Lean implementation proves the branch-index identity by subgroup index multiplication and then checks this least common multiple with its explicit arguments. The coprimality concerns the two relative indices above a common quotient, which need not equal the two absolute indices. This completes the proof of Theorem~\ref{thm:hall}.
+
+\subsection{Arbitrary finite rank}
+
+\begin{theorem}
+\label{thm:sextic-general}
+For every finite \(r\), \(B(r,6)\) is finite and the natural map
+\[
+B(r,6)\longrightarrow F_r/\big((F_r^3)^2\cap(F_r^2)^3\big)
+\]
+is an isomorphism. If \(r>0\) and \(r_i=1+|B(r,i)|(r-1)\) for \(i=2,3\), then
+\[
+ |B(r,6)|=2^{r_3}\,3^{\,r_2+\binom{r_2}{2}+\binom{r_2}{3}} .
+\]
+\end{theorem}
+
+The common-inversion and separation arguments apply in every finitely generated group satisfying the sixth-power law. Their application to the full presentation gives the same kernel equality at rank \(r\). For the rank calculation, a kernel of a surjection \(F_r\twoheadrightarrow Q\) to a finite group is free by Nielsen--Schreier. Counting based walks as above gives the exact free rank \(1+|Q|(r-1)\). The edge labels correspond bijectively to a homomorphism from the kernel together with the \(|Q|-1\) arbitrary labels of the chosen paths. The loop formula gives the inverse. Taking \(X=C_2\), the group of order two, determines the cardinality of the free basis. Then the two inner branch indices are \(|B(r_3,2)|\) and \(|B(r_2,3)|\). The subgroup product and intersection identities give their product as the diagonal index. The order formula in Lean uses positive rank. At rank zero the presentation has no generators and the group is trivial.

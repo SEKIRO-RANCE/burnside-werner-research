@@ -1,0 +1,194 @@
+{
+  "rectangular_a2": {
+    "d": 7,
+    "exact_block_counts": [
+      15,
+      15,
+      15
+    ],
+    "block_ranks": [
+      [
+        12,
+        12,
+        8,
+        16,
+        8,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      [
+        11,
+        11,
+        8,
+        16,
+        8,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1
+      ],
+      [
+        12,
+        12,
+        8,
+        16,
+        8,
+        1,
+        3,
+        2,
+        3,
+        1,
+        1,
+        3,
+        2,
+        3,
+        1
+      ]
+    ],
+    "source_kernel": "0/1",
+    "diagram_terms": 24,
+    "alpha": "-1/327",
+    "flip": "20/143",
+    "partial_transpose_minimum": "20/1001"
+  },
+  "ancillary_counterexample": {
+    "d": 7,
+    "m": 2,
+    "ancilla_contraction_determinant": "-1/49",
+    "marginal_flip": "455/3201",
+    "nonproduct_signed_wedge_defect": "1/5824",
+    "fixed_depolarizing_ppt_dual": "1/7",
+    "source_kernel": "0/1"
+  },
+  "qutrit_supports": [
+    {
+      "rank": 5,
+      "local_choi_ranks": [
+        4,
+        4
+      ],
+      "columns": 16,
+      "traces": 6,
+      "ppt": true,
+      "source_kernel": "0/1",
+      "nonzero_correction": true
+    },
+    {
+      "rank": 6,
+      "local_choi_ranks": [
+        4,
+        5
+      ],
+      "columns": 20,
+      "traces": 7,
+      "ppt": true,
+      "source_kernel": "0/1",
+      "nonzero_correction": true
+    },
+    {
+      "rank": 7,
+      "local_choi_ranks": [
+        5,
+        5
+      ],
+      "columns": 25,
+      "traces": 9,
+      "ppt": true,
+      "source_kernel": "0/1",
+      "nonzero_correction": true
+    },
+    {
+      "rank": 8,
+      "local_choi_ranks": [
+        5,
+        5
+      ],
+      "columns": 25,
+      "traces": 9,
+      "ppt": true,
+      "source_kernel": "0/1",
+      "nonzero_correction": true
+    },
+    {
+      "rank": 9,
+      "local_choi_ranks": [
+        6,
+        6
+      ],
+      "columns": 36,
+      "traces": 12,
+      "ppt": true,
+      "source_kernel": "0/1",
+      "nonzero_correction": true
+    }
+  ],
+  "qutrit_product_free_kernels": [
+    {
+      "rank": 6,
+      "local_choi_ranks": [
+        2,
+        3
+      ],
+      "kernel_has_rank_one": false
+    },
+    {
+      "rank": 7,
+      "local_choi_ranks": [
+        2,
+        4
+      ],
+      "kernel_has_rank_one": false
+    },
+    {
+      "rank": 8,
+      "local_choi_ranks": [
+        2,
+        5
+      ],
+      "kernel_has_rank_one": false
+    },
+    {
+      "rank": 9,
+      "local_choi_ranks": [
+        2,
+        6
+      ],
+      "kernel_has_rank_one": false
+    }
+  ],
+  "three_sector_pins": {
+    "sector_products": 3,
+    "tensor_pins": [
+      {
+        "copies": 1,
+        "branch_count": 3,
+        "output_trace": "1/1",
+        "effect_comparison": true,
+        "normalized_bell_cap": "1/2"
+      },
+      {
+        "copies": 2,
+        "branch_count": 9,
+        "output_trace": "1/1",
+        "effect_comparison": true,
+        "normalized_bell_cap": "1/2"
+      }
+    ],
+    "d2_alpha": "-51/100",
+    "rank_two_form": "-2/149"
+  }
+}

@@ -1,0 +1,300 @@
+{
+  "d": 7,
+  "m": 1,
+  "a2": true,
+  "copy_symmetric": true,
+  "physical_sites": 8,
+  "ambient_variables": 20351,
+  "source_kernel_variables": 152,
+  "full_source_kernel_variables": 19599,
+  "maximum_block": 48,
+  "maximum_source_block": 46,
+  "local_variables": [
+    16,
+    16
+  ],
+  "points": [
+    {
+      "start": 0,
+      "step": 0,
+      "swap": 0.13986013986013984,
+      "lambda_min_pt": 0.019980019980019977,
+      "cone_minima": [
+        2.1164625290615834e-06,
+        9.773084363143867e-07,
+        1.369039612309603e-06
+      ],
+      "pin": "projected",
+      "solver": null
+    },
+    {
+      "start": 0,
+      "step": 1,
+      "swap": 0.14312323943088015,
+      "lambda_min_pt": 0.020407371311217618,
+      "cone_minima": [
+        -5.145724049367106e-05,
+        -2.273710983595664e-09,
+        -7.397867355161027e-07
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 475,
+        "pobj": 0.1430846856115115,
+        "dobj": 0.14239903914239257,
+        "res_pri": 0.09459453994397081,
+        "res_dual": 0.05786638279894255,
+        "gap": 0.0006856464691189189,
+        "solve_time": 20787.801,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4106679,
+        "stationarity_inf": 0.057866382798942545,
+        "cone_complementarity": 7.22896061255967
+      }
+    },
+    {
+      "start": 0,
+      "step": 2,
+      "swap": 0.14268764952945728,
+      "lambda_min_pt": 0.020383949932779612,
+      "cone_minima": [
+        -1.1596198229704062e-09,
+        -5.80986201324181e-12,
+        4.948653291394475e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 450,
+        "pobj": 0.14269021090092038,
+        "dobj": 0.14270977554362677,
+        "res_pri": 1.795089814342524e-05,
+        "res_dual": 0.00011916927676929793,
+        "gap": 1.9564642706392143e-05,
+        "solve_time": 20711.5151,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4110042,
+        "stationarity_inf": 0.0001191692767692279,
+        "cone_complementarity": 2.5664922171888154e-06
+      }
+    },
+    {
+      "start": 0,
+      "step": 3,
+      "swap": 0.12883107645978956,
+      "lambda_min_pt": 0.018404439494255652,
+      "cone_minima": [
+        -6.315517851243566e-08,
+        -7.68862524614936e-12,
+        4.0542596123021316e-08
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 450,
+        "pobj": 0.128844522898064,
+        "dobj": 0.12909033790220642,
+        "res_pri": 0.021175810059444553,
+        "res_dual": 0.008365729239863404,
+        "gap": 0.00024581500414242526,
+        "solve_time": 20560.1906,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4103577,
+        "stationarity_inf": 0.008365729239863303,
+        "cone_complementarity": 0.00039499985023455354
+      }
+    },
+    {
+      "start": 1,
+      "step": 0,
+      "swap": 0.14285714285714285,
+      "lambda_min_pt": 0.02040816326530612,
+      "cone_minima": [
+        1.699971950462598e-05,
+        0.0,
+        8.49985975231299e-06
+      ],
+      "pin": "projected",
+      "solver": null
+    },
+    {
+      "start": 1,
+      "step": 1,
+      "swap": 0.14285714285714282,
+      "lambda_min_pt": 0.020408163265306117,
+      "cone_minima": [
+        6.76486864779648e-06,
+        4.310093879422706e-08,
+        5.7434612846992815e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved",
+        "iter": 50,
+        "pobj": 0.14285714285714285,
+        "dobj": 0.14285714284846462,
+        "res_pri": 8.310199763149621e-14,
+        "res_dual": 8.631736019077732e-12,
+        "gap": 8.678233777551183e-12,
+        "solve_time": 1639.7841,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4082768,
+        "stationarity_inf": 8.631456660523895e-12,
+        "cone_complementarity": 4.021416443716585e-14
+      }
+    },
+    {
+      "start": 1,
+      "step": 2,
+      "swap": 0.14057741685520245,
+      "lambda_min_pt": 0.02008248812217178,
+      "cone_minima": [
+        -1.0178669790159799e-09,
+        -1.931840922054766e-09,
+        2.900212603413028e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 450,
+        "pobj": 0.14059003284850263,
+        "dobj": 0.14078435162111308,
+        "res_pri": 0.0009109549685453779,
+        "res_dual": 0.0006761272644023967,
+        "gap": 0.00019431877261046507,
+        "solve_time": 20066.141,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4102446,
+        "stationarity_inf": 0.0006761272644022695,
+        "cone_complementarity": 1.554358077335722e-05
+      }
+    },
+    {
+      "start": 1,
+      "step": 3,
+      "swap": 0.11122568760870823,
+      "lambda_min_pt": 0.015889383944101176,
+      "cone_minima": [
+        -5.954393342079748e-16,
+        -1.9992538056439114e-18,
+        -1.1757528974578982e-15
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved",
+        "iter": 325,
+        "pobj": 0.11122568760881109,
+        "dobj": 0.11122568759887425,
+        "res_pri": 1.3369783343695482e-11,
+        "res_dual": 1.6070842053134478e-12,
+        "gap": 9.93683759188824e-12,
+        "solve_time": 14191.6946,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4105789,
+        "stationarity_inf": 1.607087371242782e-12,
+        "cone_complementarity": 1.9744885747538357e-13
+      }
+    },
+    {
+      "start": 2,
+      "step": 0,
+      "swap": 0.14287579473162396,
+      "lambda_min_pt": 0.02040810775377493,
+      "cone_minima": [
+        4.4935706283379703e-10,
+        0.0,
+        -5.375780548139742e-05
+      ],
+      "pin": "projected",
+      "solver": null
+    },
+    {
+      "start": 2,
+      "step": 1,
+      "swap": 0.1428178715717158,
+      "lambda_min_pt": 0.020402553081673686,
+      "cone_minima": [
+        4.850724007022882e-09,
+        -4.3030707302662465e-14,
+        6.035154023929291e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 525,
+        "pobj": 0.14280988661879132,
+        "dobj": 0.14274400429580125,
+        "res_pri": 0.0001244689116647635,
+        "res_dual": 0.0012658822502961654,
+        "gap": 6.588232299008284e-05,
+        "solve_time": 20236.3673,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4384450,
+        "stationarity_inf": 0.0012658822502969735,
+        "cone_complementarity": 0.001048026015717976
+      }
+    },
+    {
+      "start": 2,
+      "step": 2,
+      "swap": 0.14075103999784164,
+      "lambda_min_pt": 0.02010729142826309,
+      "cone_minima": [
+        -3.5893522801824405e-10,
+        -6.38895259771617e-14,
+        3.0921453531011185e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 550,
+        "pobj": 0.1407522043393462,
+        "dobj": 0.14077000762290864,
+        "res_pri": 8.272347434603636e-06,
+        "res_dual": 0.0003221175353660486,
+        "gap": 1.780328356243722e-05,
+        "solve_time": 20362.5631,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4382162,
+        "stationarity_inf": 0.0003221175353658734,
+        "cone_complementarity": 1.1826545043452236e-06
+      }
+    },
+    {
+      "start": 2,
+      "step": 3,
+      "swap": 0.11942819976856335,
+      "lambda_min_pt": 0.01706117139550905,
+      "cone_minima": [
+        -1.5656131515484792e-11,
+        -1.3913563678457998e-13,
+        1.806972628668549e-06
+      ],
+      "pin": "projected",
+      "solver": {
+        "status": "solved (inaccurate - reached time_limit_secs)",
+        "iter": 450,
+        "pobj": 0.11943315834204762,
+        "dobj": 0.11947024575369565,
+        "res_pri": 4.151928517645736e-05,
+        "res_dual": 0.0034575960243345438,
+        "gap": 3.708741164801722e-05,
+        "solve_time": 20339.8444,
+        "rows": 60326,
+        "columns": 168,
+        "nonzeros": 4113859,
+        "stationarity_inf": 0.003457596024334314,
+        "cone_complementarity": 0.00024633668877228486
+      }
+    }
+  ]
+}

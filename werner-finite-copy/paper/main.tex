@@ -1,0 +1,60 @@
+\documentclass[11pt]{article}
+\usepackage[a4paper,margin=25mm]{geometry}
+\usepackage{fontspec}
+\setmainfont{Latin Modern Roman}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{mathtools}
+\usepackage{microtype}
+\usepackage{booktabs,tabularx}
+\usepackage[svgnames]{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage[colorlinks=true,linkcolor=MidnightBlue,citecolor=MidnightBlue,urlcolor=MidnightBlue]{hyperref}
+\usepackage{cleveref}
+\setlength{\emergencystretch}{1em}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\crefname{appendix}{appendix}{appendices}
+\Crefname{appendix}{Appendix}{Appendices}
+\DeclareMathOperator{\rank}{rank}
+\DeclareMathOperator{\Tr}{Tr}
+\newcommand{\C}{\mathbb C}
+\newcommand{\GQ}{\mathbb Q(\mathrm i)}
+\newcommand{\Ltag}{\textup{[Lean4-End2End]}}
+\newcommand{\Etag}{\textup{[Exact-Rational-Python]}}
+\newcommand{\Ctag}{\textup{[Conditional-Transfer]}}
+\newcommand{\norm}[1]{\lVert #1\rVert_{\!F}}
+\newcommand{\ip}[2]{\langle #1,#2\rangle_F}
+\newcommand{\dd}{\mathrm d}
+\input{macros_verified}
+
+\title{\bfseries Separable Compression Bounds for\\[-0.15ex] Finite-Copy Werner Undistillability}
+\author{Xinchen Yang}
+\date{}
+\hypersetup{pdfauthor={Xinchen Yang},pdftitle={Separable Compression Bounds for Finite-Copy Werner Undistillability}}
+
+\begin{document}
+\maketitle
+\begin{abstract}
+We derive sufficient finite-copy undistillability bounds for Werner states, the bipartite states defined by the swap operator. A finite product decomposition over the Gaussian rationals gives rank-nonincreasing contractions and linear inequalities on orthogonal sector weights. \Etag\ From the one-, two-, and three-copy endpoints, we show that every local dimension \(d\ge3\) and copy number \(k\ge4\) admits the sufficient bound \(\alpha\ge-k/[dk-(d-2)K_k]\), where \(K_k\in(3,243/80)\) uniquely solves \(3(1-K_k/k)^k+12-4K_k=0\). For \(d=3\) this is the exact optimum of the specified single-site relaxation. A grouped certificate gives \(\alpha\ge-25939/62500\) for six copies in dimension three. We certify a local minimum at a four-copy boundary zero and exhibit four exact profiles feasible in two specified five-copy relaxations. \Ltag\ The proof assistant Lean~4 verifies the complex rank-two lifting and the six-copy endpoint \(\alpha=\LeanKsixBound\) with explicit low-copy premises. \LeanUniversalStatus. \Ctag\ Public certificate margins yield the dimension-three endpoints \(-0.49791143\ldots\) and \(-235/498\), and support stronger conditional six- and seven-copy bounds.
+\end{abstract}
+
+\input{introduction}
+\input{related_work}
+\input{compression}
+\input{finite_copy}
+\input{local_positivity}
+\input{scope}
+\input{artifacts}
+\appendix
+\input{comparison_grid}
+\clearpage
+\bibliographystyle{plainnat}
+\bibliography{references}
+\end{document}

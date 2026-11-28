@@ -1,0 +1,17 @@
+{
+  "theorem_names": [
+    "WernerStage7Master.a1_factorization",
+    "WernerStage7Master.subexponential_coherence",
+    "WernerStage7Master.qubit_singlet_partial_transpose",
+    "WernerStage7Master.recurrence_reaches",
+    "WernerStage7Master.small_coefficient_obstruction",
+    "WernerStage7Master.seven_coefficient_obstruction"
+  ],
+  "challenge_module": "Stage7Expected",
+  "permitted_axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "solution_module": "Stage7Solution"
+}

@@ -1,0 +1,7 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 2147483648
+A2 d=3: maximum Schur multiplicity order 80
+A2 d=4: maximum Schur multiplicity order 90
+A2 d=5: maximum Schur multiplicity order 90
+A2 d=6: maximum Schur multiplicity order 90
+A2 d=7: maximum Schur multiplicity order 90
+WINDOWS_JOB_PEAK {"process_commit_bytes": 27631616, "job_commit_bytes": 37109760}

@@ -1,0 +1,21 @@
+\section{Introduction}\label{sec:intro}
+Let \(F\) be the swap on \(\C^d\otimes\C^d\). The Werner state with parameter \(\alpha\in[-1,1]\) is
+\[
+ \rho_W(d,\alpha)=\frac{I+\alpha F}{d^2+d\alpha}.
+\]
+For \(d\ge2\), the denominator is positive. Partial transpose \(\Gamma\) transposes the second factor in the standard basis. Put \(\Phi_d^+=d^{-1/2}\sum_i e_i\otimes e_i\), let \(P_d=|\Phi_d^+\rangle\langle\Phi_d^+|\), and put \(M_d=I-P_d\). The equality \(F^\Gamma=dP_d\) shows that the state has positive partial transpose (PPT) exactly when \(\alpha\ge-1/d\), and negative partial transpose (NPT) otherwise.
+
+For a matrix \(X\) on \((\C^d)^{\otimes k}\), use the vectorization \(\psi_X=\sum_{a,b}X_{a,b}e_a\otimes e_b\), with \(k\) coordinates per index. The Schmidt rank, the number of nonzero terms in the bipartite singular value decomposition, is \(\rank X\). Write \([k]=\{1,\dots,k\}\), let \(\Tr_S\) trace the local matrix factors in \(S\subseteq[k]\), and set \(\norm{X}^2=\Tr(X^*X)\). The Schmidt-rank-two distillability criterion and its partial-trace formulation give
+\begin{equation}\label{eq:objective}
+ Q_{d,k}(\alpha;X)=
+ \langle\psi_X,(I+d\alpha P_d)^{\otimes k}\psi_X\rangle
+ =\sum_{S\subseteq[k]}\alpha^{|S|}\norm{\Tr_S X}^2\ge0
+ \qquad(\rank X\le2)
+\end{equation}
+as the condition for \(k\)-copy undistillability~\cite{divincenzo2000,dur2000,costarico2025}. In the expansion of the tensor operator, every factor \(dP_d\) identifies the row and column index of that site within each vector. Summing those identified indices independently in the two vectors gives the squared partial-trace norm. The omitted state normalization is positive and so preserves the test.
+
+Independent preprints posted in July 2026 establish the two-copy threshold \(-1/2\) in every local dimension~\cite{fu2026,song2026,fraser2026,bharti2026}. Tomar's November preprint supplies the three-copy endpoint for \(d\ge3\) and finite four- and five-copy bounds~\cite{tomar2026}. On 25 November 2026, Faisal posted an initial, non-peer-reviewed all-copy claim for the specific state \(\rho_W(8,-3/23)\)~\cite{faisal2026}. Its stated result concerns that state. The paper contains neither general-dimension explicit finite-copy thresholds nor a Lean~4 proof. The results here concern finite-copy intervals for every \(d\ge3\) and a local geometric assertion at \((d,k)=(3,4)\).
+
+The finite product decomposition in \cref{lem:product-frame} permits separate left and right contractions, each of which respects the rank restriction. This gives the single-site relaxation in \cref{lem:rows}. \Cref{thm:uniform} proves the uniform finite-copy formula and the sharp value of that relaxation for qutrits, the local dimension-three systems. The latter optimum characterizes the specified linear inequalities. \Cref{prop:grouped} derives the stronger six-copy bound using joint active registers. \Cref{thm:local} establishes local nonnegativity at one four-copy boundary zero and its symmetry translates.
+
+We use exact rational certificates in the sense of finite arithmetic identities and inequalities verified without floating point. We adopt a two-file isolated Lean Comparator workflow, which checks proof declarations against separately exported challenge declarations. \Ltag\ marks matrix implications checked by the Lean~4 kernel, including those with explicit low-copy premises. \Etag\ marks exact rational or symbolic arithmetic checks in Python together with their stated mathematical reductions. \Ctag\ marks bounds that use the quantitative margin of a public four- or five-copy certificate, including bounds that take endpoints derived by such a transfer. When a matrix implication is kernel-checked and uses these extra inputs, both labels apply.

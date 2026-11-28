@@ -1,0 +1,18 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 4294967296
+LDL_ALLOCATION_ESTIMATE_BYTES <= 16777216, at most 42 rows per block
+LDL_BLOCK_PASS kind=0 block=0 size=22 zero_pivots=0 denominator_bits=899
+LDL_BLOCK_PASS kind=0 block=1 size=42 zero_pivots=0 denominator_bits=3946
+LDL_BLOCK_PASS kind=0 block=2 size=1 zero_pivots=0 denominator_bits=1
+LDL_BLOCK_PASS kind=0 block=3 size=3 zero_pivots=0 denominator_bits=35
+LDL_BLOCK_PASS kind=0 block=4 size=6 zero_pivots=0 denominator_bits=142
+LDL_BLOCK_PASS kind=1 block=0 size=22 zero_pivots=1 denominator_bits=394
+LDL_BLOCK_PASS kind=1 block=1 size=42 zero_pivots=2 denominator_bits=2175
+LDL_BLOCK_PASS kind=1 block=2 size=1 zero_pivots=0 denominator_bits=1
+LDL_BLOCK_PASS kind=1 block=3 size=3 zero_pivots=0 denominator_bits=25
+LDL_BLOCK_PASS kind=1 block=4 size=6 zero_pivots=0 denominator_bits=130
+LDL_BLOCK_PASS kind=2 block=0 size=22 zero_pivots=0 denominator_bits=494
+LDL_BLOCK_PASS kind=2 block=1 size=42 zero_pivots=0 denominator_bits=2018
+LDL_BLOCK_PASS kind=2 block=2 size=1 zero_pivots=0 denominator_bits=1
+LDL_BLOCK_PASS kind=2 block=3 size=3 zero_pivots=0 denominator_bits=13
+LDL_BLOCK_PASS kind=2 block=4 size=6 zero_pivots=0 denominator_bits=39
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12914688, "job_commit_bytes": 23134208}

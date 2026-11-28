@@ -1,0 +1,33 @@
+\section{Scope of Verification and Open Obstructions}\label{sec:scope}
+
+\subsection{Higher-copy formal scope}
+\Ltag\ The verified six-qutrit endpoint is \(\LeanKsixBound\), with \LeanKsixScope\ as its premise. \LeanUniversalStatus. \LeanRootStatus.
+
+\Etag\ The grouped endpoint \(-207473/500000\) uses a two-site auxiliary compression, and the historical endpoint \(-25939/62500\) uses mixed-dimensional active groups. These stronger certificates have exact scalar replays and mathematical lifting arguments in \cref{sec:grouped}. The corresponding composed matrix implications remain outside the current kernel replay. The qutrit optimality and asymptotic constant use the mathematical argument in \cref{thm:uniform}.
+
+\subsection{Four-copy endpoint}
+At \(\alpha=-1/2\), \cref{thm:local} gives neighborhoods at the specific boundary point and its symmetry orbit. The Hessian calculation is at \(X_b\), and the continuity argument applies in coordinates based there. Because global endpoint nonnegativity requires \eqref{eq:objective} on the entire rank-at-most-two set, the four-copy qutrit global assertion at \(-1/2\) remains unresolved in this study. The strengthened global bound from \cref{prop:transfer} concerns the interval beginning at \(\alpha_4^\ast\).
+
+The four-copy certificate transfer uses only one scalar bound on the weighted sector masses in addition to their nonnegativity. With masses normalized to sum to one and \(r=-1-3\alpha_0\), the pair \(e_1=(1-m)/(1+r)\), \(e_0=1-e_1\) with \(e_j=0\) for \(j\ge2\) satisfies the margin constraint with equality. At \(\alpha=-1/2\) this relaxed profile gives a strictly negative value \(-0.004194655926\ldots\). The underlying full five-family quartic moment relaxation has \(98{,}497\) scalar equality components counting repeated and dependent rows, and \(841{,}360\) upper-triangular cone coordinates. The Stage~2 reconstruction estimates \(103.54\) gibibytes for the dense representation. Tomar reports an approximate threshold \(-0.49793\) for this larger relaxation~\cite[Sec.~8]{tomar2026}. The transfer in \cref{prop:transfer} uses the exact public endpoint margin at \(-4979/10000\).
+
+\subsection{Five-copy local models}\label{sec:five}
+\Etag\ Four exact feasible profiles yield negative objective values at \(\alpha=-235/498\) in each of two tested relaxations. Denote the averaged partial-trace weights for five sites by \(a_j'\), normalized so \(a_0'=1\). One anchor with the original public four-copy input is
+\[
+ (a_0',\dots,a_5')=
+ \left(1,\frac{1555136825566}{2178030238349},
+          \frac{1237400000000}{2178030238349},
+          \frac{1237400000000}{2178030238349},0,0\right).
+\]
+The replay also uses the profile at the same \(\alpha=-47/100\) with the strengthened four-copy input, and upper endpoint profiles from the two \(k=5\) linear relaxations. Recover the sector masses by expansion of the orthogonal sector projections:
+\[
+ e_j=\binom5j\sum_{b=0}^{5-j}(-1)^b\binom{5-j}{b}\,a_{j+b}'/3^{j+b}.
+\]
+All four profiles have \(e_j\ge0\) and \(\sum_j e_j=1\). Lift them to \(32\) labeled weights \(w_T=e_{|T|}/\binom5{|T|}\).
+
+\paragraph{N1, the labeled sector model.}
+The profiles satisfy \(232\) selected unsymmetrized site constraints. Each diagonal matrix of labeled weights is positive semidefinite. The replay checks \(26{,}796\) Cauchy--Schwarz inequalities between the chosen pairs of row combinations at each profile, and all pass. The exact quadratic objectives at \(\alpha=-235/498\) remain negative.
+
+\paragraph{N2, the local moment model.}
+Three moment blocks of order \(15\) encode selected three-active-site packets. A packet uses its local three-copy quadratic form, squared Frobenius norm, squared trace, and the squares and product of two singular values. Choose \(\sigma_1^2=\sigma_2^2=\norm{Y}^2/2\) for its formal local matrix \(Y\). The replay checks the resulting product identity, the trace inequality, and the selected polynomial inequalities used to constrain each packet. Each block is a sum of rank-one outer products with nonnegative rational weights, hence positive semidefinite. This verifies \(40\) ordered packets and \(360\) lifted entries over the specified construction. The same four exact profiles survive.
+
+The sector model and moment model encode local consistency conditions. Joint realization by a single rank-at-most-two global matrix requires additional constraints. In particular, these four profiles establish barriers for the specified relaxations, while the physical five-copy bound at \(-235/498\) follows from \cref{prop:transfer}.

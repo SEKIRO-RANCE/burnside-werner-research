@@ -1,0 +1,13 @@
+EXPORTING Stage7Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4231114752, "job_commit_bytes": 5252419584}
+EXPORTING Stage7Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4231139328, "job_commit_bytes": 5252575232}
+COMPARATOR_EXPORT_PASS suite=helpers seconds=50.705
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=246824 LINUX_COMPARATOR_SECONDS=136.68
+COMPARATOR_PASS suite=helpers exit=0
+HELPERS_COLD_COMPARATOR_EXIT=0 declarations=6 seconds=187.793

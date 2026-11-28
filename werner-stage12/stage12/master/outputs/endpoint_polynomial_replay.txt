@@ -1,0 +1,9 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 2147483647
+CANDIDATE_ROOT_PASS d=8 mod_prime=17 degree=7 variable=alpha polynomial=2048*x**7 + 14016*x**6 + 4800*x**5 + 1872*x**4 + 768*x**3 + 1440*x**2 - 68*x - 33
+CANDIDATE_ISOLATION_PASS d=8 width_lt=1/10^15 isolated_root_check_only=true
+ENDPOINT_NEGATIVE_CONTROLS_PASS d=8 exterior_root_rejected=true negative_dual_rejected=true
+CANDIDATE_ROOT_PASS d=29 mod_prime=5 degree=7 variable=r polynomial=130109262590999*x**7 - 12408609229234883*x**6 - 1450588717715781*x**5 - 565819193495815*x**4 - 51566640556235*x**3 - 101347461586329*x**2 - 8077814324167*x + 507764322211
+CANDIDATE_ISOLATION_PASS d=29 width_lt=1/10^15 isolated_root_check_only=true
+ENDPOINT_NEGATIVE_CONTROLS_PASS d=29 exterior_root_rejected=true negative_dual_rejected=true
+STAGE12_POLYNOMIAL_REPLAY_PASS elapsed_ns=37594809700 gpu_used=false
+WINDOWS_JOB_PEAK {"process_commit_bytes": 60997632, "job_commit_bytes": 71307264}

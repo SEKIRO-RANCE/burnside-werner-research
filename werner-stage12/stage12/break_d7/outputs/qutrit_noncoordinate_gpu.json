@@ -1,0 +1,1282 @@
+{
+  "numerical_only": true,
+  "dtype": "complex128",
+  "points": [
+    {
+      "start": "adversarial",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 0,
+      "lambda_min": -0.49999592130966747,
+      "second_eigenvalue": -4.9622564189885566e-05,
+      "determinant": -1.2049222319737946e-08,
+      "schmidt": [
+        0.7071069962144342,
+        0.7071065661585956,
+        8.978095350501115e-11
+      ],
+      "cone_minima": [
+        -0.40581001181248527,
+        -7.872839827464445e-16,
+        -0.9074238803242369
+      ],
+      "solver": null
+    },
+    {
+      "start": "adversarial",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 1,
+      "lambda_min": -0.49999592130966747,
+      "second_eigenvalue": -4.9622564189885566e-05,
+      "determinant": -1.2049222319737946e-08,
+      "schmidt": [
+        0.7071069962144342,
+        0.7071065661585956,
+        8.978095350501115e-11
+      ],
+      "cone_minima": [
+        -0.40581001181248527,
+        -7.872839827464445e-16,
+        -0.9074238803242369
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 2,
+      "lambda_min": -0.49999592130966747,
+      "second_eigenvalue": -4.9622564189885566e-05,
+      "determinant": -1.2049222319737946e-08,
+      "schmidt": [
+        0.7071069962144342,
+        0.7071065661585956,
+        8.978095350501115e-11
+      ],
+      "cone_minima": [
+        -0.40581001181248527,
+        -7.872839827464445e-16,
+        -0.9074238803242369
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13132,
+        "variables": 9,
+        "nonzeros": 2442
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 3,
+      "lambda_min": -0.49999592130966747,
+      "second_eigenvalue": -4.9622564189885566e-05,
+      "determinant": -1.2049222319737946e-08,
+      "schmidt": [
+        0.7071069962144342,
+        0.7071065661585956,
+        8.978095350501115e-11
+      ],
+      "cone_minima": [
+        -0.40581001181248527,
+        -7.872839827464445e-16,
+        -0.9074238803242369
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 4,
+      "lambda_min": -0.49999592130966747,
+      "second_eigenvalue": -4.9622564189885566e-05,
+      "determinant": -1.2049222319737946e-08,
+      "schmidt": [
+        0.7071069962144342,
+        0.7071065661585956,
+        8.978095350501115e-11
+      ],
+      "cone_minima": [
+        -0.413965710375382,
+        -8.0680728756276945e-16,
+        -0.9049147054943796
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13132,
+        "variables": 9,
+        "nonzeros": 2442
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 0,
+      "lambda_min": -0.02975841029447339,
+      "second_eigenvalue": -0.013206901716363925,
+      "determinant": -0.0003629376664470335,
+      "schmidt": [
+        0.7364092653471996,
+        0.6765363212058884,
+        0.0
+      ],
+      "cone_minima": [
+        -0.0766923752900318,
+        -1.1268081692616013e-16,
+        -0.14781063066826453
+      ],
+      "solver": null
+    },
+    {
+      "start": "basis_gram",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 1,
+      "lambda_min": -0.02975841029447339,
+      "second_eigenvalue": -0.013206901716363925,
+      "determinant": -0.0003629376664470335,
+      "schmidt": [
+        0.7364092653471996,
+        0.6765363212058884,
+        0.0
+      ],
+      "cone_minima": [
+        -0.0766923752900318,
+        -1.1268081692616013e-16,
+        -0.14781063066826453
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 2,
+      "lambda_min": -0.02975841029447339,
+      "second_eigenvalue": -0.013206901716363925,
+      "determinant": -0.0003629376664470335,
+      "schmidt": [
+        0.7364092653471996,
+        0.6765363212058884,
+        0.0
+      ],
+      "cone_minima": [
+        -0.0766923752900318,
+        -1.1268081692616013e-16,
+        -0.14781063066826453
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13132,
+        "variables": 9,
+        "nonzeros": 1254
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 3,
+      "lambda_min": -0.02975841029447339,
+      "second_eigenvalue": -0.013206901716363925,
+      "determinant": -0.0003629376664470335,
+      "schmidt": [
+        0.7364092653471996,
+        0.6765363212058884,
+        0.0
+      ],
+      "cone_minima": [
+        -0.0766923752900318,
+        -1.1268081692616013e-16,
+        -0.14781063066826453
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 6,
+      "local_ranks": [
+        2,
+        3
+      ],
+      "half": 4,
+      "lambda_min": -0.02975841029447339,
+      "second_eigenvalue": -0.013206901716363925,
+      "determinant": -0.0003629376664470335,
+      "schmidt": [
+        0.7364092653471996,
+        0.6765363212058884,
+        0.0
+      ],
+      "cone_minima": [
+        -0.07709776691195133,
+        -1.3532522148365754e-16,
+        -0.1453665686079926
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13132,
+        "variables": 9,
+        "nonzeros": 1254
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 0,
+      "lambda_min": -0.4999921170861006,
+      "second_eigenvalue": -0.0004218181931041467,
+      "determinant": -1.4182942367444278e-07,
+      "schmidt": [
+        0.7071071490401123,
+        0.7071064133326826,
+        3.950881221483132e-07
+      ],
+      "cone_minima": [
+        -0.466265356420919,
+        -1.1321317120434044e-15,
+        -0.6252742683771498
+      ],
+      "solver": null
+    },
+    {
+      "start": "adversarial",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 1,
+      "lambda_min": -0.4999921170861006,
+      "second_eigenvalue": -0.0004218181931041467,
+      "determinant": -1.4182942367444278e-07,
+      "schmidt": [
+        0.7071071490401123,
+        0.7071064133326826,
+        3.950881221483132e-07
+      ],
+      "cone_minima": [
+        -0.466265356420919,
+        -1.1321317120434044e-15,
+        -0.6252742683771498
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 2,
+      "lambda_min": -0.4999921170861006,
+      "second_eigenvalue": -0.0004218181931041467,
+      "determinant": -1.4182942367444278e-07,
+      "schmidt": [
+        0.7071071490401123,
+        0.7071064133326826,
+        3.950881221483132e-07
+      ],
+      "cone_minima": [
+        -0.466265356420919,
+        -1.1321317120434044e-15,
+        -0.6252742683771498
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13139,
+        "variables": 16,
+        "nonzeros": 4234
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 3,
+      "lambda_min": -0.4999921170861006,
+      "second_eigenvalue": -0.0004218181931041467,
+      "determinant": -1.4182942367444278e-07,
+      "schmidt": [
+        0.7071071490401123,
+        0.7071064133326826,
+        3.950881221483132e-07
+      ],
+      "cone_minima": [
+        -0.466265356420919,
+        -1.1321317120434044e-15,
+        -0.6252742683771498
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 4,
+      "lambda_min": -0.4999921170861006,
+      "second_eigenvalue": -0.0004218181931041467,
+      "determinant": -1.4182942367444278e-07,
+      "schmidt": [
+        0.7071071490401123,
+        0.7071064133326826,
+        3.950881221483132e-07
+      ],
+      "cone_minima": [
+        -0.4669845474569948,
+        -7.2441607542150915e-16,
+        -0.6260772637764362
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13139,
+        "variables": 16,
+        "nonzeros": 4234
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 0,
+      "lambda_min": -0.0042984152721965655,
+      "second_eigenvalue": 0.00022365877783967755,
+      "determinant": -5.227460290214712e-05,
+      "schmidt": [
+        0.7930556918818022,
+        0.6091491357408917,
+        1.2088454862652014e-17
+      ],
+      "cone_minima": [
+        -0.060608003926264725,
+        -8.691447424908452e-17,
+        -0.11142775556187158
+      ],
+      "solver": null
+    },
+    {
+      "start": "basis_gram",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 1,
+      "lambda_min": -0.0042984152721965655,
+      "second_eigenvalue": 0.00022365877783967755,
+      "determinant": -5.227460290214712e-05,
+      "schmidt": [
+        0.7930556918818022,
+        0.6091491357408917,
+        1.2088454862652014e-17
+      ],
+      "cone_minima": [
+        -0.060608003926264725,
+        -8.691447424908452e-17,
+        -0.11142775556187158
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 2,
+      "lambda_min": -0.0042984152721965655,
+      "second_eigenvalue": 0.00022365877783967755,
+      "determinant": -5.227460290214712e-05,
+      "schmidt": [
+        0.7930556918818022,
+        0.6091491357408917,
+        1.2088454862652014e-17
+      ],
+      "cone_minima": [
+        -0.060608003926264725,
+        -8.691447424908452e-17,
+        -0.11142775556187158
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13139,
+        "variables": 16,
+        "nonzeros": 2163
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 3,
+      "lambda_min": -0.0042984152721965655,
+      "second_eigenvalue": 0.00022365877783967755,
+      "determinant": -5.227460290214712e-05,
+      "schmidt": [
+        0.7930556918818022,
+        0.6091491357408917,
+        1.2088454862652014e-17
+      ],
+      "cone_minima": [
+        -0.060608003926264725,
+        -8.691447424908452e-17,
+        -0.11142775556187158
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 7,
+      "local_ranks": [
+        2,
+        4
+      ],
+      "half": 4,
+      "lambda_min": -0.0042984152721965655,
+      "second_eigenvalue": 0.00022365877783967755,
+      "determinant": -5.227460290214712e-05,
+      "schmidt": [
+        0.7930556918818022,
+        0.6091491357408917,
+        1.2088454862652014e-17
+      ],
+      "cone_minima": [
+        -0.06281157649314793,
+        -9.221661356618396e-17,
+        -0.10856699302514196
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13139,
+        "variables": 16,
+        "nonzeros": 2163
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 0,
+      "lambda_min": -0.4999602639180448,
+      "second_eigenvalue": -1.0923937301295833e-05,
+      "determinant": -1.1144938558647456e-09,
+      "schmidt": [
+        0.7071085461702977,
+        0.7071050161983883,
+        7.695160485981112e-08
+      ],
+      "cone_minima": [
+        -0.4022685659595079,
+        -8.479048821403462e-16,
+        -0.9146135719736025
+      ],
+      "solver": null
+    },
+    {
+      "start": "adversarial",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 1,
+      "lambda_min": -0.4999602639180448,
+      "second_eigenvalue": -1.0923937301295833e-05,
+      "determinant": -1.1144938558647456e-09,
+      "schmidt": [
+        0.7071085461702977,
+        0.7071050161983883,
+        7.695160485981112e-08
+      ],
+      "cone_minima": [
+        -0.4022685659595079,
+        -8.479048821403462e-16,
+        -0.9146135719736025
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 2,
+      "lambda_min": -0.4999602639180448,
+      "second_eigenvalue": -1.0923937301295833e-05,
+      "determinant": -1.1144938558647456e-09,
+      "schmidt": [
+        0.7071085461702977,
+        0.7071050161983883,
+        7.695160485981112e-08
+      ],
+      "cone_minima": [
+        -0.4022685659595079,
+        -8.479048821403462e-16,
+        -0.9146135719736025
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13148,
+        "variables": 25,
+        "nonzeros": 6676
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 3,
+      "lambda_min": -0.4999602639180448,
+      "second_eigenvalue": -1.0923937301295833e-05,
+      "determinant": -1.1144938558647456e-09,
+      "schmidt": [
+        0.7071085461702977,
+        0.7071050161983883,
+        7.695160485981112e-08
+      ],
+      "cone_minima": [
+        -0.4022685659595079,
+        -8.479048821403462e-16,
+        -0.9146135719736025
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 4,
+      "lambda_min": -0.4999602639180448,
+      "second_eigenvalue": -1.0923937301295833e-05,
+      "determinant": -1.1144938558647456e-09,
+      "schmidt": [
+        0.7071085461702977,
+        0.7071050161983883,
+        7.695160485981112e-08
+      ],
+      "cone_minima": [
+        -0.41058234914006814,
+        -7.854335479246358e-16,
+        -0.9120310131699921
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13148,
+        "variables": 25,
+        "nonzeros": 6676
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 0,
+      "lambda_min": -0.006325262990422069,
+      "second_eigenvalue": -0.0002852894209144234,
+      "determinant": -1.3004566380437971e-05,
+      "schmidt": [
+        0.813226268571096,
+        0.5819476231637437,
+        1.1102230246251563e-16
+      ],
+      "cone_minima": [
+        -0.04683473644001164,
+        -8.621358723482565e-17,
+        -0.08434212864652424
+      ],
+      "solver": null
+    },
+    {
+      "start": "basis_gram",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 1,
+      "lambda_min": -0.006325262990422069,
+      "second_eigenvalue": -0.0002852894209144234,
+      "determinant": -1.3004566380437971e-05,
+      "schmidt": [
+        0.813226268571096,
+        0.5819476231637437,
+        1.1102230246251563e-16
+      ],
+      "cone_minima": [
+        -0.04683473644001164,
+        -8.621358723482565e-17,
+        -0.08434212864652424
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 2,
+      "lambda_min": -0.006325262990422069,
+      "second_eigenvalue": -0.0002852894209144234,
+      "determinant": -1.3004566380437971e-05,
+      "schmidt": [
+        0.813226268571096,
+        0.5819476231637437,
+        1.1102230246251563e-16
+      ],
+      "cone_minima": [
+        -0.04683473644001164,
+        -8.621358723482565e-17,
+        -0.08434212864652424
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13148,
+        "variables": 25,
+        "nonzeros": 3398
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 3,
+      "lambda_min": -0.006325262990422069,
+      "second_eigenvalue": -0.0002852894209144234,
+      "determinant": -1.3004566380437971e-05,
+      "schmidt": [
+        0.813226268571096,
+        0.5819476231637437,
+        1.1102230246251563e-16
+      ],
+      "cone_minima": [
+        -0.04683473644001164,
+        -8.621358723482565e-17,
+        -0.08434212864652424
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 8,
+      "local_ranks": [
+        2,
+        5
+      ],
+      "half": 4,
+      "lambda_min": -0.006325262990422069,
+      "second_eigenvalue": -0.0002852894209144234,
+      "determinant": -1.3004566380437971e-05,
+      "schmidt": [
+        0.813226268571096,
+        0.5819476231637437,
+        1.1102230246251563e-16
+      ],
+      "cone_minima": [
+        -0.049087435125167236,
+        -1.0523311281468101e-16,
+        -0.0818065147595796
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13148,
+        "variables": 25,
+        "nonzeros": 3398
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 0,
+      "lambda_min": -0.4999183599133311,
+      "second_eigenvalue": -0.0017117017494798147,
+      "determinant": -7.532169508288501e-06,
+      "schmidt": [
+        0.7071070485091577,
+        0.707106513756788,
+        1.2304138959111041e-05
+      ],
+      "cone_minima": [
+        -0.4108903351111643,
+        -5.872944636095014e-16,
+        -0.5320759294006339
+      ],
+      "solver": null
+    },
+    {
+      "start": "adversarial",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 1,
+      "lambda_min": -0.4999183599133311,
+      "second_eigenvalue": -0.0017117017494798147,
+      "determinant": -7.532169508288501e-06,
+      "schmidt": [
+        0.7071070485091577,
+        0.707106513756788,
+        1.2304138959111041e-05
+      ],
+      "cone_minima": [
+        -0.4108903351111643,
+        -5.872944636095014e-16,
+        -0.5320759294006339
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 2,
+      "lambda_min": -0.4999183599133311,
+      "second_eigenvalue": -0.0017117017494798147,
+      "determinant": -7.532169508288501e-06,
+      "schmidt": [
+        0.7071070485091577,
+        0.707106513756788,
+        1.2304138959111041e-05
+      ],
+      "cone_minima": [
+        -0.4108903351111643,
+        -5.872944636095014e-16,
+        -0.5320759294006339
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 50,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13159,
+        "variables": 36,
+        "nonzeros": 9768
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 3,
+      "lambda_min": -0.4999183599133311,
+      "second_eigenvalue": -0.0017117017494798147,
+      "determinant": -7.532169508288501e-06,
+      "schmidt": [
+        0.7071070485091577,
+        0.707106513756788,
+        1.2304138959111041e-05
+      ],
+      "cone_minima": [
+        -0.4108903351111643,
+        -5.872944636095014e-16,
+        -0.5320759294006339
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 5678
+      }
+    },
+    {
+      "start": "adversarial",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 4,
+      "lambda_min": -0.4999183599133311,
+      "second_eigenvalue": -0.0017117017494798147,
+      "determinant": -7.532169508288501e-06,
+      "schmidt": [
+        0.7071070485091577,
+        0.707106513756788,
+        1.2304138959111041e-05
+      ],
+      "cone_minima": [
+        -0.41151388341964396,
+        -4.714410418332732e-16,
+        -0.5319889822654393
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 50,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13159,
+        "variables": 36,
+        "nonzeros": 9768
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 0,
+      "lambda_min": -0.0037672107141884883,
+      "second_eigenvalue": 0.013802010195431617,
+      "determinant": -5.463242368786967e-05,
+      "schmidt": [
+        0.8056906953465289,
+        0.5923364782216495,
+        1.0129432215215805e-49
+      ],
+      "cone_minima": [
+        -0.03736851182573697,
+        -8.754463313208761e-17,
+        -0.07024221395589643
+      ],
+      "solver": null
+    },
+    {
+      "start": "basis_gram",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 1,
+      "lambda_min": -0.0037672107141884883,
+      "second_eigenvalue": 0.013802010195431617,
+      "determinant": -5.463242368786967e-05,
+      "schmidt": [
+        0.8056906953465289,
+        0.5923364782216495,
+        1.0129432215215805e-49
+      ],
+      "cone_minima": [
+        -0.03736851182573697,
+        -8.754463313208761e-17,
+        -0.07024221395589643
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 2,
+      "lambda_min": -0.0037672107141884883,
+      "second_eigenvalue": 0.013802010195431617,
+      "determinant": -5.463242368786967e-05,
+      "schmidt": [
+        0.8056906953465289,
+        0.5923364782216495,
+        1.0129432215215805e-49
+      ],
+      "cone_minima": [
+        -0.03736851182573697,
+        -8.754463313208761e-17,
+        -0.07024221395589643
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13159,
+        "variables": 36,
+        "nonzeros": 4959
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 3,
+      "lambda_min": -0.0037672107141884883,
+      "second_eigenvalue": 0.013802010195431617,
+      "determinant": -5.463242368786967e-05,
+      "schmidt": [
+        0.8056906953465289,
+        0.5923364782216495,
+        1.0129432215215805e-49
+      ],
+      "cone_minima": [
+        -0.03736851182573697,
+        -8.754463313208761e-17,
+        -0.07024221395589643
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13127,
+        "variables": 4,
+        "nonzeros": 1015
+      }
+    },
+    {
+      "start": "basis_gram",
+      "rank": 9,
+      "local_ranks": [
+        2,
+        6
+      ],
+      "half": 4,
+      "lambda_min": -0.0037672107141884883,
+      "second_eigenvalue": 0.013802010195431617,
+      "determinant": -5.463242368786967e-05,
+      "schmidt": [
+        0.8056906953465289,
+        0.5923364782216495,
+        1.0129432215215805e-49
+      ],
+      "cone_minima": [
+        -0.03981291434873572,
+        -8.197801227358984e-17,
+        -0.0668947604733644
+      ],
+      "solver": {
+        "status": "infeasible",
+        "iter": 75,
+        "pobj": null,
+        "dobj": null,
+        "gap": null,
+        "res_pri": null,
+        "res_dual": null,
+        "rows": 13159,
+        "variables": 36,
+        "nonzeros": 4959
+      }
+    }
+  ],
+  "start_batch": 16,
+  "noncoordinate": true,
+  "cuda_peak_reserved_bytes": 25165824,
+  "seconds": 26.68800000002375
+}

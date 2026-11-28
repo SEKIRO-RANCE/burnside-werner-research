@@ -1,0 +1,427 @@
+Windows cold source build using the existing Conda base Python and cached dependencies at the nine pinned revisions.
+The release build directory started empty. All 54 Lean source modules were compiled serially.
+Later modules used inherited logical processor 24 with the same one-thread Lean settings and 14 GiB job commit cap.
+
+Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+COMPILING Challenge
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3971149824, "job_commit_bytes": 3982704640}
+LEAN_MODULE_PASS Challenge seconds=63.485
+COMPILING Stage7EffectSplit
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3969073152, "job_commit_bytes": 3981062144}
+LEAN_MODULE_PASS Stage7EffectSplit seconds=36.181
+COMPILING Stage7NoGoScalars
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3047534592, "job_commit_bytes": 3059253248}
+LEAN_MODULE_PASS Stage7NoGoScalars seconds=67.950
+COMPILING Stage7A1
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2418397184, "job_commit_bytes": 2430386176}
+LEAN_MODULE_PASS Stage7A1 seconds=19.730
+COMPILING Stage7GramWords
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2588409856, "job_commit_bytes": 2600538112}
+LEAN_MODULE_PASS Stage7GramWords seconds=15.948
+COMPILING Stage7LDL
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3953688576, "job_commit_bytes": 3965657088}
+LEAN_MODULE_PASS Stage7LDL seconds=30.915
+COMPILING Stage7Scalars
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3144347648, "job_commit_bytes": 3156369408}
+LEAN_MODULE_PASS Stage7Scalars seconds=38.174
+COMPILING Stage7LegacyChallenge
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3346104320, "job_commit_bytes": 3358040064}
+LEAN_MODULE_PASS Stage7LegacyChallenge seconds=27.432
+COMPILING Stage7RankTwo
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+Stage7RankTwo.lean:28:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Stage7RankTwo.lean:28:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3345235968, "job_commit_bytes": 3357241344}
+LEAN_MODULE_PASS Stage7RankTwo seconds=29.992
+COMPILING AppendixKernel
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4574638080, "job_commit_bytes": 4586237952}
+LEAN_MODULE_PASS AppendixKernel seconds=47.041
+COMPILING AppendixPhase
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+AppendixPhase.lean:176:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+AppendixPhase.lean:235:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4571070464, "job_commit_bytes": 4582879232}
+LEAN_MODULE_PASS AppendixPhase seconds=35.347
+COMPILING NoGoEntries
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+NoGoEntries.lean:59:17: warning: This simp argument is unused:
+  h01
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [h10, h11, sum_left, ← Finset.mul_sum, Matrix.trace, Fintype.sum_prod_type, Matrix.diag_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4548440064, "job_commit_bytes": 4559994880}
+LEAN_MODULE_PASS NoGoEntries seconds=40.321
+COMPILING Proofs
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4580339712, "job_commit_bytes": 4591804416}
+LEAN_MODULE_PASS Proofs seconds=54.948
+COMPILING Stage7PhaseOrbits
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3988701184, "job_commit_bytes": 4000727040}
+LEAN_MODULE_PASS Stage7PhaseOrbits seconds=59.260
+COMPILING Stage7WitnessData
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3960848384, "job_commit_bytes": 3972833280}
+LEAN_MODULE_PASS Stage7WitnessData seconds=52.280
+COMPILING Stage7AppendixBlocks
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 7091609600, "job_commit_bytes": 7103545344}
+LEAN_MODULE_PASS Stage7AppendixBlocks seconds=802.695
+COMPILING Stage7BellAssembly
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3957637120, "job_commit_bytes": 3969253376}
+LEAN_MODULE_PASS Stage7BellAssembly seconds=46.491
+COMPILING Stage7QubitRound
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3124928512, "job_commit_bytes": 3136557056}
+LEAN_MODULE_PASS Stage7QubitRound seconds=24.936
+COMPILING Stage7LegacyLifting
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3881025536, "job_commit_bytes": 3892461568}
+LEAN_MODULE_PASS Stage7LegacyLifting seconds=147.597
+COMPILING BlockCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4556845056, "job_commit_bytes": 4568813568}
+LEAN_MODULE_PASS BlockCoherence seconds=45.117
+COMPILING ChoiLocal
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4556435456, "job_commit_bytes": 4568190976}
+LEAN_MODULE_PASS ChoiLocal seconds=36.124
+COMPILING ChoiTensor
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4559958016, "job_commit_bytes": 4571561984}
+LEAN_MODULE_PASS ChoiTensor seconds=39.056
+COMPILING Stage7RepCoverage
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 7304167424, "job_commit_bytes": 7315632128}
+LEAN_MODULE_PASS Stage7RepCoverage seconds=279.052
+COMPILING Stage7SevenData
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4380336128, "job_commit_bytes": 4392280064}
+LEAN_MODULE_PASS Stage7SevenData seconds=509.040
+COMPILING Stage7WitnessCoefficients
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4582420480, "job_commit_bytes": 4593971200}
+LEAN_MODULE_PASS Stage7WitnessCoefficients seconds=98.333
+COMPILING AppendixComplete
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+AppendixComplete.lean:24:69: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [WernerStage7Blocks.permutationSum, permutationsWithCoefficients, List.map_cons, List.map_nil,
+    List.sum_cons, List.sum_nil, Matrix.cons_val_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4767203328, "job_commit_bytes": 4778807296}
+LEAN_MODULE_PASS AppendixComplete seconds=35.941
+COMPILING QubitTwirl
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4828364800, "job_commit_bytes": 4839870464}
+LEAN_MODULE_PASS QubitTwirl seconds=45.389
+COMPILING Stage7Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3965059072, "job_commit_bytes": 3976642560}
+LEAN_MODULE_PASS Stage7Expected seconds=21.502
+COMPILING Stage7Seed
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3972055040, "job_commit_bytes": 3983646720}
+LEAN_MODULE_PASS Stage7Seed seconds=24.381
+COMPILING Stage7Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7Master.a1_factorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.subexponential_coherence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.qubit_singlet_partial_transpose' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.recurrence_reaches' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.small_coefficient_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.seven_coefficient_obstruction' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3966640128, "job_commit_bytes": 3978190848}
+LEAN_MODULE_PASS Stage7Solution seconds=21.205
+COMPILING EffectPullback
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4549083136, "job_commit_bytes": 4560666624}
+LEAN_MODULE_PASS EffectPullback seconds=25.750
+COMPILING Stage7IdentityFactor
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7.identity_factor_block_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7.identity_factor_diagonal_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4552474624, "job_commit_bytes": 4564131840}
+LEAN_MODULE_PASS Stage7IdentityFactor seconds=25.575
+COMPILING NoGoReduction
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4580700160, "job_commit_bytes": 4592525312}
+LEAN_MODULE_PASS NoGoReduction seconds=31.936
+COMPILING NoGoWithoutCP
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7.unrestricted_family_counterexample' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4553687040, "job_commit_bytes": 4565528576}
+LEAN_MODULE_PASS NoGoWithoutCP seconds=26.547
+COMPILING FilterTensor
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4551540736, "job_commit_bytes": 4563390464}
+LEAN_MODULE_PASS FilterTensor seconds=25.181
+COMPILING AppendixD8
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4550680576, "job_commit_bytes": 4562264064}
+LEAN_MODULE_PASS AppendixD8 seconds=24.578
+COMPILING WernerMaps
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4555808768, "job_commit_bytes": 4567678976}
+LEAN_MODULE_PASS WernerMaps seconds=24.572
+COMPILING Stage7TensorDominance
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3958071296, "job_commit_bytes": 3969978368}
+LEAN_MODULE_PASS Stage7TensorDominance seconds=21.230
+COMPILING Stage7WernerSeed
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+Stage7WernerSeed.lean:39:33: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+Stage7WernerSeed.lean:39:33: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3968876544, "job_commit_bytes": 3980533760}
+LEAN_MODULE_PASS Stage7WernerSeed seconds=22.319
+COMPILING NoGoWitness
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+NoGoWitness.lean:44:42: warning: `if_pos` has been deprecated: Use `ite_eq_left` instead
+
+Hint: Replace the deprecated name:
+  i̵f̵_̵p̵o̵s̵i̲t̲e̲_̲e̲q̲_̲l̲e̲f̲t̲
+NoGoWitness.lean:44:42: warning: This simp argument is unused:
+  if_pos rfl
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [C, family_choi_entry, delta,
+    show (0 : Fin d) ≠ 1 by intro h; have := congrArg Fin.val h; simp [d] at this,
+    show (1 : Fin d) ≠ 0 by intro h; have := congrArg Fin.val h; simp [d] at this, ite_false, mul_zero, zero_mul,
+    mul_one, one_mul, zero_add, add_zero, sub_zero, zero_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:46:90: warning: This simp argument is unused:
+  mul_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [C, family_choi_entry, delta, if_pos rfl,
+    show (0 : Fin d) ≠ 1 by intro h; have := congrArg Fin.val h; simp [d] at this,
+    show (1 : Fin d) ≠ 0 by intro h; have := congrArg Fin.val h; simp [d] at this, ite_false, mul_zero, zero_mul,
+    one_mul, zero_add, add_zero, sub_zero, zero_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:46:99: warning: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [C, family_choi_entry, delta, if_pos rfl,
+    show (0 : Fin d) ≠ 1 by intro h; have := congrArg Fin.val h; simp [d] at this,
+    show (1 : Fin d) ≠ 0 by intro h; have := congrArg Fin.val h; simp [d] at this, ite_false, mul_zero, zero_mul,
+    mul_one, zero_add, add_zero, sub_zero, zero_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:47:4: warning: This simp argument is unused:
+  zero_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [C, family_choi_entry, delta, if_pos rfl,
+    show (0 : Fin d) ≠ 1 by intro h; have := congrArg Fin.val h; simp [d] at this,
+    show (1 : Fin d) ≠ 0 by intro h; have := congrArg Fin.val h; simp [d] at this, ite_false, mul_zero, zero_mul,
+    mul_one, one_mul, add_zero, sub_zero, zero_sub]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:56:10: warning: This simp argument is unused:
+  d
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, Complex.star_def, mul_add, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:57:6: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, mul_add, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:57:24: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, Complex.star_def, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:57:33: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, Complex.star_def, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:64:6: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, mul_add, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:64:24: warning: This simp argument is unused:
+  mul_add
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, Complex.star_def, add_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:64:33: warning: This simp argument is unused:
+  add_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, Fin.sum_univ_succ, witnessWeight, Complex.conj_ofReal, pow_two, Complex.star_def, mul_add]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:70:26: warning: This simp argument is unused:
+  Complex.star_def
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, witnessWeight, Complex.conj_ofReal, mul_ite, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+NoGoWitness.lean:70:65: warning: This simp argument is unused:
+  mul_ite
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [d, witnessWeight, Complex.star_def, Complex.conj_ofReal, ite_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4576178176, "job_commit_bytes": 4587659264}
+LEAN_MODULE_PASS NoGoWitness seconds=29.613
+COMPILING Stage7Separable
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+Stage7Separable.lean:37:0: warning: automatically included section variable(s) unused in theorem `WernerStage7.SepReach.trans`:
+  [Fintype ο]
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ο] [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Stage7Separable.lean:70:8: warning: automatically included section variable(s) unused in theorem `_private.Stage7Separable.0.WernerStage7.pack_branch`:
+  [Fintype ν]
+  [Fintype ξ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ξ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+Stage7Separable.lean:97:0: warning: automatically included section variable(s) unused in theorem `WernerStage7.SepReach.reindex_input`:
+  [Fintype ν]
+  [Fintype ξ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ν] [Fintype ξ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4558671872, "job_commit_bytes": 4570202112}
+LEAN_MODULE_PASS Stage7Separable seconds=26.070
+COMPILING WeakCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4566835200, "job_commit_bytes": 4578349056}
+LEAN_MODULE_PASS WeakCoherence seconds=27.544
+COMPILING Stage7NoGoSeven
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7.lower_dimensional_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4567560192, "job_commit_bytes": 4579135488}
+LEAN_MODULE_PASS Stage7NoGoSeven seconds=25.414
+COMPILING CoherenceReduction
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4572610560, "job_commit_bytes": 4584603648}
+LEAN_MODULE_PASS CoherenceReduction seconds=25.893
+COMPILING LocalEffects
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4576907264, "job_commit_bytes": 4588421120}
+LEAN_MODULE_PASS LocalEffects seconds=26.468
+COMPILING WernerCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4570824704, "job_commit_bytes": 4582428672}
+LEAN_MODULE_PASS WernerCoherence seconds=24.449
+COMPILING Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4560130048, "job_commit_bytes": 4571856896}
+LEAN_MODULE_PASS Expected seconds=24.226
+COMPILING Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7Audit.npt_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.appendix_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.exact_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.choi_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.image_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.restricted_block_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.copies_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.scalar_block_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.product_filter_population_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.branch_coherence_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.main_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4562018304, "job_commit_bytes": 4573663232}
+LEAN_MODULE_PASS Solution seconds=23.862
+COMPILING Stage7Purification
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7.werner_Q_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4604477440, "job_commit_bytes": 4615991296}
+LEAN_MODULE_PASS Stage7Purification seconds=30.264
+COMPILING Stage7ClosureExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4580794368, "job_commit_bytes": 4592300032}
+LEAN_MODULE_PASS Stage7ClosureExpected seconds=24.272
+COMPILING Stage7ClosureSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7Master.negative_q_to_seed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.fidelity_bound_implies_undistillability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Master.two_to_seven_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4582948864, "job_commit_bytes": 4594454528}
+LEAN_MODULE_PASS Stage7ClosureSolution seconds=23.941
+COMPILING SupplementExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4580220928, "job_commit_bytes": 4591742976}
+LEAN_MODULE_PASS SupplementExpected seconds=23.625
+COMPILING SupplementSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7SupplementAudit.main_a_implies_main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7SupplementAudit.main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7SupplementAudit.lower_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4581371904, "job_commit_bytes": 4593205248}
+LEAN_MODULE_PASS SupplementSolution seconds=23.486
+COMPILING ReleaseAudit
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536 AFFINITY_MASK 0x1000000
+'WernerStage7.werner_bell_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7.werner_Q_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7.mainA_implies_mainB' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7.lower_dimensional_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4580958208, "job_commit_bytes": 4592545792}
+LEAN_MODULE_PASS ReleaseAudit seconds=23.676
+LEAN_PASS exit=0 modules=54 audited=30 required=21 seconds=3417.128
+WINDOWS_MAX_JOB_COMMIT_BYTES=7315632128
+COLD_LEAN_EXIT=0

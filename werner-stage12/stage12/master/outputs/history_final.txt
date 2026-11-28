@@ -1,0 +1,5 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 2147483647
+HISTORY_PASS stage10=166 historical=885 stage5_tree=70 stage5_archive=69/91 stage7=187 stage8=137 stage9=192
+AUDIT_REPLAY_PASS elapsed_seconds=1.559 gpu_used=false
+WINDOWS_JOB_PEAK {"process_commit_bytes": 54640640, "job_commit_bytes": 64135168}
+STAGE12_HISTORY_PASS stage11_files=192

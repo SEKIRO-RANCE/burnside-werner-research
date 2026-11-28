@@ -1,0 +1,32 @@
+A1 d=2 alpha=-51/100: exact two-copy margin -30992/2401
+A1 d=3 alpha=-51/100: exact two-copy margin -243771/2401
+A1 d=3 alpha=-1/2: exact two-copy margin -95
+A1 d=3 alpha=-187/552: exact two-copy margin -3911947/133225
+A1 d=4 alpha=-51/100: exact two-copy margin -807237/2401
+A1 d=4 alpha=-1/2: exact two-copy margin -315
+A1 d=4 alpha=-47/184: exact two-copy margin -899145/18769
+A1 d=5 alpha=-51/100: exact two-copy margin -1890290/2401
+A1 d=5 alpha=-1/2: exact two-copy margin -738
+A1 d=5 alpha=-189/920: exact two-copy margin -34891010/534361
+A1 d=6 alpha=-51/100: exact two-copy margin -3661830/2401
+A1 d=6 alpha=-1/2: exact two-copy margin -1430
+A1 d=6 alpha=-95/552: exact two-copy margin -16438870/208849
+A1 d=7 alpha=-51/100: exact two-copy margin -2872828205379/1258815488
+A1 d=7 alpha=-1/2: exact two-copy margin -1121604003/524288
+A1 d=7 alpha=-191/1288: exact two-copy margin -39858859545075/630932897792
+Stage 6 interval signs, Gaussian-rational A1 contraction, B2 exact intervals, and boundary regression passed.
+A2 d=3: maximum Schur multiplicity order 80
+A2 d=4: maximum Schur multiplicity order 90
+A2 d=5: maximum Schur multiplicity order 90
+A2 d=6: maximum Schur multiplicity order 90
+A2 d=7: maximum Schur multiplicity order 90
+d=8 copies=2 basis: trace=929/1048352 fidelity=200/929 unnormalized_singlet_expectation=529/1048352
+d=8 copies=2 collective: trace=499831/314505600 fidelity=518107/1999324 unnormalized_singlet_expectation=96311/125802240
+d=8 copies=2 two-branches: trace=778531/314505600 fidelity=758107/3114124 unnormalized_singlet_expectation=159791/125802240
+d=8 copies=2 zero: trace=0
+d=8 copies=3 basis: trace=20167/1518013696 fidelity=4000/20167 unnormalized_singlet_expectation=12167/1518013696
+d=8 copies=3 collective: trace=3740771/151801369600 fidelity=11722061/44889252 unnormalized_singlet_expectation=2144513/182161643520
+d=8 copies=3 two-branches: trace=5757471/151801369600 fidelity=16522061/69089652 unnormalized_singlet_expectation=3604553/182161643520
+d=8 copies=3 zero: trace=0
+D8_EXACT_PASS cases=8
+EXACT_PASS exit=0 seconds=8.471

@@ -1,0 +1,11 @@
+import Solution
+import SupplementSolution
+import Stage7ClosureSolution
+import Stage7Solution
+import Stage7IdentityFactor
+import NoGoWithoutCP
+
+#print axioms WernerStage7.werner_bell_all_copies
+#print axioms WernerStage7.werner_Q_all_copies
+#print axioms WernerStage7.mainA_implies_mainB
+#print axioms WernerStage7.lower_dimensional_no_go

@@ -1,0 +1,66 @@
+\section{Local Nonnegativity at a Four-Copy Boundary Zero}\label{sec:local}
+
+For \(E_{ij}=|i\rangle\langle j|\), let \(X_b=\tfrac12\operatorname{diag}(1,1,0)\otimes E_{00}^{\otimes3}\). Tensor factorization gives
+\[
+ Q_{3,4}(\alpha;X_b)=(1/2+\alpha)(1+\alpha)^3.
+\]
+In particular \(X_b\) has rank two and gives a zero at \(\alpha=-1/2\) and value \(-124251499/10^{12}\) at \(\alpha=-501/1000\).
+
+\begin{theorem}[Neighborhoods of the boundary zero and its orbit]\label{thm:local}
+\Etag\ The exact rank-two stratum
+\[
+ \mathcal M_2=\{X\in\C^{81\times81}:\rank X=2\}
+\]
+is a smooth real manifold of dimension \(640\). A critical zero family for \(Q_{3,4}(-1/2;\cdot)\) on \(\mathcal M_2\) is
+\begin{equation}\label{eq:zero-family}
+ \mathcal Z_1=\{P\otimes Y:\ P=P^*=P^2\text{ on }\C^3,\
+               \rank P=2,\quad Y\in\C^{27\times27},\ \rank Y=1\}.
+\end{equation}
+It is a smooth embedded real submanifold of dimension \(110\) locally at \(X_b\). The real Hessian at \(X_b\) has kernel \(T_{X_b}\mathcal Z_1\). Its restriction to the rational complement described below has \(530\) rational \(LDL^{\mathsf T}\) pivots, all at least \(1/4\).
+
+There exists an open neighborhood of \(X_b\) in \(\mathcal M_2\) on which \(Q_{3,4}(-1/2;X)\ge0\). On a sufficiently small such neighborhood, the zero set is exactly its intersection with \(\mathcal Z_1\). The neighborhood conclusion holds at each point of the orbit of \(X_b\) under the local unitary group \(U(3)^{\otimes4}\) acting by conjugation and the simultaneous site permutations \(S_4\).
+\end{theorem}
+
+\begin{proof}
+Near any rank-two matrix, move a nonzero two-by-two minor to the top left by row and column permutations. In that open set the lower-right block is determined by the vanishing Schur complement. At \(X_b\) this gives the chart
+\[
+ X(A,B,C)=
+ \begin{pmatrix}I_2/2+A&B\\ C&C(I_2/2+A)^{-1}B\end{pmatrix}.
+\]
+The free blocks have respective complex dimensions \(4,158,158\), giving real dimension \(640\). Write \(L=\bigotimes_{i=1}^4(I-\tfrac12T_i^*T_i)\) on the matrix space, where \(T_i\) is partial trace over site \(i\), so \(Q_{3,4}(-1/2;X)=\ip{X}{LX}\). On the Schur chart line \((tA,tB,tC)\), the first derivative at \(t=0\) is \(Z=\begin{psmallmatrix}A&B\\ C&0\end{psmallmatrix}\) and the second-order coefficient is \(2CB\) in the lower-right block. With \(D=LX_b\), the real Hessian is consequently
+\begin{equation}\label{eq:hessian}
+ H[Z,Z]=2\ip{Z}{LZ}+8\operatorname{Re}\ip{D_{\mathrm{out}}}{CB},
+\end{equation}
+where \(D_{\mathrm{out}}\) is the lower-right block of \(D\).
+
+Rank-two orthogonal projections in dimension three are locally parametrized by graphs of maps \(\C^2\to\C\) and therefore contribute four real coordinates. Rank-one \(27\times27\) matrices contribute \(2(27+27-1)=106\) by their rank-one Schur chart. On the image of \((P,Y)\mapsto P\otimes Y\) the smooth inverse is
+\[
+ P=\frac{2\Tr_{\mathrm{tail}}(XX^*)}{\norm{X}^2},
+ \qquad Y=\frac12\Tr_{\mathrm{first}} X.
+\]
+These maps extend smoothly in a neighborhood of the nonzero point \(X_b\). They give injective derivative and a continuous inverse for the parametrization, proving the local embedded-submanifold statement.
+
+For \(X=P\otimes Y\), the action of \(L\) gives \((P-I_3)\otimes L_{\mathrm{tail}}Y\), because \(\Tr P=2\). This is orthogonal to \(X\). The Schur chart gives a smooth local factorization \(X=UV^*\) by two full-column-rank matrices. Differentiating yields tangent vectors of the form \(U(\Delta V)^*+(\Delta U)V^*\). Both column spaces of \(U,V\) at \(X\) are supported on \(P\otimes I_{27}\). Since multiplying \(LX\) by \(P\otimes I_{27}\) on either side gives zero, \(LX\) is orthogonal to these tangent vectors. Thus the restriction of the objective and its differential vanish on \(\mathcal Z_1\).
+
+Write \(P_0=\operatorname{diag}(1,1,0)\), \(Y_0=E_{000,000}/2\). The \(110\) real tangent columns in the Schur chart consist of
+\[
+ P_0\otimes E_{u,v},\quad \mathrm i P_0\otimes E_{u,v}\qquad
+ (u=000\ \text{or}\ v=000)
+\]
+and \((E_{2,a}+E_{a,2})\otimes Y_0,\ \mathrm i(E_{2,a}-E_{a,2})\otimes Y_0\) for \(a=0,1\). Each column has its own disjoint pair of real chart coordinates. In a pair with coordinates \((a,b)\), take the complementary column \((b,-a)\) and append the untouched coordinate columns. Each two-coordinate determinant is \(-a^2-b^2\), so this gives a real basis, with \(110\) tangent and \(530\) complement columns.
+
+The exact verification evaluates \eqref{eq:hessian} using the entries
+\begin{equation}\label{eq:hessian-entries}
+ 16L_{(i,j),(u,v)}
+ =\prod_{s=1}^4\bigl(2\mathbf1_{i_s=u_s}\mathbf1_{j_s=v_s}
+                     -\mathbf1_{i_s=j_s}\mathbf1_{u_s=v_s}\bigr).
+\end{equation}
+For each tangent column it checks the Hessian product is zero. If \(V\) is the matrix of rational complement columns, the verifier factors \(V^{\mathsf T}HV\) by connected blocks of its nonzero pattern, each of order at most two. It checks the unit lower-triangular and diagonal decomposition \(LDL^{\mathsf T}\) entry by entry, with all \(530\) diagonal pivots positive and minimum \(1/4\). This proves that \(H\) has precisely the claimed kernel. The factorization and its rational verifier are identified in \cref{tab:artifacts}.
+
+Use smooth real coordinates \((y,z)\) around \(X_b\) for which the embedded critical family is \(z=0\). If \(f\) denotes the objective in these coordinates, \(f(y,0)=0\) and \(\partial_z f(y,0)=0\). The Hessian on transverse \(z\)-directions is positive definite at the base point because they form a complement of its kernel. By continuity it is bounded below by \((\lambda/2)I\) throughout a product of small coordinate balls, with some \(\lambda>0\). Integrating twice along the transverse segment gives
+\[
+ f(y,z)=\int_0^1(1-t)z^{\mathsf T}\partial_z^2 f(y,tz)z\,\dd t
+ \ge \frac{\lambda}{4}\|z\|^2 .
+\]
+This is the local minimum implication of the Morse--Bott lemma for a smooth critical submanifold, and it proves the neighborhood and local equality conclusions at \(X_b\). Conjugating by a product unitary preserves the Frobenius norm of each partial trace, and simultaneous site permutations permute summands in \eqref{eq:objective} by cardinality. The group maps are diffeomorphisms of \(\mathcal M_2\), so they carry the neighborhood to an open neighborhood at each orbit point.
+\end{proof}

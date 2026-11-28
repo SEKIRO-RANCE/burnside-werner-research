@@ -1,0 +1,235 @@
+STAGE7 FINAL ACCEPTANCE: 14 DISTINCT DECLARATIONS IN TWO REPLAYS
+SUPPLEMENT_WRAPPER_BUILD_SECONDS=54.4378491 MODULES=2
+SUPPLEMENT_COMPARATOR_DECLARATIONS=3 LINUX_COMPARATOR_SECONDS=439.41 LINUX_COMPARATOR_PEAK_RSS_KIB=732936
+SUPPLEMENT_EXPORT_AND_REPLAY_SECONDS=518.7444688
+
+STAGE7 MAIN A FINAL ACCEPTANCE
+CLEAN_SOURCE_BUILD_SECONDS=930.2235021 MODULES=29
+MAX_WINDOWS_PROCESS_COMMIT_BYTES=7302389760 MAX_WINDOWS_JOB_COMMIT_BYTES=7314042880
+FINAL_COMPARATOR_DECLARATIONS=11 LINUX_COMPARATOR_SECONDS=648.42 LINUX_COMPARATOR_PEAK_RSS_KIB=678668
+FINAL_EXPORT_AND_REPLAY_SECONDS=713.8871423
+
+[EARLIER SEVEN-DECLARATION COMPARATOR REPLAY]
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020309504, "job_commit_bytes": 1058844672}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12189696, "job_commit_bytes": 23867392}
+EXPORTING Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4921806848, "job_commit_bytes": 4978049024}
+EXPORTING Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4921872384, "job_commit_bytes": 4976545792}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=656736 LINUX_COMPARATOR_SECONDS=556.90
+STAGE7_LEAN_D8_COMPARATOR_PASS declarations=7 elapsed_seconds=607.9191003
+
+[CLEAN 29-MODULE WINDOWS BUILD AND AXIOM INSPECTION]
+COMPILING Challenge
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3969597440, "job_commit_bytes": 3981344768}
+ELAPSED_SECONDS Challenge 19.2284821
+COMPILING Proofs
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4579315712, "job_commit_bytes": 4591104000}
+ELAPSED_SECONDS Proofs 26.3963091
+COMPILING AppendixKernel
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4577337344, "job_commit_bytes": 4589084672}
+ELAPSED_SECONDS AppendixKernel 30.0972679
+COMPILING AppendixPhase
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+lean/AppendixPhase.lean:176:2: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+lean/AppendixPhase.lean:235:6: warning: Try this: 
+  letI̵
+
+The goal is a proposition, so `let` is preferred over `letI`.
+The difference between `let` and `letI` is that `letI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4582625280, "job_commit_bytes": 4594368512}
+ELAPSED_SECONDS AppendixPhase 26.5924137
+COMPILING ChoiLocal
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4556296192, "job_commit_bytes": 4568006656}
+ELAPSED_SECONDS ChoiLocal 22.1665013
+COMPILING Stage7LDL
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3952775168, "job_commit_bytes": 3964518400}
+ELAPSED_SECONDS Stage7LDL 19.1023669
+COMPILING Stage7GramWords
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2587283456, "job_commit_bytes": 2599043072}
+ELAPSED_SECONDS Stage7GramWords 13.4310341
+COMPILING Stage7AppendixBlocks
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 7089885184, "job_commit_bytes": 7101911040}
+ELAPSED_SECONDS Stage7AppendixBlocks 336.4576868
+COMPILING Stage7PhaseOrbits
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3988217856, "job_commit_bytes": 4000174080}
+ELAPSED_SECONDS Stage7PhaseOrbits 15.6552536
+COMPILING Stage7RepCoverage
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 7302389760, "job_commit_bytes": 7314042880}
+ELAPSED_SECONDS Stage7RepCoverage 94.6991293
+COMPILING AppendixComplete
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+lean/AppendixComplete.lean:24:69: warning: This simp argument is unused:
+  Matrix.cons_val_succ
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [WernerStage7Blocks.permutationSum, permutationsWithCoefficients, List.map_cons, List.map_nil,
+    List.sum_cons, List.sum_nil, Matrix.cons_val_zero, add_zero]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4769550336, "job_commit_bytes": 4781219840}
+ELAPSED_SECONDS AppendixComplete 26.8182911
+COMPILING AppendixD8
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4548452352, "job_commit_bytes": 4560498688}
+ELAPSED_SECONDS AppendixD8 17.5674911
+COMPILING ChoiTensor
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4557631488, "job_commit_bytes": 4569563136}
+ELAPSED_SECONDS ChoiTensor 19.2186315
+COMPILING WernerMaps
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4554706944, "job_commit_bytes": 4566495232}
+ELAPSED_SECONDS WernerMaps 17.734989
+COMPILING Stage7Scalars
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3143073792, "job_commit_bytes": 3154788352}
+ELAPSED_SECONDS Stage7Scalars 18.3246912
+COMPILING Stage7BellAssembly
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3956985856, "job_commit_bytes": 3969085440}
+ELAPSED_SECONDS Stage7BellAssembly 17.9363977
+COMPILING Stage7RankTwo
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+lean/Stage7RankTwo.lean:28:39: warning: Unused tactic linter: `<;>` can be replaced with `;`.
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+lean/Stage7RankTwo.lean:28:39: warning: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3345637376, "job_commit_bytes": 3357364224}
+ELAPSED_SECONDS Stage7RankTwo 12.6847593
+COMPILING Stage7Seed
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3971178496, "job_commit_bytes": 3982913536}
+ELAPSED_SECONDS Stage7Seed 15.1037867
+COMPILING Stage7EffectSplit
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3967127552, "job_commit_bytes": 3978838016}
+ELAPSED_SECONDS Stage7EffectSplit 15.8731727
+COMPILING Stage7TensorDominance
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 3956813824, "job_commit_bytes": 3968520192}
+ELAPSED_SECONDS Stage7TensorDominance 14.6867171
+COMPILING BlockCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4555014144, "job_commit_bytes": 4566753280}
+ELAPSED_SECONDS BlockCoherence 17.5731986
+COMPILING FilterTensor
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4549877760, "job_commit_bytes": 4561612800}
+ELAPSED_SECONDS FilterTensor 17.0663824
+COMPILING WeakCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4565053440, "job_commit_bytes": 4576792576}
+ELAPSED_SECONDS WeakCoherence 18.4808398
+COMPILING CoherenceReduction
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4570886144, "job_commit_bytes": 4582707200}
+ELAPSED_SECONDS CoherenceReduction 17.0857882
+COMPILING EffectPullback
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4547325952, "job_commit_bytes": 4559437824}
+ELAPSED_SECONDS EffectPullback 16.8467826
+COMPILING LocalEffects
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4575129600, "job_commit_bytes": 4587347968}
+ELAPSED_SECONDS LocalEffects 15.9188934
+COMPILING WernerCoherence
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4569378816, "job_commit_bytes": 4581408768}
+ELAPSED_SECONDS WernerCoherence 14.7236242
+COMPILING Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4558802944, "job_commit_bytes": 4570611712}
+ELAPSED_SECONDS Expected 13.5289648
+COMPILING Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+'WernerStage7Audit.npt_state' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.appendix_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.exact_annihilation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.choi_sandwich' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.image_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.restricted_block_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.copies_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.scalar_block_cauchy_schwarz' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.product_filter_population_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.branch_coherence_all_copies' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7Audit.main_a' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4565225472, "job_commit_bytes": 4577001472}
+ELAPSED_SECONDS Solution 14.4494535
+FULL_BUILD_SECONDS 930.2235021 modules=29
+
+[FINAL ELEVEN-DECLARATION COMPARATOR REPLAY]
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020829696, "job_commit_bytes": 1058885632}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12222464, "job_commit_bytes": 23982080}
+EXPORTING Expected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4936241152, "job_commit_bytes": 4991746048}
+EXPORTING Solution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4937252864, "job_commit_bytes": 4991799296}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=678668 LINUX_COMPARATOR_SECONDS=648.42
+STAGE7_LEAN_D8_COMPARATOR_PASS declarations=11 elapsed_seconds=713.8871423
+
+[SUPPLEMENT WRAPPER BUILD AND AXIOM INSPECTION]
+COMPILING SupplementExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4577955840, "job_commit_bytes": 4589789184}
+ELAPSED_SECONDS SupplementExpected 23.7402869
+COMPILING SupplementSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+'WernerStage7SupplementAudit.main_a_implies_main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7SupplementAudit.main_b' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage7SupplementAudit.lower_no_go' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4579880960, "job_commit_bytes": 4592017408}
+ELAPSED_SECONDS SupplementSolution 23.8899325
+FULL_BUILD_SECONDS 54.4378491 modules=2
+
+[MAIN B, A-TO-B AND LOWER-DIMENSION COMPARATOR REPLAY]
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020743680, "job_commit_bytes": 1058787328}
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12189696, "job_commit_bytes": 24125440}
+EXPORTING SupplementExpected
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4978479104, "job_commit_bytes": 5038088192}
+EXPORTING SupplementSolution
+WINDOWS_JOB_COMMIT_CAP_BYTES 15032385536
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4978020352, "job_commit_bytes": 5033500672}
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=732936 LINUX_COMPARATOR_SECONDS=439.41
+STAGE7_LEAN_D8_COMPARATOR_PASS declarations=3 elapsed_seconds=518.7444688
