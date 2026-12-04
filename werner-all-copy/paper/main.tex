@@ -1,13 +1,12 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=-1
 \documentclass[11pt,letterpaper]{article}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[margin=1in]{geometry}
-\usepackage{amsmath,amssymb,amsthm}
-\usepackage{booktabs,tabularx}
-\usepackage{placeins}
-\usepackage{microtype}
+\usepackage[hmargin=1in,top=0.92in,bottom=0.95in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx,placeins,microtype}
 \usepackage[hidelinks]{hyperref}
-
 \newtheorem{theorem}{Theorem}
 \newtheorem{proposition}[theorem]{Proposition}
 \DeclareMathOperator{\tr}{Tr}
@@ -17,49 +16,27 @@
 \newcommand{\ket}[1]{|#1\rangle}
 \newcommand{\rhoW}{\rho_{\mathrm W}}
 \newcommand{\Bell}{\Phi^+}
-\newcommand{\preprinttitle}{Machine-Checked Formalization of All-Copy 8D NPT Bound Entanglement and Exact No-Go Obstructions for Dimensions 2--7}
-% Supply publication metadata here and mirror it in CITATION.cff.
-\newcommand{\releaseauthor}{Xinchen Yang}
-\newcommand{\releaseaffiliation}{Wuhan University of Technology}
-\newcommand{\releaseemail}{skywalker20060728@163.com}
-\newcommand{\releaseurl}{https://github.com/SEKIRO-RANCE/burnside-werner-research/tree/main/werner-all-copy}
-\hypersetup{
-  pdftitle={\preprinttitle},
-  pdfauthor={\releaseauthor},
-  pdfsubject={Quantum information theory and formal verification},
-  pdfkeywords={Werner states, bound entanglement, Lean 4, quant-ph}
-}
-\title{\preprinttitle}
-\author{\releaseauthor\\\small\releaseaffiliation\\\small\texttt{\releaseemail}}
-\date{27 November 2026}
-
+\newcommand{\cov}{\mathrm{cov}}
+\newcommand{\papertitle}{All-Copy Undistillability of Werner States above Dimension Seven and the Exact Covariant Frontier}
+\hypersetup{pdftitle={\papertitle},pdfauthor={Xinchen Yang}}
+\title{\papertitle}
+\author{Xinchen Yang\\\small Wuhan University of Technology, Wuhan, China\\
+\small\texttt{skywalker20060728@163.com}}
+\date{}
 \begin{document}
 \maketitle
-
 \begin{abstract}
-Islam Faisal proved that the eight-dimensional Werner state
-$(23I-3F)/1448$, with $F$ the swap operator, has negative partial transpose
-(NPT) and is bound entangled. We formalize this result in Lean~4. For any
-positive number of copies and any finite sum of product Kraus branches
-with positive output trace, the normalized two-qubit Bell fidelity is at
-most $(1+\sqrt{2})/4$. We also check the rank-two undistillability
-criterion by proving the local filter, finite twirl, and purification
-steps that connect it to the fidelity bound. The proof uses the three
-standard Lean axioms and passes isolated kernel replay with Comparator.
-For the original covariant map construction in dimensions $2$ through
-$7$, we prove that complete positivity and an NPT output force a
-strictly negative one-copy block quadratic form. A spectator
-compression extends the obstruction to the full unaveraged two-copy
-tensor-map family. We give exact rational certificates for specified
-extensions of these maps, including a two-copy swap perturbation and a
-single-copy noncovariant perturbation.
+A Werner state can have negative partial transpose even when no finite number of copies yields distillable entanglement. Starting from Faisal's eight-dimensional example, we determine how far its four-parameter covariant certificate extends and how local operations enlarge the resulting set of states. Within the direct family the maximum negative swap expectation peaks uniquely at dimension 29. The optimal state parameter decays in magnitude as the inverse square root of dimension, with a sharp constant of algebraic degree six. In dimensions eight and 29 we identify the optimal endpoints by matching feasible and dual certificates over number fields of degree seven. A finite local unitary average transfers three rational seeds to intervals of all-copy undistillability in every dimension at least eight. The widths of their negative-partial-transpose portions approach positive constants, the largest certified rational value being \(913/22243\). We also derive low-dimensional obstructions for the original maps and specified extensions. We give the exact arithmetic underlying the optimization and identify the operational statements independently replayed from proofs in Lean 4.
 \end{abstract}
-
-\input{sections/01_results}
-\input{sections/02_formalization}
-\input{sections/03_no_go}
-\input{sections/04_extensions}
-\input{sections/05_reproducibility}
-\clearpage
+\noindent\small\textbf{Keywords}\quad Werner states, entanglement distillation, positive maps, semidefinite certificates, formal verification.\\
+\textbf{Mathematics Subject Classification (2020)}\quad 81P40, 81P48, 90C22.\normalsize
+\input{sections/introduction}
+\input{sections/frontier}
+\input{sections/transfer}
+\input{sections/obstruction}
+\input{sections/extensions}
+\input{sections/verification}
+\appendix
+\input{sections/bridge}
 \input{references}
 \end{document}

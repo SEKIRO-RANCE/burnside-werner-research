@@ -1,0 +1,35 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=95518720 windows_cap=420000000 windows_charge=462594304 linux_cap=0 planned=558113024 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 420000000
+SIX_EXTRAPOLANT parameter=5/4 limit=611482048319589497829804253/987797771968053844178532522 target=309517831/500000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 70275072, "job_commit_bytes": 81641472}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 577929472 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 157929472
+AGGREGATE_ADMISSION guest_rss=0 controller=116686848 windows_cap=420000000 windows_charge=462594304 linux_cap=0 planned=579281152 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 420000000
+{"limit": "611482048319589497829804253/987797771968053844178532522"}
+{"cone": "L", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "M", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 5}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 8}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 9, "u_denominator": 10}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 14}
+{"cone": "J_plus_Q", "blocks": 15, "cumulative_u_denominator": 14}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 2, "u_denominator": 2521971}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 2524450}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 4, "u_denominator": 3590073}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 6, "u_denominator": 3590074}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 3594080}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 8, "u_denominator": 20631612}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 33046516}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 12, "u_denominator": 33046527}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 12, "u_denominator": 203836751}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 13, "u_denominator": 205956003}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 14, "u_denominator": 212345791}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 15, "u_denominator": 212345919}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 16, "u_denominator": 212346042}
+{"cone": "P_plus_pin", "blocks": 15, "cumulative_u_denominator": 212346042}
+{"cone": "Q_input_PT", "weight": [0, 0, 0, 0, 0, -2], "minor": 10, "u_denominator": 1147853375}
+{"cone": "Q_input_PT", "blocks": 15, "cumulative_u_denominator": 1147853375}
+{"all_cones_valid_d_min": 1317567370498890625}
+{"target": "309517831/500000000", "uniform_valid_d_min": 1317567370498890625, "u_denominator": 1147853375, "source_x": "{0: Fraction(751739641516055501736054253, 1500000000000000000000000000), -2: Fraction(-985215616218654359499522709, 24000000000000000000000000000), -3: Fraction(164632961994675640696422087, 250000000000000000000000000), -1: Fraction(-5999995345133419, 4000000000000000), 1: Fraction(210366750929529421803577913, 250000000000000000000000000), 2: Fraction(-6942102780674470919518071129, 8000000000000000000000000000)}", "source_y": "{0: Fraction(611481328836549747829804253, 750000000000000000000000000), -2: Fraction(-611482048319589497829804253, 1500000000000000000000000000)}"}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 155959296, "job_commit_bytes": 167723008}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 598896896 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 178896896

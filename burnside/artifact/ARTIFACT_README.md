@@ -1,4 +1,4 @@
-# Anonymous verification artifact
+# Burnside verification artifact
 
 The artifact accompanies *Machine-Checked Orders of Classical Free Burnside Groups in Lean 4*. Lean is the proof assistant and Mathlib is its mathematical library. The project pins Lean and Mathlib to `v4.36.0`. Extract `burnside-verification.zip` for the standalone source and evidence bundle. Use its `burnside-verification` directory as the repository root in the commands below. The same entry points accept the absolute path to a prepared checkout.
 
@@ -15,10 +15,10 @@ This preparation may fetch the pinned dependencies and compile the proof modules
 
 ## Verify from any working directory
 
-Windows, using logical processor 24 if the machine exposes it.
+On Windows, start from the unpacked `burnside-verification` directory. Use logical processor 24 if the machine exposes it.
 
 ~~~powershell
-pwsh -NoProfile -File D:/math/paper_workspace/paper2_lean_burnside/artifact/verify_artifact.ps1 -RepositoryRoot D:/math -LeanProcessor 24
+pwsh -NoProfile -File ./paper_workspace/paper2_lean_burnside/artifact/verify_artifact.ps1 -RepositoryRoot $PWD.Path -LeanProcessor 24
 ~~~
 
 Linux, using the path to the prepared native checkout.
@@ -35,9 +35,9 @@ Each platform bounds the C++ compile and replay below 180 seconds and one gibiby
 
 | Stage | Wall time | Peak resident memory | Peak commit |
 | --- | ---: | ---: | ---: |
-| Lean audit, 2,837 library theorems | 23.051 s | 1,855,270,912 bytes (1.73 GiB) | 4,249,251,840 bytes (3.96 GiB) |
-| Light C++ check | 0.048 s | 5,742,592 bytes | 2,764,800 bytes |
-| Wright finite-model and symbolic check | 0.094 s | 7,094,272 bytes | 4,472,832 bytes |
+| Lean audit, 2,837 library theorems | 22.199 s | 1,855,373,312 bytes (1.73 GiB) | 4,249,366,528 bytes (3.96 GiB) |
+| Light C++ check | 0.045 s | 5,746,688 bytes | 2,797,568 bytes |
+| Wright finite-model and symbolic check | 0.078 s | 7,135,232 bytes | 4,497,408 bytes |
 
 The 2 GiB Lean budget applies to resident memory. The Windows job reports commitment separately. The Linux Lean stage runs in a transient user control group (cgroup) with a 2,147,479,552-byte hard memory limit and swap disabled. The limit covers memory charged to the cgroup, including its charged file-cache pages. GNU time separately measures the Lean process's peak RSS, which can include shared pages charged elsewhere. The script rejects a reported RSS of 2 GiB or above. The Linux receipt records dependency preparation, source build, and final audit separately, with elapsed seconds and peak RSS in kibibytes (KiB, 2^10 bytes).
 
@@ -47,16 +47,16 @@ The Ubuntu x86-64 environment under WSL 2 ran the native Lean release. Dependenc
 
 | Verification stage | Wall time | Peak resident memory |
 | --- | ---: | ---: |
-| Lean audit, 2,837 library theorems | 11.86 s | 1,547,972 KiB (1.48 GiB) |
-| Light C++ check | 0.02 s | 3,836 KiB |
-| Wright finite-model and symbolic check | 0.06 s | 4,832 KiB |
+| Lean audit, 2,837 library theorems | 12.43 s | 1,544,148 KiB (1.47 GiB) |
+| Light C++ check | 0.02 s | 3,900 KiB |
+| Wright finite-model and symbolic check | 0.06 s | 4,820 KiB |
 
-The Linux audit loads private declarations from each of the 40 project modules explicitly, with the usual import visibility for their dependencies. The same audit checks the full set of project declarations and their transitive dependencies. The theorem records agree with the Windows run, including repeated displayed names.
+The Linux audit loads private declarations from each of the 40 project modules explicitly, with the usual import visibility for their dependencies. The same audit checks the full set of project declarations and their transitive dependencies. The theorem records agree with the Windows run, including repeated displayed names. [Windows receipt](receipts/windows-replay.txt) · [Linux receipt](receipts/linux-replay.txt)
 
 ## Interpret the evidence
 
-- [Theorem map](theorem-map.tsv) lists the PDF theorem number and label, the qualified Lean declaration, the repository path, and the declaration's one-based line. Entries for Theorem 9 include its actual arithmetic hypotheses.
-- [Archive receipts](archive-receipts.tsv) gives each Windows file, Linux file, and exact required record as tab-separated columns. The verifier compares each pair after removing carriage returns and checks that the given record occurs. The exponent-five normal-generator inventory and periodic replay are checked from their original archived records.
+- The archive's `theorem-map.tsv` lists the PDF theorem number and label, the qualified Lean declaration, the repository path, and the declaration's one-based line. Entries for Theorem 9 include its actual arithmetic hypotheses.
+- The archive's `archive-receipts.tsv` gives each Windows file, Linux file, and exact required record as tab-separated columns. The verifier compares each pair after removing carriage returns and checks that the given record occurs. The exponent-five normal-generator inventory and periodic replay are checked from their original archived records.
 - The axiom audit examines all local theorem, definition, and opaque constants loaded by the complete project entry point. Its permitted transitive dependencies are propositional extensionality (`propext`), classical choice (`Classical.choice`), and quotient soundness (`Quot.sound`).
 - The archive check verifies recorded data and their provenance. It does not execute the historical characteristic-31 scan or the frozen exponent-seven and exponent-eight scans. The canceled class-20 and degree-21 tasks have no invocation in this artifact.
-- The two scripts in this directory are the verification entry points for the current manuscript.
+- The two scripts in the extracted verification archive are the verification entry points for the manuscript.

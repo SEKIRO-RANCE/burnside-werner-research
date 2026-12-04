@@ -1,0 +1,5 @@
+HISTORICAL_JOINT_PASS d=5 declarations=3 comparator=0 default=0 NANODA_EXIT 0 NANODA_SECONDS=51.6674735
+HISTORICAL_JOINT_PASS d=6 declarations=3 comparator=0 default=0 NANODA_EXIT 0 NANODA_SECONDS=56.1641057
+HISTORICAL_JOINT_PASS d=7 declarations=3 comparator=0 default=0 NANODA_EXIT 0 NANODA_SECONDS=58.1490795
+HISTORICAL_JOINT_PASS d=8 declarations=3 comparator=0 default=0 NANODA_EXIT 0 NANODA_SECONDS=168.2891127
+STAGE14_HISTORICAL_JOINT_PASS dimensions=4 declarations=12 conditional_on_three_cones=true

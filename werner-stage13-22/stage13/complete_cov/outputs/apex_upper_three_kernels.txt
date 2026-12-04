@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020256256, "job_commit_bytes": 1058930688}
+EXPORTING CovariantApexUpper declarations=1
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 5282131968, "job_commit_bytes": 5336367104}
+EXPORT_BYTES 232587968
+COMPARATOR_BEGIN CovariantApexUpper limit_bytes=10737418240
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=624660 COMPARATOR_SECONDS=62.12
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN CovariantApexUpper
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=461344 DEFAULT_KERNEL_SECONDS=42.20
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN CovariantApexUpper
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 536100864, "job_commit_bytes": 545992704}
+NANODA_EXIT 0 NANODA_SECONDS=30.3052437
+STAGE13_COMPLETE_COV_BATCH_PASS CovariantApexUpper declarations=1 kernels=Comparator,Default,Nanoda

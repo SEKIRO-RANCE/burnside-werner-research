@@ -1,0 +1,35 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=170057728 windows_cap=1200000000 windows_charge=1243057152 linux_cap=0 planned=1413114880 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1426148352 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 703836160
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020878848, "job_commit_bytes": 1060544512}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=526099200 guest_bytes=0 windows_cap=300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12279808, "job_commit_bytes": 25796608}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 526189312 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.2988763
+EXPORT_BEGIN batch=EndToEnd baseline=0 raw_cap=0 module=stage22.d5_triple.lean.Challenge
+EXPORT_ADMISSION_WAIT planned_bytes=3026209792 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=3026238464 guest_bytes=0 windows_cap=2800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2800000000
+EXPORT_STREAM observed_bytes=188664211 written_bytes=0 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 771238 "CommRing.orzechProperty"
+EXPORT_DECLARATION_BYTES 565721 "WernerStage7Scalars.recurrence_crosses"
+EXPORT_DECLARATION_BYTES 370135 "Array.foldlM_toList.aux._unary"
+EXPORT_DECLARATION_BYTES 302320 "_private.ScalarPurification22.0.WernerStage22.round_stats"
+EXPORT_DECLARATION_BYTES 301565 "List.perm_inv_core"
+EXPORT_DECLARATION_BYTES 287433 "WernerStage7Scalars.coherence_from_four_populations"
+EXPORT_DECLARATION_BYTES 276911 "Matrix.exists_rank_normal_form"
+EXPORT_DECLARATION_BYTES 266589 "WernerStage19.d5_historical_right_choi_word_posDef"
+EXPORT_DECLARATION_BYTES 259890 "_private.ScalarBell22.0.WernerStage22.scaling_infimum"
+EXPORT_DECLARATION_BYTES 259121 "WernerStage19.d5_zero_product_index_factor"
+EXPORT_DECLARATION_BYTES 247879 "WernerStage7Scalars.coherence_amplification"
+EXPORT_DECLARATION_BYTES 247462 "_private.AlgebraicSeed22.0.WernerStage22.seed_from_negative_rank_two_algebraic"
+EXPORT_DECLARATION_BYTES 247419 "WernerStage7Scalars.recurrence_from_pair_weights"
+EXPORT_DECLARATION_BYTES 244256 "_private.Mathlib.Data.List.Perm.Lattice.0.List.Perm.bagInter_right._proof_1_3"
+EXPORT_DECLARATION_BYTES 242625 "Matrix.kroneckerMapBilinear_mul_mul"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2601205760, "job_commit_bytes": 2660155392}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3027381248 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 16.1391502
+EXPORT_EXIT 2 bytes=0
+SIZE_TARGET_PASS 1 target_bytes=220000000
+RAW_EXPORT_REMAINS 0

@@ -1,0 +1,4 @@
+SIGNATURE_MATCH d5_rectangular_upper_psd 1
+SIGNATURE_MATCH d5_rectangular_lower_shifted_psd 1
+SIGNATURE_MATCH d5_rectangular_lower_psd 1
+SIGNATURE_MATCH d5_rectangular_partial_psd 1

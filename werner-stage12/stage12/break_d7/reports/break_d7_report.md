@@ -80,7 +80,7 @@ G3 指两侧独立非协变局部映射。八维远离协变模板的初值包�
 从项目根目录复跑。$\mathbb Q$ 为有理数域。前两条把历史种子的边缘证书和 Gram 对偶恢复到 $\mathbb Q$，其中源核等式为 `0/1`。其余命令为浮点探索。所有计算使用已有 `pytorch` 环境，禁止生成 Python 字节缓存，由历史 Windows 作业对象将进程树提交内存限制在 6 GiB。
 
 ```powershell
-$py='Y:/miniconda/envs/pytorch/python.exe'
+$py = (Get-Command python).Source
 $j='./stage12/break_d7/scripts/limit_job.py'
 $s='./stage12/break_d7/scripts'
 $env:OPENBLAS_NUM_THREADS='1'

@@ -1,0 +1,56 @@
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=-1
+\pdfinfo{/Title() /Author() /Subject() /Keywords() /Creator() /Producer()}
+\documentclass[tikz,border=3pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usetikzlibrary{arrows.meta}
+\begin{document}
+\begin{tikzpicture}[
+  x=1cm,y=1cm,
+  statement/.style={
+    draw=black, fill=white, text=black, line width=.45pt,
+    minimum height=8.5mm, text width=3.35cm, inner xsep=3pt, inner ysep=2pt,
+    font=\footnotesize, align=center
+  },
+  result/.style={statement,line width=.8pt},
+  uses/.style={-{Stealth[length=4pt]},draw=black,line width=.45pt}
+]
+\node[statement,text width=6cm] (presentation) at (0,0)
+  {Power presentation and marked homomorphisms};
+\node[result] (small) at (-4.05,-1.2) {Orders of \(B(r,1)\)\\and \(B(r,2)\)};
+\node[statement] (cube) at (0,-1.2) {Cubic commutators\\and coordinates};
+\node[statement] (quartic) at (4.05,-1.2) {Quartic replay and\\permutation model};
+\node[statement] (branch) at (-4.05,-2.4) {Schreier counts\\and branch indices};
+\node[result] (orderthree) at (0,-2.4) {Order and class bound\\of \(B(r,3)\)};
+\node[result] (orderfour) at (4.05,-2.4) {Order and exact class\\of \(B(2,4)\)};
+\node[statement] (fouradjoin) at (-4.05,-3.6) {Quartic finite adjunction};
+\node[result] (fourfinite) at (-4.05,-4.8) {Finiteness of \(B(r,4)\)};
+\node[statement] (closure) at (0,-3.6) {Common-inversion\\closure};
+\node[statement] (finite) at (0,-4.8) {Cube-square law\\and finiteness};
+\node[statement] (reverse) at (4.05,-4.8) {Disjoint power subgroups\\and reverse kernel};
+\node[result,text width=6cm] (ordersix) at (0,-6)
+  {Diagonal isomorphism and order of \(B(r,6)\)};
+\node[result,text width=6cm] (milestone) at (0,-7.2)
+  {Finiteness at all classical exponents};
+
+\draw[uses] (presentation.south) -- (cube.north);
+\draw[uses] (presentation.south) -- (0,-.59) -| (small.north);
+\draw[uses] (presentation.south) -- (0,-.59) -| (quartic.north);
+\draw[uses] (small) -- (branch);
+\draw[uses] (cube) -- (orderthree);
+\draw[uses] (cube.south west) -- ++(0,-.18) -| ([xshift=8mm]branch.north);
+\draw[uses] (cube.east) -- (2.02,-1.2) |- (closure.east);
+\draw[uses] (quartic) -- (orderfour);
+\draw[uses] (presentation.west) -- (-6.7,0) |- (fouradjoin.west);
+\draw[uses] (fouradjoin) -- (fourfinite);
+\draw[uses] (closure) -- (finite);
+\draw[uses] (finite) -- (reverse);
+\draw[uses] (branch.east) -- (-1.98,-2.4) -- ([xshift=-19.8mm]ordersix.north);
+\draw[uses] (reverse.south) |- (ordersix.east);
+\draw[uses] (ordersix) -- (milestone);
+\draw[uses] (fourfinite.south) |- (milestone.west);
+\draw[uses] (small.west) -- (-6.1,-1.2) |- ([yshift=-1mm]milestone.west);
+\end{tikzpicture}
+\end{document}

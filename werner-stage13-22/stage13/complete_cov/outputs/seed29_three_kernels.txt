@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020809216, "job_commit_bytes": 1059123200}
+EXPORTING CovariantSeed29 declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4962144256, "job_commit_bytes": 5016748032}
+EXPORT_BYTES 247370785
+COMPARATOR_BEGIN CovariantSeed29 limit_bytes=8589934592
+Running Lean default kernel on solution
+error: Lean default exited with 1
+Lean default kernel rejected the solution
+Command exited with non-zero status 1
+COMPARATOR_PEAK_KIB=652444 COMPARATOR_SECONDS=57.13
+COMPARATOR_EXIT 1
+DEFAULT_KERNEL_BEGIN CovariantSeed29
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=754912 DEFAULT_KERNEL_SECONDS=96.68
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN CovariantSeed29
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 670912512, "job_commit_bytes": 680652800}
+NANODA_EXIT 0 NANODA_SECONDS=77.06062

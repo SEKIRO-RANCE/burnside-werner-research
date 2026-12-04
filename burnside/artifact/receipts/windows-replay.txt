@@ -1,0 +1,15 @@
+Archived platform receipts and table records agree.
+Theorem-map source lines match.
+compile {"elapsed_milliseconds":1179,"peak_working_set_bytes":5791744,"peak_job_commit_bytes":166137856,"memory_limit_bytes":1073741823,"memory_limit_kind":"job_commit","timeout_seconds":178,"exit_code":0,"timed_out":false}
+
+cpp {"elapsed_milliseconds":45,"peak_working_set_bytes":5746688,"peak_job_commit_bytes":2797568,"memory_limit_bytes":1073741823,"memory_limit_kind":"job_commit","timeout_seconds":178,"exit_code":0,"timed_out":false}
+
+Light finite-model replay matches its receipt.
+compile-wright {"elapsed_milliseconds":2496,"peak_working_set_bytes":5779456,"peak_job_commit_bytes":231292928,"memory_limit_bytes":1073741823,"memory_limit_kind":"job_commit","timeout_seconds":178,"exit_code":0,"timed_out":false}
+
+cpp-wright {"elapsed_milliseconds":78,"peak_working_set_bytes":7135232,"peak_job_commit_bytes":4497408,"memory_limit_bytes":268435455,"memory_limit_kind":"job_commit","timeout_seconds":178,"exit_code":0,"timed_out":false}
+
+Wright finite-model and symbolic replay match their receipt.
+lean {"elapsed_milliseconds":22199,"peak_working_set_bytes":1855373312,"peak_job_commit_bytes":4249366528,"memory_limit_bytes":2147483647,"memory_limit_kind":"working_set","timeout_seconds":178,"exit_code":0,"timed_out":false}
+
+Burnside theorems audited: 2837

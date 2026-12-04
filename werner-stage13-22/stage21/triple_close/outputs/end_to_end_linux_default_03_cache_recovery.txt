@@ -1,0 +1,90 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=103690240 windows_cap=1200000000 windows_charge=1242164224 linux_cap=0 planned=1345854464 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1375177728 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 653467648
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020833792, "job_commit_bytes": 1060749312}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=1476152576 guest_bytes=0 windows_cap=1300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 1300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12230656, "job_commit_bytes": 25751552}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1476246784 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.3168378
+EXPORT_BEGIN EndToEnd raw_limit=400000000 memory_bytes=2980000000 theorem=WernerStage19.npt_bound_entanglement_d5_historical_uncond
+EXPORT_ADMISSION_WAIT planned_bytes=3156369664 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=3159490816 guest_bytes=0 windows_cap=2980000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2980000000
+EXPORT_STREAM observed_bytes=315096987 written_bytes=315096987 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 1125057 "LinearMap.mkContinuous\u2082OfExists._proof_6"
+EXPORT_DECLARATION_BYTES 764285 "CommRing.orzechProperty"
+EXPORT_DECLARATION_BYTES 597417 "_private.Stage7LegacyLifting.0.WernerStage4.phase_sum"
+EXPORT_DECLARATION_BYTES 538690 "WernerStage7Scalars.recurrence_crosses"
+EXPORT_DECLARATION_BYTES 516120 "ContinuousLinearMap.exists_approx_preimage_norm_le"
+EXPORT_DECLARATION_BYTES 414328 "ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse"
+EXPORT_DECLARATION_BYTES 384109 "bernsteinPolynomial.variance"
+EXPORT_DECLARATION_BYTES 370135 "Array.foldlM_toList.aux._unary"
+EXPORT_DECLARATION_BYTES 361562 "Algebra.TensorProduct.mul_assoc"
+EXPORT_DECLARATION_BYTES 351397 "ContinuousLinearEquiv.equivLike._proof_1"
+EXPORT_DECLARATION_BYTES 340607 "WernerStage13.rectangular_weak_effect"
+EXPORT_DECLARATION_BYTES 320850 "Matrix.charpoly_mul_comm'"
+EXPORT_DECLARATION_BYTES 304573 "NonUnitalStarAlgHom.instFunLike._proof_1"
+EXPORT_DECLARATION_BYTES 302421 "_private.stage8.all_d8.lean.Purification.0.WernerStage8.round_stats"
+EXPORT_DECLARATION_BYTES 301565 "List.perm_inv_core"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2812956672, "job_commit_bytes": 2886664192}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3166433536 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 25.4947189
+EXPORT_EXIT 0 raw_bytes=315096987
+EXPORT_SHA256 2E55CAF6F970AAE513E427B3587AE02DB7FE7864A7EC344A5FCCDA0837D363D3
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4123418880 step=WslWarm
+ONE_TIME_PAGE_CACHE_AUTHORIZATION_CONSUMED 2026-12-03T08:52:09.8352422+08:00
+BEFORE_WSL_RESIDENT_BYTES 3814469632 BEFORE_WINDOWS_CHARGE_BYTES 250437632 BEFORE_TOTAL_BYTES 4064907264
+AGGREGATE_ADMISSION step=PageCacheReclaim planned_bytes=4164915456 guest_bytes=3814469632 windows_cap=100000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4171456768 step=PageCacheReclaim WSL_RESIDENT_PEAK_BYTES 3815845888 SECONDS 0.8149976
+PAGE_CACHE_RECLAIM_EXIT 0
+AFTER_WSL_RESIDENT_BYTES 3815845888 AFTER_WINDOWS_CHARGE_BYTES 255635456 AFTER_TOTAL_BYTES 4071481344
+AFTER_5S_WSL_RESIDENT_BYTES 2629251072 AFTER_5S_WINDOWS_CHARGE_BYTES 255553536 AFTER_5S_TOTAL_BYTES 2884804608
+LINUX_DEFAULT_BEGIN EndToEnd memory_bytes=1050000000
+AGGREGATE_ADMISSION step=LinuxDefault planned_bytes=4034845568 guest_bytes=2629251072 windows_cap=100000000 linux_cap=1050000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+PROOF_PROGRESS step=LinuxDefault seconds=30 peak_bytes=3112485120 guest_bytes=2463248384
+PROOF_PROGRESS step=LinuxDefault seconds=60 peak_bytes=3112485120 guest_bytes=2568171520
+PROOF_PROGRESS step=LinuxDefault seconds=90 peak_bytes=3112485120 guest_bytes=2677682176
+PROOF_PROGRESS step=LinuxDefault seconds=120 peak_bytes=3112485120 guest_bytes=2756718592
+PROOF_PROGRESS step=LinuxDefault seconds=150 peak_bytes=3157504256 guest_bytes=2749837312
+PROOF_PROGRESS step=LinuxDefault seconds=180 peak_bytes=3185799424 guest_bytes=2799054848
+PROOF_PROGRESS step=LinuxDefault seconds=210 peak_bytes=3478298880 guest_bytes=3114676224
+PROOF_PROGRESS step=LinuxDefault seconds=240 peak_bytes=3486789888 guest_bytes=3085250560
+PROOF_PROGRESS step=LinuxDefault seconds=270 peak_bytes=3486789888 guest_bytes=3051630592
+PROOF_PROGRESS step=LinuxDefault seconds=300 peak_bytes=3486789888 guest_bytes=3066376192
+PROOF_PROGRESS step=LinuxDefault seconds=330 peak_bytes=3486789888 guest_bytes=3066441728
+PROOF_PROGRESS step=LinuxDefault seconds=360 peak_bytes=3486789888 guest_bytes=3069980672
+PROOF_PROGRESS step=LinuxDefault seconds=390 peak_bytes=3486789888 guest_bytes=3065262080
+PROOF_PROGRESS step=LinuxDefault seconds=420 peak_bytes=3486789888 guest_bytes=3065262080
+PROOF_PROGRESS step=LinuxDefault seconds=450 peak_bytes=3540844800 guest_bytes=2988847104
+PROOF_PROGRESS step=LinuxDefault seconds=480 peak_bytes=3540844800 guest_bytes=2927112192
+PROOF_PROGRESS step=LinuxDefault seconds=510 peak_bytes=3540844800 guest_bytes=3117625344
+PROOF_PROGRESS step=LinuxDefault seconds=540 peak_bytes=3607482624 guest_bytes=3255316480
+PROOF_PROGRESS step=LinuxDefault seconds=570 peak_bytes=3624804608 guest_bytes=3230412800
+PROOF_PROGRESS step=LinuxDefault seconds=600 peak_bytes=3624804608 guest_bytes=3213242368
+PROOF_PROGRESS step=LinuxDefault seconds=630 peak_bytes=3624804608 guest_bytes=3233755136
+PROOF_PROGRESS step=LinuxDefault seconds=660 peak_bytes=3624804608 guest_bytes=3242536960
+PROOF_PROGRESS step=LinuxDefault seconds=690 peak_bytes=3624804608 guest_bytes=3239194624
+PROOF_PROGRESS step=LinuxDefault seconds=720 peak_bytes=3624804608 guest_bytes=3242405888
+PROOF_PROGRESS step=LinuxDefault seconds=750 peak_bytes=3624804608 guest_bytes=3241029632
+PROOF_PROGRESS step=LinuxDefault seconds=780 peak_bytes=3624804608 guest_bytes=3199938560
+PROOF_PROGRESS step=LinuxDefault seconds=810 peak_bytes=3691843840 guest_bytes=2703634432
+PROOF_PROGRESS step=LinuxDefault seconds=840 peak_bytes=3873435904 guest_bytes=3521261568
+PROOF_PROGRESS step=LinuxDefault seconds=870 peak_bytes=3875250432 guest_bytes=3508023296
+PROOF_PROGRESS step=LinuxDefault seconds=900 peak_bytes=3875250432 guest_bytes=3500945408
+PROOF_PROGRESS step=LinuxDefault seconds=930 peak_bytes=3875250432 guest_bytes=3501600768
+PROOF_PROGRESS step=LinuxDefault seconds=960 peak_bytes=3991548160 guest_bytes=2703568896
+PROOF_PROGRESS step=LinuxDefault seconds=990 peak_bytes=4050927872 guest_bytes=2715103232
+PROOF_PROGRESS step=LinuxDefault seconds=1020 peak_bytes=4050927872 guest_bytes=3613077504
+Lean default kernel rejects the solution: while replaying declaration '_private.D5CupTwoCoefficientsA00B08_19.0.WernerStage19.group0Part210._proof_1_1':
+(kernel) application type mismatch
+  id (Eq.refl Bool.true)
+argument has type
+  Eq Bool.true Bool.true
+but function has type
+  failed to pretty print expression (use 'set_option pp.rawOnError true' for raw representation)
+Command exited with non-zero status 1
+LINUX_DEFAULT_PEAK_KIB=1446512 LINUX_DEFAULT_SECONDS=1023.00
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4050927872 step=LinuxDefault WSL_RESIDENT_PEAK_BYTES 3700240384 SECONDS 1023.6516287
+LINUX_DEFAULT_EXIT 1
+RAW_EXPORT_REMAINS 0

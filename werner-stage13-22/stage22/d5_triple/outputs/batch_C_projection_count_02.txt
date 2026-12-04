@@ -1,0 +1,35 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=154660864 windows_cap=1200000000 windows_charge=1243134976 linux_cap=0 planned=1397795840 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1398471680 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 674160640
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020817408, "job_commit_bytes": 1060507648}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=495293184 guest_bytes=0 windows_cap=300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12242944, "job_commit_bytes": 25571328}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 495342336 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.2730454
+EXPORT_BEGIN batch=C baseline=0 raw_cap=0 module=D5PhysicalCones22
+EXPORT_ADMISSION_WAIT planned_bytes=2995342336 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=2995358720 guest_bytes=0 windows_cap=2800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2800000000
+EXPORT_STREAM observed_bytes=116022971 written_bytes=0 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 292830 "List.perm_inv_core"
+EXPORT_DECLARATION_BYTES 259042 "WernerStage19.d5_zero_product_index_factor"
+EXPORT_DECLARATION_BYTES 247848 "_private.Mathlib.Algebra.Order.Field.Basic.0.mul_self_inj_of_nonneg._proof_1_1"
+EXPORT_DECLARATION_BYTES 232858 "_private.Mathlib.Data.List.Perm.Lattice.0.List.Perm.bagInter_right._proof_1_3"
+EXPORT_DECLARATION_BYTES 195072 "_private.CupColumnProjection22.0.WernerStage22.column_projection"
+EXPORT_DECLARATION_BYTES 188836 "_private.D5CanonicalTwoOutputBounds19.0.WernerStage19.d5_canonical_two_output_lt._proof_1_1"
+EXPORT_DECLARATION_BYTES 183568 "LinearEquiv.noConfusion"
+EXPORT_DECLARATION_BYTES 181815 "WernerStage19.d5CanonicalOneContractionBlock0"
+EXPORT_DECLARATION_BYTES 180700 "WernerStage19.d5AdjointIndices"
+EXPORT_DECLARATION_BYTES 170494 "WernerStage19.d5CanonicalOneContractionBlock60"
+EXPORT_DECLARATION_BYTES 168224 "Nat.Internal.Linear.Poly.of_denote_eq_cancelAux"
+EXPORT_DECLARATION_BYTES 162776 "_private.Mathlib.Data.Set.Pairwise.Basic.0.Set.pairwise_union._proof_1_2"
+EXPORT_DECLARATION_BYTES 158988 "WernerStage19.D5CupLayer2PTHistorical19.weights"
+EXPORT_DECLARATION_BYTES 158836 "Lean.Omega.Constraint.combine_sat"
+EXPORT_DECLARATION_BYTES 158216 "WernerStage18.d5CrossComponents"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1634119680, "job_commit_bytes": 1679175680}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2995375104 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 10.2343557
+EXPORT_EXIT 2 bytes=0
+SIZE_TARGET_PASS 0 target_bytes=100000000
+RAW_EXPORT_REMAINS 0

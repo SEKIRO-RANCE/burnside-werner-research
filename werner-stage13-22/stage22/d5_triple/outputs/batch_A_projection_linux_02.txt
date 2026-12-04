@@ -1,0 +1,88 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=111198208 windows_cap=1200000000 windows_charge=1243061248 linux_cap=0 planned=1354259456 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1376562176 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 654761984
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020850176, "job_commit_bytes": 1060880384}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=478335744 guest_bytes=0 windows_cap=300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12283904, "job_commit_bytes": 25804800}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 481547008 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.309528
+EXPORT_BEGIN batch=A baseline=0 raw_cap=400000000 module=D5PhysicalCones22
+EXPORT_ADMISSION_WAIT planned_bytes=2981637120 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=2984594432 guest_bytes=0 windows_cap=2800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2800000000
+EXPORT_STREAM observed_bytes=115868977 written_bytes=115868977 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 292830 "List.perm_inv_core"
+EXPORT_DECLARATION_BYTES 259042 "WernerStage19.d5_zero_product_index_factor"
+EXPORT_DECLARATION_BYTES 247848 "_private.Mathlib.Algebra.Order.Field.Basic.0.mul_self_inj_of_nonneg._proof_1_1"
+EXPORT_DECLARATION_BYTES 232858 "_private.Mathlib.Data.List.Perm.Lattice.0.List.Perm.bagInter_right._proof_1_3"
+EXPORT_DECLARATION_BYTES 195072 "_private.CupColumnProjection22.0.WernerStage22.column_projection"
+EXPORT_DECLARATION_BYTES 188836 "_private.D5CanonicalTwoOutputBounds19.0.WernerStage19.d5_canonical_two_output_lt._proof_1_1"
+EXPORT_DECLARATION_BYTES 183568 "LinearEquiv.noConfusion"
+EXPORT_DECLARATION_BYTES 181815 "WernerStage19.d5CanonicalOneContractionBlock0"
+EXPORT_DECLARATION_BYTES 180700 "WernerStage19.d5AdjointIndices"
+EXPORT_DECLARATION_BYTES 170494 "WernerStage19.d5CanonicalOneContractionBlock60"
+EXPORT_DECLARATION_BYTES 168224 "Nat.Internal.Linear.Poly.of_denote_eq_cancelAux"
+EXPORT_DECLARATION_BYTES 164139 "WernerStage19.D5CupLayer2UpperHistorical19.weights"
+EXPORT_DECLARATION_BYTES 162776 "_private.Mathlib.Data.Set.Pairwise.Basic.0.Set.pairwise_union._proof_1_2"
+EXPORT_DECLARATION_BYTES 158836 "Lean.Omega.Constraint.combine_sat"
+EXPORT_DECLARATION_BYTES 158216 "WernerStage18.d5CrossComponents"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1634234368, "job_commit_bytes": 1678610432}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2989616128 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 10.3912096
+EXPORT_EXIT 0 bytes=115868977
+EXPORT_SHA256 EC247303E725221DA44BB2D5F35FD5593CC1DB3546A91416201F3470E4B9E328
+SIZE_TARGET_PASS 0 target_bytes=100000000
+AGGREGATE_ADMISSION step=WslReady planned_bytes=281940224 guest_bytes=0 windows_cap=100000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3875307776 step=WslReady WSL_RESIDENT_PEAK_BYTES 3582013440 SECONDS 13.1363492
+ONE_TIME_PAGE_CACHE_AUTHORIZATION_CONSUMED 2026-12-03T12:10:22.8544050+08:00
+BEFORE_WSL_RESIDENT_BYTES 3548393472 BEFORE_WINDOWS_CHARGE_BYTES 220516352 BEFORE_TOTAL_BYTES 3768909824
+AGGREGATE_ADMISSION step=PageCacheReclaim planned_bytes=3873259776 guest_bytes=3552718848 windows_cap=100000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4004020480 step=PageCacheReclaim WSL_RESIDENT_PEAK_BYTES 3681497088 SECONDS 0.7303276
+PAGE_CACHE_RECLAIM_EXIT 0
+AFTER_WSL_RESIDENT_BYTES 3681497088 AFTER_WINDOWS_CHARGE_BYTES 222523392 AFTER_TOTAL_BYTES 3904020480
+AFTER_5S_WSL_RESIDENT_BYTES 2696491008 AFTER_5S_WINDOWS_CHARGE_BYTES 224886784 AFTER_5S_TOTAL_BYTES 2921377792
+COMPARATOR_INPUT same export on both sides
+AGGREGATE_ADMISSION step=Comparator planned_bytes=4267265408 guest_bytes=2696491008 windows_cap=100000000 linux_cap=1250000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+PROOF_PROGRESS step=Comparator seconds=30 peak_bytes=3175743744 guest_bytes=2658480128
+PROOF_PROGRESS step=Comparator seconds=60 peak_bytes=3175743744 guest_bytes=2701668352
+PROOF_PROGRESS step=Comparator seconds=90 peak_bytes=3175743744 guest_bytes=2741972992
+Running Lean default kernel on solution
+PROOF_PROGRESS step=Comparator seconds=120 peak_bytes=3175743744 guest_bytes=2840735744
+PROOF_PROGRESS step=Comparator seconds=150 peak_bytes=3274633472 guest_bytes=2957062144
+PROOF_PROGRESS step=Comparator seconds=180 peak_bytes=3807047936 guest_bytes=3426234368
+PROOF_PROGRESS step=Comparator seconds=210 peak_bytes=3807047936 guest_bytes=3443011584
+PROOF_PROGRESS step=Comparator seconds=240 peak_bytes=3807047936 guest_bytes=3427872768
+PROOF_PROGRESS step=Comparator seconds=270 peak_bytes=3807047936 guest_bytes=3411226624
+PROOF_PROGRESS step=Comparator seconds=300 peak_bytes=3807047936 guest_bytes=3469946880
+PROOF_PROGRESS step=Comparator seconds=330 peak_bytes=3807047936 guest_bytes=3444060160
+PROOF_PROGRESS step=Comparator seconds=360 peak_bytes=3807047936 guest_bytes=3441635328
+PROOF_PROGRESS step=Comparator seconds=390 peak_bytes=3807047936 guest_bytes=3441897472
+PROOF_PROGRESS step=Comparator seconds=420 peak_bytes=3807047936 guest_bytes=3440914432
+PROOF_PROGRESS step=Comparator seconds=450 peak_bytes=3807047936 guest_bytes=3445239808
+PROOF_PROGRESS step=Comparator seconds=480 peak_bytes=3807047936 guest_bytes=3444977664
+PROOF_PROGRESS step=Comparator seconds=510 peak_bytes=3807047936 guest_bytes=3446681600
+PROOF_PROGRESS step=Comparator seconds=540 peak_bytes=3807047936 guest_bytes=3430297600
+PROOF_PROGRESS step=Comparator seconds=570 peak_bytes=3807047936 guest_bytes=3420532736
+PROOF_PROGRESS step=Comparator seconds=600 peak_bytes=3807047936 guest_bytes=3183947776
+PROOF_PROGRESS step=Comparator seconds=630 peak_bytes=3807047936 guest_bytes=2931306496
+Lean default kernel rejected the solution
+error: Lean default exited with 139
+Command exited with non-zero status 1
+COMPARATOR_PEAK_KIB=364696 COMPARATOR_SECONDS=639.60
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3887554816 step=Comparator WSL_RESIDENT_PEAK_BYTES 3570675712 SECONDS 639.8062789
+COMPARATOR_EXIT 1
+AGGREGATE_WAIT step=LinuxDefault planned_bytes=5438083200 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=LinuxDefault planned_bytes=4537553024 guest_bytes=2670014464 windows_cap=100000000 linux_cap=1550000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+PROOF_PROGRESS step=LinuxDefault seconds=30 peak_bytes=2992230656 guest_bytes=2673487872
+Command exited with non-zero status 139
+LINUX_DEFAULT_PEAK_KIB=291064 LINUX_DEFAULT_SECONDS=50.83
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3082002688 step=LinuxDefault WSL_RESIDENT_PEAK_BYTES 2764386304 SECONDS 51.3317865
+DEFAULT_KERNEL_EXIT 139 platform=Linux
+AGGREGATE_ADMISSION step=Nanoda planned_bytes=4042607360 guest_bytes=2724933632 windows_cap=100000000 linux_cap=1000000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+double free or corruption (out)
+Command exited with non-zero status 134
+LINUX_NANODA_PEAK_KIB=142820 LINUX_NANODA_SECONDS=6.99
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3043729664 step=Nanoda WSL_RESIDENT_PEAK_BYTES 2725982208 SECONDS 6.7447637
+NANODA_EXIT 134
+RAW_EXPORT_REMAINS 0

@@ -1,0 +1,51 @@
+\section{Constant-width all-copy NPT intervals in every dimension above seven}\label{sec:transfer}
+
+The decay in Theorem~\ref{thm:asym} concerns direct production at dimension \(d\). A separable postprocessing operation can use a state produced in another dimension. The swap expectation in \eqref{eq:rate} identifies exactly what survives this change of dimension.
+
+\begin{theorem}\label{thm:interval}
+Take a row of Table~\ref{tab:seeds} with seed dimension \(m\) and rate \(r_m\). For every \(d\ge m\), every integer \(k\ge1\) and every \(\alpha\in[A_d(r_m),1]\), the form \(Q_{d,k}(\alpha;X)\) is nonnegative for every \(X\) of rank at most two. The subinterval \([A_d(r_m),-1/d)\) consists of NPT bound entangled states.
+\end{theorem}
+
+\begin{table}[htbp]\centering\small
+\caption{Rational all-copy seeds and their lifts. The rates are exact swap expectations. The seed in the last row is chosen for its small rational certificate; Theorem~\ref{thm:ends} separately gives the optimal algebraic rate.}\label{tab:seeds}
+\begin{tabular}{@{}rccc@{}}\toprule
+\(m\)&Seed \(\alpha_m\)&\(r_m\)&Left endpoint for \(d\ge m\)\\\midrule
+8 & \(-364411480631/2748323322110\)&\(166968522938/21622175096249\)&\(A_d(r_8)\)\\
+9 & \(-19/151\)&\(1/67\)&\(-(d+67)/(67d+1)\)\\
+29 & \(-58/769\)&\(913/22243\)&\(A_d(r_{29})\)\\\bottomrule
+\end{tabular}\end{table}
+
+\paragraph{A finite realization of the Werner average.}
+Embed both local copies of \(\mathbb C^m\) into the same coordinates in \(\mathbb C^d\). The embedding intertwines the two swaps, so both the trace and the swap trace are unchanged. Werner's \(U\otimes U\) average projects onto the linear span of \(I,F\)~\cite{werner1989}. Here the same output is reached with an explicit finite ensemble in every dimension, which permits a literal sum of product branches at every copy count.
+
+First apply independent random fourth-root phases on each coordinate, with the same diagonal unitary on both sides. A matrix entry indexed by \((i,j)\), \((k,l)\) acquires a character whose exponent at each label lies in \([-2,2]\). Averaging makes it zero unless the multiplicities of every label match. Average next over simultaneous permutations of the \(d\) labels. Only three orbit values remain, corresponding to equal labels, unequal diagonal labels, and swapped unequal labels. The resulting matrix lies in the span of \(I,F,D_0\), where \(D_0=\sum_i\ket{ii}\langle ii|\).
+
+Finally conjugate by the tensor square of the discrete Fourier matrix \(W_{ax}=d^{-1/2}e^{2\pi i ax/d}\) and repeat the phase average. Character orthogonality makes \(W\) unitary. On the surviving entries the image of \(D_0\) is \((I+F-D_0)/d\); explicitly each of its \(d\) summands contributes \(d^{-2}\). Mix this last operation with the identity with respective weights \(d/(d+1)\) and \(1/(d+1)\). Both operations fix \(I,F\), and the mixture sends \(D_0\) to \((I+F)/(d+1)\).
+
+For any complex matrix \(\tau\), let \(s=\tr\tau,\ h=\tr(F\tau)\). Every branch preserves these two numbers. Solving for the two coefficients in the output gives
+\begin{equation}
+ {\cal T}_d(\tau)=\frac{ds-h}{d(d^2-1)}I+\frac{dh-s}{d(d^2-1)}F. \label{eq:twirl}
+\end{equation}
+For the embedded seed \(s=1,\ h=-r_m\), this is precisely \(\rhoW(d,A_d(r_m))\).
+
+\begin{proof}[Proof of Theorem~\ref{thm:interval}]
+At the seed, let \(\tau\) be the unnormalized two-qubit output of any finite sum of product Kraus branches on \(k\) copies. A Kraus branch is a matrix congruence representing a possible measurement outcome. For a positive success trace, the seed certificates give
+\begin{equation}
+ \langle\Bell|\tau|\Bell\rangle\le f_*\tr\tau,\qquad
+ \ket{\Bell}=(\ket{00}+\ket{11})/\sqrt2,\qquad f_*=(1+\sqrt2)/4. \label{eq:bell}
+\end{equation}
+The eight-dimensional seed sharpens Faisal's \(-3/23\). The nine-dimensional Choi factors use \((a,t,b,c)=(8,5,9,19)\). At 29 the ratio \(t/a=7/11\) admits the rational seed in the table. In each case the checked representative-block certificates give \eqref{eq:certificate}, and the ordinary tensor-power argument gives \eqref{eq:bell}. The trace test includes postselection; a nonzero positive output has positive trace. A tensor product or composition of finite sums of product branches is again such a sum. Composing any proposed output protocol with the embedding and \eqref{eq:twirl} therefore gives \eqref{eq:bell} for the lifted endpoint. By the filter and purification argument in Appendix~\ref{sec:bridge}, a negative rank-two expectation at any finite \(k\) would violate this inequality at a finite copy count.
+
+For \(\alpha_0=A_d(r_m)\le\alpha\le0\), write \(I+\alpha u_du_d^*\) as a convex combination of \(I+\alpha_0u_du_d^*\) and \(I\). In the tensor power expansion, contracting an identity site against a product basis retains a sum of squared-form evaluations on vectors of Schmidt rank at most two. Every term is nonnegative by the endpoint assertion for the remaining sites; the term with none remaining is a squared norm. For \(\alpha\ge0\) the partial transpose itself is positive. Equation~\eqref{eq:werner} identifies exactly which states in this interval are NPT.
+\end{proof}
+
+The widths of the three NPT intervals are
+\[
+ -1/d-A_d(r_m)=\frac{r_m(d^2-1)}{d(d+r_m)}\longrightarrow r_m.
+\]
+The limiting widths increase from \(0.00772210\) through \(1/67\) to \(0.04104662\). In particular \(67r_{29}=61171/22243>11/4\). A direct seed with a weaker rate in a higher dimension does not supersede a lower-dimensional seed after the finite average. An earlier explicit direct curve, \(\alpha=-21/(20d+1)\) for \(d\ge8\), has rate \(1/(20d+21)\), which tends to zero. Its all-copy property also follows by embedding one dimension at a time: for \(R_d=(20d+1)I-21F\), sum the embeddings omitting one coordinate in turn, then add \(20(d-1)\sum_{i\ne j}\ket{ij}\langle ij|\). The resulting operator is \((d-1)R_{d+1}\), entry by entry.
+
+\subsection{Discarding systems and compressing coordinates}
+For a joint state of two local pairs of registers, local partial trace is a finite sum of product maps obtained by contracting ancillary basis vectors. Tensor these maps independently at the \(k\) sites. Every positive-trace output after discarding is already an allowed output before discarding, so it inherits \eqref{eq:bell}. If the joint state is covariant under a common physical unitary accompanied by auxiliary unitaries, the auxiliary unitaries disappear under the trace. The invariant marginal has Werner form. More generally, any retained marginal with \(\tr(F\tau)<0\) produces an NPT Werner state by \eqref{eq:twirl} and inherits the same all-copy conclusion. The sign is a condition on the \emph{retained} registers.
+
+There is a second direction of transfer. For \(2\le d'\le d\), pad the coefficient matrix of a \(d'\)-dimensional test vector by zero outside the coordinate subspace at every site. Its rank and every partial-trace norm in \eqref{eq:q} are preserved. Thus all-copy undistillability in dimension \(d\) at a fixed \(\alpha\) implies it in dimension \(d'\) at the \emph{same} \(\alpha\). For a seven-dimensional NPT conclusion one would need \(\alpha<-1/7\). The eight-dimensional endpoint lies above that threshold. Indeed, a single-copy compression of a Werner state onto supports of local rank at most \(m\) is positive under partial transpose (PPT) when \(\alpha\ge-1/m\), since \(|\langle u_d,\psi\rangle|^2\le m\|\psi\|^2\) on the pulled-back support. This explains why changing dimension upward by preserving the swap expectation has a different physical effect from lowering the dimension at fixed \(\alpha\).

@@ -1,0 +1,22 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020276736, "job_commit_bytes": 1058967552}
+EXPORTING SixSiteLimitComparison17 declarations=2
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4752703488, "job_commit_bytes": 4791549952}
+EXPORT_BYTES 53983524
+COMPARATOR_BEGIN SixSiteLimitComparison17
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=228332 COMPARATOR_SECONDS=21.52
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN SixSiteLimitComparison17
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=184032 DEFAULT_KERNEL_SECONDS=16.58
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN SixSiteLimitComparison17 limit_seconds=600
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 138244096, "job_commit_bytes": 150048768}
+NANODA_EXIT 0 NANODA_SECONDS=9.1856049
+COMPRESSED_PROOF_BYTES 14374367
+STAGE17_BATCH_PASS SixSiteLimitComparison17 declarations=2 kernels=Comparator,Default,Nanoda

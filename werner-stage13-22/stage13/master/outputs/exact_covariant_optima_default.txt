@@ -1,0 +1,7 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020882944, "job_commit_bytes": 1059172352}
+DEFAULT_KERNEL_BEGIN ExactCovariantOptima13
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=1434796 DEFAULT_KERNEL_SECONDS=5952.49
+DEFAULT_KERNEL_EXIT 0
+STAGE13_BATCH_PASS ExactCovariantOptima13 declarations=4 kernels=Default

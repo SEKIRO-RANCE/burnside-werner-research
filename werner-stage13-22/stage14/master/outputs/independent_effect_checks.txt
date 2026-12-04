@@ -1,0 +1,30 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 4294967296
+{"out_of_range_control": {"d": 2, "alpha": "-51/100", "rank_two_partial_transpose_form": "-1/25"}}
+{"d": 5, "copies": 1, "alpha": "-699957698108888073728031963/3473324872956456747047932453", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 5, "copies": 2, "alpha": "-699957698108888073728031963/3473324872956456747047932453", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 6, "copies": 1, "alpha": "-453458380062532001904789036/2390391211493063476875577889", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 6, "copies": 2, "alpha": "-453458380062532001904789036/2390391211493063476875577889", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 7, "copies": 1, "alpha": "-1878235134993826782089924917/10472400937659520286873094622", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 7, "copies": 2, "alpha": "-1878235134993826782089924917/10472400937659520286873094622", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 8, "copies": 1, "alpha": "-194523974340492123582923326/1140386925364577457903466279", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 8, "copies": 2, "alpha": "-194523974340492123582923326/1140386925364577457903466279", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 9, "copies": 1, "alpha": "-1025186473684893511638550311/6286749114338322926622279335", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 9, "copies": 2, "alpha": "-1025186473684893511638550311/6286749114338322926622279335", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 10, "copies": 1, "alpha": "-29478753305454823677495847/188133060516807812727094096", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 10, "copies": 2, "alpha": "-29478753305454823677495847/188133060516807812727094096", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 12, "copies": 1, "alpha": "-514332477712750035384648949/3515083262034518399863784551", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 12, "copies": 2, "alpha": "-514332477712750035384648949/3515083262034518399863784551", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 16, "copies": 1, "alpha": "-258346956162424919813828368/1969271684755243428213730753", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 16, "copies": 2, "alpha": "-258346956162424919813828368/1969271684755243428213730753", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 24, "copies": 1, "alpha": "-96509997308660648065268780/872076805438850984886767283", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 24, "copies": 2, "alpha": "-96509997308660648065268780/872076805438850984886767283", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 29, "copies": 1, "alpha": "-121442230166931948096654794/1193248305274193313806418473", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 29, "copies": 2, "alpha": "-121442230166931948096654794/1193248305274193313806418473", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 32, "copies": 1, "alpha": "-96470293200167677622315234/979577196749095477131509251", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 32, "copies": 2, "alpha": "-96470293200167677622315234/979577196749095477131509251", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4196835328, "job_commit_bytes": 4208590848}
+WINDOWS_JOB_COMMIT_CAP_BYTES 4294967296
+{"out_of_range_control": {"d": 2, "alpha": "-51/100", "rank_two_partial_transpose_form": "-1/25"}}
+{"d": 20, "copies": 1, "alpha": "-151795615515807108296294023/1257589780732745339598455161", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+{"d": 20, "copies": 2, "alpha": "-151795615515807108296294023/1257589780732745339598455161", "trials": 48, "effect_rank": 2, "Gaussian_integer": true}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4195155968, "job_commit_bytes": 4206854144}

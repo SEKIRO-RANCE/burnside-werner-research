@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these papers, proofs, or certificates, please cite this release."
+title: "Burnside Groups and Werner States: Papers and Formal Verification"
+type: software
+authors:
+  - given-names: Xinchen
+    family-names: Yang
+version: "2.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/SEKIRO-RANCE/burnside-werner-research"
+url: "https://github.com/SEKIRO-RANCE/burnside-werner-research/tree/v2.0"
+keywords:
+  - Burnside groups
+  - Werner states
+  - bound entanglement
+  - Lean 4
+references:
+  - type: article
+    authors:
+      - given-names: Islam
+        family-names: Faisal
+    title: "Bound Entanglement with Negative Partial Transpose Exists in Every Local Dimension at Least Three"
+    year: 2026
+    url: "https://arxiv.org/abs/2611.34921v2"

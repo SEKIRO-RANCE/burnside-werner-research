@@ -1,0 +1,113 @@
+{
+  "independent_starts": 200,
+  "alternating_half_steps": 400,
+  "half_steps_passing_float_cone_checks": 69,
+  "starts_with_a_checked_half_step": 41,
+  "negative_estimates_rejected_by_cones": 42,
+  "checked_negative_estimates": 0,
+  "best_checked_P1": {
+    "start": 27,
+    "start_family": "relaxation_component",
+    "half": 2,
+    "side": 0,
+    "status": "Solved",
+    "P1": 0.07359546207751498,
+    "P2": 0.018398865519378745,
+    "normalized_trace": 1.0000000000000024,
+    "minimum_cone_eigenvalues": [
+      0.0,
+      -2.6078127049184716E-08,
+      -2.8755747125219757E-08,
+      -3.153302081974394E-08
+    ],
+    "primal_residual": 4.6758139157855094E-08,
+    "dual_residual": 1.716678503616437E-08,
+    "checked": true,
+    "primal_objective": 0.07359546207751502,
+    "dual_lower_at_fixed_anchor": 0.07359542233450422,
+    "seconds": 7.0541127
+  },
+  "best_checked_P2": {
+    "start": 27,
+    "start_family": "relaxation_component",
+    "half": 2,
+    "side": 0,
+    "status": "Solved",
+    "P1": 0.07359546207751498,
+    "P2": 0.018398865519378745,
+    "normalized_trace": 1.0000000000000024,
+    "minimum_cone_eigenvalues": [
+      0.0,
+      -2.6078127049184716E-08,
+      -2.8755747125219757E-08,
+      -3.153302081974394E-08
+    ],
+    "primal_residual": 4.6758139157855094E-08,
+    "dual_residual": 1.716678503616437E-08,
+    "checked": true,
+    "primal_objective": 0.07359546207751502,
+    "dual_lower_at_fixed_anchor": 0.07359542233450422,
+    "seconds": 7.0541127
+  },
+  "solver_seconds_total": 2716.3531559000016,
+  "statuses": [
+    {
+      "Name": "AlmostSolved",
+      "Count": 100
+    },
+    {
+      "Name": "MaxTime",
+      "Count": 259
+    },
+    {
+      "Name": "NumericalError",
+      "Count": 9
+    },
+    {
+      "Name": "Solved",
+      "Count": 32
+    }
+  ],
+  "start_families": [
+    {
+      "Name": "feasible_pin_neighborhood",
+      "Count": 82
+    },
+    {
+      "Name": "identity",
+      "Count": 1
+    },
+    {
+      "Name": "random_near_local_boundary",
+      "Count": 81
+    },
+    {
+      "Name": "relaxation_component",
+      "Count": 36
+    }
+  ],
+  "strict_start_half_steps": 8,
+  "strict_start_checked_steps": 8,
+  "strict_start_best_checked": {
+    "start": 200,
+    "start_family": "strict_rational_product",
+    "half": 8,
+    "side": 1,
+    "status": "Solved",
+    "P1": 0.03220619198007329,
+    "P2": 0.008051547995018322,
+    "normalized_trace": 1.0000000000000002,
+    "minimum_cone_eigenvalues": [
+      0.0,
+      -5.728847025299985E-09,
+      -6.494054471268789E-09,
+      -7.393505983631121E-09
+    ],
+    "primal_residual": 3.829969382945949E-08,
+    "dual_residual": 5.025676202232703E-09,
+    "checked": true,
+    "primal_objective": 0.03220619198007328,
+    "dual_lower_at_fixed_anchor": 0.032206181701590224,
+    "seconds": 12.3376609
+  }
+}

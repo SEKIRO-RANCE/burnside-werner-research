@@ -1,0 +1,39 @@
+\section{Machine-checked verification and semantic faithfulness}\label{sec:verify}
+
+The proof kernel checks a statement about finite matrices. The physical content depends on which matrix indices are transposed, which tensor order is used, and whether the test vectors can be entangled across copies on each local side. Table~\ref{tab:semantics} identifies the definitions in the fixed eight-dimensional trust root \path{Challenge.lean}. The general-dimension statements use the same word-index partial traces via a proved reindexing identity. In particular \(X\) may be a joint matrix on \(k\) registers. The bound on its rank is a bipartite Schmidt-rank restriction and imposes no factorization across the \(k\) sites.
+
+\begin{table}[htbp]\centering\small
+\caption{Semantic faithfulness of the trust root. The left column uses source names in the \texttt{WernerStage7} namespace. \(S\) includes the unnormalized source \(u_d\); \(\tau\) is the unnormalized output.}\label{tab:semantics}
+\begin{tabularx}{\linewidth}{@{}>{\raggedright\arraybackslash}p{.40\linewidth}X@{}}\toprule
+Lean definition or predicate & Corresponding matrix expression or quantifier\\\midrule
+\path{swapMatrix}, \path{werner8Pair}, \path{rhoW8} & \(F_{ij,kl}=\delta_{il}\delta_{jk}\), \((23I-3F)/1448\); the flat \(64\times64\) matrix differs only by a bijection.\\
+\path{IsState}, \path{transposeRight}, \path{IsNPT} & \(\rho\succeq0,\ \tr\rho=1\). Right transpose has entry \(\rho_{il,kj}\); NPT means \(\exists v:\operatorname{Re}(v^*\rho^\Gamma v)<0\).\\
+\path{Index}, \path{rhoCopies} & A word is a function from copy positions to basis labels. Matrix entries are products of single-site entries, with all Alice and all Bob indices collected.\\
+\path{krausBranch}, \path{separableOutput} & \(\tau=\sum_i(A_i\otimes B_i)\rho^{\otimes k}(A_i\otimes B_i)^*\); local filters are arbitrary two-row complex matrices.\\
+\path{bellNumerator}, \path{bellBound}, \path{MainA} & \(\langle\Bell|\tau|\Bell\rangle\), \(f_*=(1+\sqrt2)/4\); inequality \eqref{eq:bell} for \(k\ge1\), any finite sum with positive trace.\\
+\path{splice}, \path{partialTrace}, \path{frobeniusSq} & Insert the same summed word into both indices on \(S\); the sum of squared moduli gives \(\|\tr_S X\|_{\rm F}^2\).\\
+\path{qWord}, \path{wordIndex}, \path{Q_dk} & Equation~\eqref{eq:q} on words, transported along a bijection to flat indices in \(\{0,\ldots,d^k-1\}\).\\
+\path{IsUndistillable}, \path{MainB} & Nonnegativity for every complex \(X\) of rank at most two; at the seed this is quantified over every \(k\ge1\).\\
+\path{choiL}, \path{choiM}, \path{familyChoi}, \path{transposeInput} &
+\(aI-tF,\ bI+cu_du_d^*\), their reordered product \(J\), and \((Q^{\Gamma_{\rm in}})_{ia,jb}=Q_{ja,ib}\).\\
+\path{appendixJ}, \path{appendixQ}, \path{AppendixA} & Concrete matrices at the original seed, the three positive cones and \((J-Q)S=0\), with a positive integer scaling in the Gram tests.\\
+\path{omega}, \path{LowerDimensionalNoGo} & The split block \(\Omega_1(v)\) and a negative quadratic witness under \eqref{eq:cp} and an NPT output for each \(2\le d\le7\).\\
+\bottomrule\end{tabularx}
+\end{table}
+\FloatBarrier
+
+Lean~4 is a proof assistant whose kernel checks proof terms~\cite{lean2021}. Mathlib supplies the matrix and algebra libraries~\cite{mathlib436}. Comparator compares declaration types against independently fixed statements, checks the axiom dependencies and invokes kernel replay. Separate runs use the default Lean kernel directly and Nanoda, an independently implemented checker for the same exported proof language. These are three replay paths, with two kernel implementations. The exported main statements use only \path{propext} (propositional extensionality), \path{Classical.choice} (choice) and \path{Quot.sound} (quotient soundness).
+
+The 29-dimensional seed and interval declarations, the coordinate compression and the direct-family matrix upper bounds have successful receipts on all three paths. The direct explicit family for \(d\ge2^{20}\) has a 37-declaration assembly replay including the 21 matrix identities and the all-copy conclusion. The local-discard and covariance steps, the isolated sextic root, the limiting compressions and their common equality point have separate receipts. The original low-dimensional obstruction and the eight- and nine-dimensional interval lifts have Lean and Comparator receipts. The degree-seven optimality certificates, the finite comparison across dimensions and the complete sharp limiting argument use exact arithmetic and analysis. This separation allows the optimum to be checked without rebuilding a proof-assistant library.
+
+\paragraph{Data availability.}
+The original trust root, proof terms in source form, verification instructions, collected endpoint certificates, limiting proof and archived replay results are identified in the public research repository~\cite{certificates}. The accompanying electronic supplement includes the exact finite-dimensional certificates and their matrix-generation dependencies, the rational peak comparisons and the independent evidence for the limiting construction. The two endpoint files \path{endpoint_exact_8.json} and \path{endpoint_exact_29.json} encode field coefficients and dual factors. A reader can reproduce the primal and dual signs without running the optimization that generated them.
+
+\paragraph{Acknowledgments.}
+The author thanks Islam Faisal for the eight-dimensional example, the four-parameter covariant approach and the all-copy certificate in Appendix~A of Ref.~\cite{faisal2026}. The author also thanks the developers of Lean, Mathlib, Comparator and Nanoda.
+
+\paragraph{Funding and conflicts of interest.}
+The author received no funding for this work and declares no competing interests.
+
+\paragraph{AI use disclosure.}
+The author used OpenAI Codex for proof exploration, formal proof engineering, checking proposed certificates and editing the manuscript. The author takes full responsibility for the definitions, derivations, verification and final text.

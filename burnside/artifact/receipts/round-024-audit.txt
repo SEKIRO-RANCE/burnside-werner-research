@@ -1,0 +1,11 @@
+Retained round-seventeen outputs match their independent platform records. Historical proof receipts were read without rerunning searches.
+light C++20 pair passed: 67 ms / 5906432 bytes on Windows, 0.05 s / 3836 KiB in Linux.
+wright C++20 pair passed: 112 ms / 7196672 bytes on Windows, 0.10 s / 4832 KiB in Linux.
+wright-closure C++20 pair passed: 1230 ms / 22474752 bytes on Windows, 1.04 s / 21068 KiB in Linux.
+wright-final-falsifier C++20 pair passed: 841 ms / 23150592 bytes on Windows, 0.76 s / 21264 KiB in Linux.
+wright-closure-probe C++20 pair passed: 3071 ms / 27619328 bytes on Windows, 2.72 s / 27320 KiB in Linux.
+wright-eq9-probe C++20 pair passed: 8767 ms / 44072960 bytes on Windows, 9.84 s / 49572 KiB in Linux.
+wright-final-rank C++20 pair passed: 14447 ms / 36831232 bytes on Windows, 13.72 s / 44884 KiB in Linux.
+Windows Lean checks pinned to logical processor 24.
+Lean standard-axiom audit passed for 3716 library theorems.
+Round-twenty-four unified audit exit code 0.

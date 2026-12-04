@@ -1,0 +1,9 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020264448, "job_commit_bytes": 1058971648}
+COMPARATOR_BEGIN CovariantGlobalPeak13 limit_bytes=6442450944
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=1087272 COMPARATOR_SECONDS=7400.79
+COMPARATOR_EXIT 0
+STAGE13_BATCH_PASS CovariantGlobalPeak13 declarations=2 kernels=Comparator

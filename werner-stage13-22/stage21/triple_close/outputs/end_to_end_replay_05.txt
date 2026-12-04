@@ -1,0 +1,90 @@
+AGGREGATE_ADMISSION guest_rss=1391669248 controller=103981056 windows_cap=1200000000 windows_charge=1243155456 linux_cap=0 planned=2738805760 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2770078720 WSL_RESIDENT_PEAK_BYTES 1391669248 WINDOWS_RESIDENT_PEAK_BYTES 655663104
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020821504, "job_commit_bytes": 1060466688}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=2870820096 guest_bytes=1391669248 windows_cap=1300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 1300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12296192, "job_commit_bytes": 25960448}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2870885632 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 1391669248 SECONDS 0.2920163
+EXPORT_BEGIN EndToEnd raw_limit=400000000 memory_bytes=2920000000 theorem=WernerStage19.npt_bound_entanglement_d5_historical_uncond
+EXPORT_ADMISSION_WAIT planned_bytes=4490992128 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=4493953536 guest_bytes=1391669248 windows_cap=2920000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2920000000
+EXPORT_STREAM observed_bytes=315096987 written_bytes=315096987 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 1125057 "LinearMap.mkContinuous\u2082OfExists._proof_6"
+EXPORT_DECLARATION_BYTES 764285 "CommRing.orzechProperty"
+EXPORT_DECLARATION_BYTES 597417 "_private.Stage7LegacyLifting.0.WernerStage4.phase_sum"
+EXPORT_DECLARATION_BYTES 538690 "WernerStage7Scalars.recurrence_crosses"
+EXPORT_DECLARATION_BYTES 516120 "ContinuousLinearMap.exists_approx_preimage_norm_le"
+EXPORT_DECLARATION_BYTES 414328 "ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse"
+EXPORT_DECLARATION_BYTES 384109 "bernsteinPolynomial.variance"
+EXPORT_DECLARATION_BYTES 370135 "Array.foldlM_toList.aux._unary"
+EXPORT_DECLARATION_BYTES 361562 "Algebra.TensorProduct.mul_assoc"
+EXPORT_DECLARATION_BYTES 351397 "ContinuousLinearEquiv.equivLike._proof_1"
+EXPORT_DECLARATION_BYTES 340607 "WernerStage13.rectangular_weak_effect"
+EXPORT_DECLARATION_BYTES 320850 "Matrix.charpoly_mul_comm'"
+EXPORT_DECLARATION_BYTES 304573 "NonUnitalStarAlgHom.instFunLike._proof_1"
+EXPORT_DECLARATION_BYTES 302421 "_private.stage8.all_d8.lean.Purification.0.WernerStage8.round_stats"
+EXPORT_DECLARATION_BYTES 301565 "List.perm_inv_core"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2812743680, "job_commit_bytes": 2887094272}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4501125632 step=Export WSL_RESIDENT_PEAK_BYTES 1391669248 SECONDS 19.9730837
+EXPORT_EXIT 0 raw_bytes=315096987
+EXPORT_SHA256 2E55CAF6F970AAE513E427B3587AE02DB7FE7864A7EC344A5FCCDA0837D363D3
+REPLAY_ORDER recovery Windows default kernel, Nanoda, WSL Comparator
+DEFAULT_KERNEL_BEGIN EndToEnd
+AGGREGATE_ADMISSION step=DefaultKernel planned_bytes=1834143872 guest_bytes=0 windows_cap=1650000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 1650000000
+Lean default kernel rejects the solution: while replaying declaration 'CauSeq.instIntCast':
+(kernel) function expected
+  @IsAbsoluteValue α CommSemiring.toSemiring SemilatticeInf.toPartialOrder
+WINDOWS_JOB_PEAK {"process_commit_bytes": 514646016, "job_commit_bytes": 526065664}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1842573440 step=DefaultKernel WSL_RESIDENT_PEAK_BYTES 0 SECONDS 12.0166553
+DEFAULT_KERNEL_EXIT 1
+NANODA_BEGIN EndToEnd
+AGGREGATE_ADMISSION step=Nanoda planned_bytes=1840193664 guest_bytes=0 windows_cap=1650000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 1650000000
+PROOF_PROGRESS step=Nanoda seconds=30 peak_bytes=1840263296 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=60 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=90 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=120 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=150 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=180 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=210 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=240 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=270 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=300 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=330 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=360 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=390 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=420 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=450 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=480 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=510 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=540 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=570 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=600 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=630 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=660 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=690 peak_bytes=1840705664 guest_bytes=0
+PROOF_PROGRESS step=Nanoda seconds=720 peak_bytes=1840705664 guest_bytes=0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1465888768, "job_commit_bytes": 1477328896}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1840705664 step=Nanoda WSL_RESIDENT_PEAK_BYTES 0 SECONDS 720.4427954
+NANODA_EXIT -1073740940
+AGGREGATE_ADMISSION step=WslReady planned_bytes=286613760 guest_bytes=0 windows_cap=100000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+PROOF_PROGRESS step=WslReady seconds=30 peak_bytes=4141707520 guest_bytes=3819941888
+PROOF_PROGRESS step=WslReady seconds=60 peak_bytes=4141707520 guest_bytes=3746934784
+PROOF_PROGRESS step=WslReady seconds=90 peak_bytes=4141707520 guest_bytes=3714887680
+PROOF_PROGRESS step=WslReady seconds=120 peak_bytes=4141707520 guest_bytes=3709448192
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4141707520 step=WslReady WSL_RESIDENT_PEAK_BYTES 3849760768 SECONDS 134.8456008
+COMPARATOR_INPUT same unmodified export on both sides; see separate Lean signature audit
+COMPARATOR_BEGIN EndToEnd memory_bytes=1750000000
+AGGREGATE_WAIT step=Comparator planned_bytes=5773877888 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Comparator planned_bytes=4302070400 guest_bytes=2236723200 windows_cap=100000000 linux_cap=1750000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+PROOF_PROGRESS step=Comparator seconds=30 peak_bytes=4300562688 guest_bytes=3986206720
+PROOF_PROGRESS step=Comparator seconds=60 peak_bytes=4368544000 guest_bytes=4054036480
+PROOF_PROGRESS step=Comparator seconds=90 peak_bytes=4425560320 guest_bytes=4111052800
+PROOF_PROGRESS step=Comparator seconds=120 peak_bytes=4532150528 guest_bytes=4217876480
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 4551528704 step=Comparator WSL_RESIDENT_PEAK_BYTES 4237275136 SECONDS 128.6045455
+RAW_EXPORT_REMAINS 0

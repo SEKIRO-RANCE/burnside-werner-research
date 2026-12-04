@@ -1,0 +1,2 @@
+# Preserve the bytes recorded by the release checksums on every platform.
+* -text

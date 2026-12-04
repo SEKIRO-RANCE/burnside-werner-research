@@ -1,0 +1,124 @@
+\section{Exact characterization of the direct covariant family}\label{sec:family}
+\subsection{The optimization and its symmetry reduction}
+
+Let \(\Delta(X)=\tr(X)I\), \(T(X)=X^{\mathsf T}\) in the chosen basis, and put
+\[
+ L=a\Delta-tT,\qquad M=b\Delta+c\id,\qquad {\cal C}=L\otimes M.
+\]
+The Choi matrix of a linear map has block \(i,j\) equal to its value on \(\ket i\langle j|\). The local Choi matrices are \(aI-tF\) and \(bI+cu_du_d^*\). Complete positivity (positivity after adjoining any identity channel) is therefore equivalent to
+\begin{equation}
+ |t|\le a,\quad b\ge0,\quad b+dc\ge0. \label{eq:cp}
+\end{equation}
+The output on \(u_du_d^*\) is \((dab+ac-tb)I-tcF\). Write \(J\) for the Choi matrix of \({\cal C}\) after collecting input and output indices, and \(S:h\mapsto u_d\otimes h\). A feasible direct certificate is a Hermitian \(Q\) satisfying
+\begin{equation}
+ J+Q\succeq0,\quad J-Q\succeq0,\quad Q^{\Gamma_{\rm in}}\succeq0,\quad (J-Q)S=0. \label{eq:certificate}
+\end{equation}
+Here \(\Gamma_{\rm in}\) transposes the entire input pair within the Choi matrix. The certificate supplies a tensor-stable Bell bound for the positive-trace output, as in Appendix~\ref{sec:bridge}. Denote its minimum Werner parameter by \(\alpha_{\inf}^{\cov}(d)\) and its greatest negative swap expectation by \(r_{\max}^{\cov}(d)\). Both optimizations include the auxiliary matrix.
+
+On the branch producing a competitive negative parameter, use coordinates proportional to \((ab,tb,ac,tc)\) and divide by the identity coefficient of the output. Writing \(w=-\alpha\) and \(\theta=t/a\) gives
+\begin{equation}
+ dx-y+z=1,\quad y=\theta x,\quad w=\theta z,\qquad
+ x,z\ge0,\quad 0\le\theta\le1. \label{eq:coords}
+\end{equation}
+One can recover maps by setting \(a=1,t=\theta,b=x,c=z\). When \(tc\le0\) the swap coefficient is nonnegative. If both \(t,c\) are negative, \eqref{eq:cp} bounds \(|c|/b\) by \(1/d\) and \(|t|/a\) by one, giving \(w\le1/(d^2-1)\). These branches cannot improve an NPT endpoint. For fixed \(d\), \eqref{eq:coords} bounds the four coordinates, and \(0\preceq P:=J-Q\preceq2J\) bounds \(P\). The feasible set on this normalized branch is closed and compact.
+
+For fixed maps the feasible set of \(P\) is also convex. Its unique point of minimum squared Hilbert--Schmidt norm is invariant under every symmetry of the constraints, including complex conjugation. Transposing Bob's input leg turns the relevant unitary action into \(U^{\otimes4}\). For \(d\ge4\), a commuting matrix is a combination of the 24 permutations of four tensor slots. Indeed, diagonal unitaries require matching multisets of labels and permutation matrices identify the entries on words with four distinct labels. Subtract the combination determined by those entries. The difference kills every distinct-label word and commutes also with \(G^{\otimes4}\) for invertible \(G\), by differentiation and polar decomposition. Independent quadruples are dense, so the difference vanishes on all simple tensors. Real symmetry identifies the coefficients of inverse permutations. This leaves 17 coordinates, of which six are eliminated by \(PS=0\).
+
+Partially transposed permutations provide a basis adapted to this symmetry~\cite{grinko2023}. In each positivity test one groups entries by diagonal phase and identifies equivalent labels. Five representative blocks suffice. In two representatives, exchangeable unused labels split off a subspace of coefficient sum zero. On a constant vector their diagonal and off-diagonal entries add with multiplicity, while on the zero-sum subspace only the difference survives. Three known kernel coordinates of \(P\) are restored by \(PS=0\) after testing the remaining coordinates. There are thus 21 blocks, altogether of order 102, linear in \(x,y,z,w\) and eleven free correction coordinates. This reduction covers every feasible endpoint and permits exact congruence tests on matrices of order at most twelve.
+
+\subsection{Two exposed endpoints}
+\begin{theorem}\label{thm:ends}
+At eight, \(\alpha_{\inf}^{\cov}(8)\) lies between \(-0.132595081928210397\) and \(-0.132595081928210395\). It is the only root in that interval of
+\begin{equation}
+ P_8(x)=2048x^7+14016x^6+4800x^5+1872x^4+768x^3+1440x^2-68x-33. \label{eq:p8}
+\end{equation}
+The number \(r_{\max}^{\cov}(29)\) is the unique root in
+\([0.041049229489256834,0.041049229489256837]\) of
+\begin{equation}
+\begin{aligned}
+P_{29}(x)={}&130109262590999x^7-12408609229234883x^6\\
+ &-1450588717715781x^5-565819193495815x^4\\
+ &-51566640556235x^3-101347461586329x^2\\
+ &-8077814324167x+507764322211 .
+\end{aligned}\label{eq:p29}
+\end{equation}
+Both polynomials are irreducible over the rationals.
+\end{theorem}
+\begin{proof}
+Take \(w_*=-\alpha_{\inf}^{\cov}(d)\). At 29 its defining polynomial is
+\[
+97556w^7-2179872w^6+204972w^5-94440w^4+6396w^3-17400w^2-236w+117.
+\]
+Its selected root lies in \([0.075425224408359681,0.075425224408359683]\).
+The two polynomials in \(w\) at eight and 29 are irreducible on reduction modulo 17 and 5, respectively, up to multiplication by a nonzero scalar. The invertible rational change \(r=(dw-1)/(d-w)\) preserves the generated field, and clearing denominators yields \eqref{eq:p29}. Its derivative as a change of variable is positive. Thus maximizing \(w\) at fixed \(d\) maximizes \(r\).
+
+For each root, arithmetic takes place in \(\mathbb Q[w_*]\), reduced modulo its degree-seven equation. Rational root isolation specifies the real embedding. The supplied primal coordinates obey the six source equations. Symmetric elimination checks the 21 matrices in \eqref{eq:certificate}; their ranks at both optima, grouped by positivity test, are
+\[
+ (4,3,12,6,1,3,6),\quad(2,1,6,3,0,1,3),\quad(2,0,4,0,0,0,0).
+\]
+A positive diagonal pivot gives a congruence to its Schur complement. When all diagonal entries vanish the remaining matrix is checked to be zero. This accounts for semidefinite boundary points as well as positive definite interiors.
+
+For the upper bound write \(M_i\) for these linear matrix pencils and \(Y_i\succeq0\) for the dual matrices in the same field. The certificate checks coefficient by coefficient the identity
+\[
+ \sum_i\tr(Y_i M_i)=w_*(dx-y+z)+\mu(\theta_*x-y)+\nu(\theta_*z-w)-w,
+\]
+where \(\theta_*\) is the primal ratio. Thus the right side is nonnegative at every feasible point. Substitute \eqref{eq:coords} and multiply by \(\theta(d-\theta)>0\) for \(0<\theta\le1\). The result is \(D(\theta)w\le N(\theta)\) with
+\[
+ N(\theta)=\theta[w_*(d-\theta)+\mu(\theta_*-\theta)],\qquad
+ D(\theta)=\theta(d-\theta)+\mu(\theta_*-\theta)-\nu(\theta_*-\theta)(d-\theta).
+\]
+In each field, direct substitution gives \(w_*D-N=\lambda(\theta-\theta_*)^2\), \(\lambda>0\). The denominator is positive at both endpoints and at any interior minimizing vertex. Therefore \(w\le w_*\) at every ratio, including zero where \(w=0\); the feasible point attains equality. The exact certificate files are identified in Section~\ref{sec:verify}.
+\end{proof}
+
+\subsection{Where penetration is greatest}
+\begin{theorem}\label{thm:peak}
+Among all integer local dimensions \(d\ge2\), the greatest NPT penetration attainable by the direct family occurs uniquely at \(d=29\).
+\end{theorem}
+\begin{proof}
+At dimension 29 there is a feasible point with penetration
+\[r_0=\frac{48513743736405611}{1181844861308729381}.\] For \(8\le d\le328\) other than 29, rational dual matrices give \(r_{\max}^{\cov}(d)\le r_0-10^{-9}\). For each \(d\) the test covers the \emph{continuous} range of \(\theta\). Integer Gram factors give nonnegative trace pairings. To bound residual coefficients of a free permutation coordinate use \(|P_{ij}|\le\sqrt{P_{ii}P_{jj}}\le J_{ii}+J_{jj}\) after undoing the leg transpose. The relevant diagonals are \(x\) or \(x+z\). Substituting \(z=w/\theta\) and \(x=(1-z)/(d-\theta)\) reduces each bound to positivity of a denominator and nonnegativity of a scalar quadratic on an interval. Its endpoints and any interior minimizing vertex suffice. For example the upper bounds at \(28,30,31\) are respectively \(410449/10^7,410329/10^7,10249/250000\), all strictly below \(r_0\).
+
+For the infinite tail two principal compressions impose \(w^2\le(1-\theta)x\) and \(z^2\le x\). Since \(w=\theta z\), splitting at \(\theta=377/610\) gives \(\min(\theta^2,1-\theta)\le233/610\). From \((d-\theta)x=1-z\) it follows that
+\[
+ (d-1)w^2\le(233/610)(1-w).
+\]
+If \(r\ge r_0\), then \(w\ge(1+dr_0)/(d+r_0)\). Substitution would require \((1+dr_0)^2\le(233/610)(1-r_0)(d+r_0)\). In powers of \(d-166\) the difference of left and right has strictly positive constant, linear and quadratic coefficients. Hence \(d\ge166\) is already impossible. The 320 certified finite comparisons include all 157 needed after this shorter cutoff. Dimensions two to seven are excluded by Theorem~\ref{thm:nogo}.
+\end{proof}
+
+\subsection{The sharp large-dimension constant}
+\begin{theorem}\label{thm:asym}
+The direct family satisfies \(\sqrt d\,|\alpha_{\inf}^{\cov}(d)|\to c_*\), where
+\begin{equation}
+ 3c_*^6+4c_*^4+20c_*^2-4=0,\qquad 0.43772432606<c_*<0.43772432607. \label{eq:cstar}
+\end{equation}
+In particular its depth is \(\Theta(d^{-1/2})\).
+\end{theorem}
+\begin{proof}
+Set \(u=d^{-1/2}\) and normalize the local parameters to \(a=b=1\), using the ratio \(t\in[0,1]\). Write \(c=C/u\), \(W=tC\), so the scaled depth is \(W/(1+Cu-tu^2)\). The two-point bounds above bound the competing scaled parameters: for example \(z^2\le x\le1/(d-1)\) in normalized coordinates bounds the scaled \(z\). Bounds on correction coordinates follow from their two-by-two minors and \(0\preceq P\preceq2J\). For example, for \(d\ge16\) one has \(z<1/3\), \(x=(1-z)/(d-t)\ge2/(3d)\), hence \(C=uz/x<2\). The permutation entries give \(|B|,|H|,|h|,|M|\le2\) in the coordinates below. In the constant and zero-sum blocks, analogous two-index tests bound the remaining coordinates after scaling by \(d^{-1/4}\) or \(d^{-1}\) according to their vanishing order. The limiting pencils and coordinate formulas are in the accompanying records~\cite{certificates}. Along a subsequence approaching the upper limit, the required bounded coordinates converge and positivity survives congruence and passage to the limit.
+
+Use \(H,M,h\) for three limiting correction coordinates. Two necessary compressions imply
+\[
+ T_0=\begin{pmatrix}1+M&h\\h&1+H\end{pmatrix}\succeq0,\qquad
+ R_0=\begin{pmatrix}-M-C^2&CW-h\\CW-h&-H-t-W^2\end{pmatrix}\succeq0 .
+\]
+For the second, take the Schur complement of the unit pivot in the three-coordinate block with last column \((C,-W,1)^{\mathsf T}\). For the first, positivity of another minor implies \(1-A\ge|B|\) for two correction coordinates \(A,B\). Adding \((1-A)I-BU\succeq0\), with \(U\) exchanging coordinates one and two, to the relevant three-coordinate compression gives
+\[
+ P_0=\begin{pmatrix}1+H&h&h+M\\h&1+M&H+h\\h+M&H+h&1\end{pmatrix}\succeq0 .
+\]
+The row sum \(g=1+H+M+2h\) is nonnegative. With \(D=[(-1,-1,2)^{\mathsf T}/3,(1,-1,0)^{\mathsf T}]\) and \(V=\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\), one has \(V^{\mathsf T}T_0V=D^{\mathsf T}P_0D+\operatorname{diag}(4g/3,0)\). Now \(\det(T_0+R_0)\ge0\) gives
+\[
+ (1-t)(1-C^2)-W^2\ge0,\qquad
+ W^2\le\frac{t^2(1-t)}{1-t+t^2}.
+\]
+The derivative of the envelope has the sign of \(-t(t^3-2t^2+4t-2)\). The cubic is strictly increasing and has one root \(s\) in \((0,1)\). Eliminating \(s\) gives \(3y^3+4y^2+20y-4=0\) for the maximum \(y\). The rational-root test makes this cubic irreducible. Its root has field norm \(4/3\), which is not a rational square, so adjoining \(\sqrt y\) doubles the degree. Exact signs at the rational endpoints isolate the positive root in \eqref{eq:cstar}.
+
+It remains to attain the bound along actual finite-dimensional certificates. Put \(C_*=c_*/s\) and \(b_*=[2-s-(C_*-c_*)^2]^{-1}\). Choose \(M=b_*(1-C_*^2)-1,\ H=b_*(1-s-c_*^2)-1,\ h=b_*C_*c_*\). This makes the two limiting blocks positive at equality. In the permutation basis of the certificate take \(A=1,E=-21/40,N=29/50\), and \(B=G=K=F'=L'=0\), where \(F',L'\) denote free coefficients. Fix \(t=s\) and interpolate the remaining coordinates with weight \(v=d^{-1/6}\) toward the explicit interior coordinates in the accompanying algebraic certificate. Enforcing the six kernel equations preserves the three deleted columns. Every coefficient belongs to \(\mathbb Q(c_*)\), since \(s=(y^2+8y)/(2(1+y+y^2))\).
+
+After positive scaling each of the 21 matrices has polynomial entries in \(v\). At each elimination choose a diagonal pivot of minimum vanishing order and check that its column entries have at least that order. The resulting Schur complement is then determined to the original truncation order. Exact arithmetic modulo \(v^{17}\) finds a strictly positive first coefficient at each of 102 pivots; the largest vanishing order is 16. Each pivot is therefore positive on some punctured right neighborhood of zero. Finitely many pivots share such a neighborhood. This gives the matching lower limit over \emph{all} sufficiently large integer dimensions. For example, rational approximation with the recorded coefficient bounds gives a feasible scaled value above \(4377/10000\) from an explicit sufficient threshold \(d=2^{888}\). The threshold is constructive and is not used in the finite-dimensional peak comparison.
+\end{proof}
+
+A simpler certificate illustrates the difference between an exactly proved subfamily and the sharp coefficient. For \(d\ge2^{20}\), take \((a,t,b,c)=(1,16/25,1,437/(640u))\). The resulting parameter is
+\[
+ \alpha_{\rm fam}(d)=-\frac{(437/1000)u}{1+(437/640)u-(16/25)u^2}.
+\]
+Fraction-free elimination and signed polynomial identities prove the 102 pivot conditions uniformly on \(0<u\le1/1024\). This yields a direct, kernel-checked all-copy certificate with limiting coefficient \(437/1000\). Theorem~\ref{thm:asym} uses the additional finite-dimensional interpolation and compactness argument to identify the larger optimum.

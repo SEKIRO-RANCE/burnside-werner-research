@@ -1,0 +1,71 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=102404096 windows_cap=1200000000 windows_charge=1242303488 linux_cap=0 planned=1344707584 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1374837760 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 653144064
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020833792, "job_commit_bytes": 1060786176}
+AGGREGATE_ADMISSION step=LeanPrefix planned_bytes=475849472 guest_bytes=0 windows_cap=300000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 300000000
+Lean toolchain: leanprover/lean4:v4.36.0
+WINDOWS_JOB_PEAK {"process_commit_bytes": 12247040, "job_commit_bytes": 25935872}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 475927296 step=LeanPrefix WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.233831
+EXPORT_ADMISSION_WAIT planned_bytes=2976037888 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=2979695616 guest_bytes=0 windows_cap=2800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2800000000
+EXPORT_STREAM observed_bytes=315096987 written_bytes=315096987 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 1125057 "LinearMap.mkContinuous\u2082OfExists._proof_6"
+EXPORT_DECLARATION_BYTES 764285 "CommRing.orzechProperty"
+EXPORT_DECLARATION_BYTES 597417 "_private.Stage7LegacyLifting.0.WernerStage4.phase_sum"
+EXPORT_DECLARATION_BYTES 538690 "WernerStage7Scalars.recurrence_crosses"
+EXPORT_DECLARATION_BYTES 516120 "ContinuousLinearMap.exists_approx_preimage_norm_le"
+EXPORT_DECLARATION_BYTES 414328 "ApproximatesLinearOn.surjOn_closedBall_of_nonlinearRightInverse"
+EXPORT_DECLARATION_BYTES 384109 "bernsteinPolynomial.variance"
+EXPORT_DECLARATION_BYTES 370135 "Array.foldlM_toList.aux._unary"
+EXPORT_DECLARATION_BYTES 361562 "Algebra.TensorProduct.mul_assoc"
+EXPORT_DECLARATION_BYTES 351397 "ContinuousLinearEquiv.equivLike._proof_1"
+EXPORT_DECLARATION_BYTES 340607 "WernerStage13.rectangular_weak_effect"
+EXPORT_DECLARATION_BYTES 320850 "Matrix.charpoly_mul_comm'"
+EXPORT_DECLARATION_BYTES 304573 "NonUnitalStarAlgHom.instFunLike._proof_1"
+EXPORT_DECLARATION_BYTES 302421 "_private.stage8.all_d8.lean.Purification.0.WernerStage8.round_stats"
+EXPORT_DECLARATION_BYTES 301565 "List.perm_inv_core"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2678652928, "job_commit_bytes": 2751709184}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2986355712 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 22.8003272
+FORENSICS_FULL_EXPORT_EXIT 0
+FORENSICS_FULL_BYTES 315096987 SHA256 2E55CAF6F970AAE513E427B3587AE02DB7FE7864A7EC344A5FCCDA0837D363D3
+EXPORT_ADMISSION_WAIT planned_bytes=2976406528 admission_bytes=4520000000 stop_bytes=4550000000
+AGGREGATE_ADMISSION step=Export planned_bytes=2983955456 guest_bytes=0 windows_cap=2800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2800000000
+EXPORT_STREAM observed_bytes=3070282 written_bytes=3070282 producer_exit=0
+EXPORT_AXIOMS ["Classical.choice", "Quot.sound", "propext"]
+EXPORT_DECLARATION_BYTES 115342 "WernerStage19.d5PackedUpperNumeratorWords"
+EXPORT_DECLARATION_BYTES 79868 "AbsoluteValue.funLike._proof_1"
+EXPORT_DECLARATION_BYTES 71272 "WernerStage19.d5PackedLowerNumeratorWords"
+EXPORT_DECLARATION_BYTES 71269 "WernerStage19.d5PackedPTNumeratorWords"
+EXPORT_DECLARATION_BYTES 44106 "Field"
+EXPORT_DECLARATION_BYTES 33491 "Semifield"
+EXPORT_DECLARATION_BYTES 29327 "_private.Init.Prelude.0.Nat.le_trans.match_1_10"
+EXPORT_DECLARATION_BYTES 26605 "WernerStage19.d5PackedSite000"
+EXPORT_DECLARATION_BYTES 24679 "Ring"
+EXPORT_DECLARATION_BYTES 24320 "Nat.div_eq_ite"
+EXPORT_DECLARATION_BYTES 24177 "Semiring"
+EXPORT_DECLARATION_BYTES 21626 "IsAbsoluteValue"
+EXPORT_DECLARATION_BYTES 21576 "WellFounded.Nat.fix.go_congr"
+EXPORT_DECLARATION_BYTES 20675 "_private.Init.Prelude.0.Nat.succ_le_succ.match_1_7"
+EXPORT_DECLARATION_BYTES 20521 "_private.Init.Data.Nat.Div.Basic.0.Nat.div.go.fuel_congr._f"
+WINDOWS_JOB_PEAK {"process_commit_bytes": 2489212928, "job_commit_bytes": 2509713408}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2985978880 step=Export WSL_RESIDENT_PEAK_BYTES 0 SECONDS 5.0501427
+FORENSICS_ISOLATED_EXPORT_EXIT 0
+FORENSICS_ISOLATED_BYTES 3070282 RAW_TOTAL_BYTES 318167269
+AGGREGATE_ADMISSION step=ForensicsCompare planned_bytes=1082587392 guest_bytes=0 windows_cap=900000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 900000000
+{"name": "CauSeq.instIntCast", "same_declaration_record_bytes": false, "full_record_bytes": 127, "isolated_record_bytes": 123, "same_tag": true, "different_resolved_fields": []}
+{"name": "_private.D5CupTwoCoefficientsA00B08_19.0.WernerStage19.group0Part210._proof_1_1", "same_declaration_record_bytes": false, "full_record_bytes": 87, "isolated_record_bytes": 79, "same_tag": true, "different_resolved_fields": []}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 139415552, "job_commit_bytes": 150949888}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1084459264 step=ForensicsCompare WSL_RESIDENT_PEAK_BYTES 0 SECONDS 17.0198924
+FORENSICS_COMPARE_EXIT 0
+AGGREGATE_ADMISSION step=DefaultKernel planned_bytes=983721984 guest_bytes=0 windows_cap=800000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 800000000
+Lean default kernel accepts the solution
+WINDOWS_JOB_PEAK {"process_commit_bytes": 31653888, "job_commit_bytes": 43130880}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 983844864 step=DefaultKernel WSL_RESIDENT_PEAK_BYTES 0 SECONDS 0.5364497
+FORENSICS_ISOLATED_DEFAULT_EXIT 0
+FORENSICS_RAW_REMAINS 0

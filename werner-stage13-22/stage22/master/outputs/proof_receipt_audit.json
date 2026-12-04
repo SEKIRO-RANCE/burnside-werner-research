@@ -1,0 +1,217 @@
+{
+  "attempts": [
+    {
+      "batch": "A",
+      "file": "batch_A_historical_baseline.txt",
+      "bytes": 134880603,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": 2,
+        "DEFAULT_KERNEL": -1073741819,
+        "NANODA": -1073741819
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 4448182400,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_linux_baseline.txt",
+      "bytes": 134880603,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 4550824192,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_projection_count_02.txt",
+      "bytes": 115868977,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 3005537280,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_projection_count.txt",
+      "bytes": 0,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": false,
+      "axioms_match": false,
+      "combined_peak_bytes": 2983693312,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_projection_linux_01.txt",
+      "bytes": 115868977,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 4550308096,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_projection_linux_02.txt",
+      "bytes": 115868977,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": 1,
+        "DEFAULT_KERNEL": 139,
+        "NANODA": 134
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 4004020480,
+      "raw_removed": true
+    },
+    {
+      "batch": "A",
+      "file": "batch_A_projection_linux_stack256.txt",
+      "bytes": 115868977,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 4569727232,
+      "raw_removed": true
+    },
+    {
+      "batch": "B",
+      "file": "batch_B_projection_count_02.txt",
+      "bytes": 111285774,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 3179359232,
+      "raw_removed": true
+    },
+    {
+      "batch": "B",
+      "file": "batch_B_projection_count.txt",
+      "bytes": 0,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": false,
+      "axioms_match": false,
+      "combined_peak_bytes": 2990455808,
+      "raw_removed": true
+    },
+    {
+      "batch": "C",
+      "file": "batch_C_projection_count_02.txt",
+      "bytes": 116022971,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 2995375104,
+      "raw_removed": true
+    },
+    {
+      "batch": "C",
+      "file": "batch_C_projection_count.txt",
+      "bytes": 0,
+      "size_limit": 136000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": false,
+      "axioms_match": false,
+      "combined_peak_bytes": 2993708032,
+      "raw_removed": true
+    },
+    {
+      "batch": "EndToEnd",
+      "file": "end_to_end_scalar_count_01.txt",
+      "bytes": 280317287,
+      "size_limit": 220000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": false,
+      "axioms_match": true,
+      "combined_peak_bytes": 2988809216,
+      "raw_removed": true
+    },
+    {
+      "batch": "EndToEnd",
+      "file": "end_to_end_scalar_count_02.txt",
+      "bytes": 188664211,
+      "size_limit": 220000000,
+      "exit_codes": {
+        "COMPARATOR": null,
+        "DEFAULT_KERNEL": null,
+        "NANODA": null
+      },
+      "three_kernel_pass": false,
+      "size_pass": true,
+      "axioms_match": true,
+      "combined_peak_bytes": 3027381248,
+      "raw_removed": true
+    }
+  ],
+  "historical_statement_identical": true,
+  "lean_sources_scanned": 21,
+  "unchecked_source_matches": 0,
+  "raw_exports_remaining": 0,
+  "logged_combined_peak_bytes": 4569727232
+}

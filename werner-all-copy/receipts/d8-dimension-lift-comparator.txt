@@ -1,0 +1,5 @@
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+LINUX_COMPARATOR_PEAK_RSS_KIB=709044 LINUX_COMPARATOR_SECONDS=389.11
+STAGE8_MASTER_COMPARATOR_PASS declarations=13 seconds=389.3450055

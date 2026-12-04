@@ -1,0 +1,12 @@
+AGGREGATE_ADMISSION guest_rss=0 controller=169410560 windows_cap=1200000000 windows_charge=1243106304 linux_cap=0 planned=1412516864 stop=4300000000 acceptance=4500000000 limit=5000000000
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1431321600 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 707330048
+WINDOWS_JOB_COMMIT_CAP_BYTES 1200000000
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020841984, "job_commit_bytes": 1060982784}
+AGGREGATE_ADMISSION step=LeanBuild planned_bytes=2828970496 guest_bytes=0 windows_cap=2600000000 linux_cap=0 stop_bytes=4550000000 acceptance_bytes=4800000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 2600000000
+'WernerStage19.d5_rectangular_product_choi' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage19.d5_rectangular_source_action' depends on axioms: [propext, Classical.choice, Quot.sound]
+'WernerStage19.npt_bound_entanglement_d5_historical_uncond' depends on axioms: [propext, Classical.choice, Quot.sound]
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1902141440, "job_commit_bytes": 1915916288}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2829511168 step=LeanBuild WSL_RESIDENT_PEAK_BYTES 0 SECONDS 11.820414
+LEAN_BUILD_EXIT Challenge 0

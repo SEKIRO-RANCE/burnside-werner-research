@@ -1,17 +1,13 @@
 \pdfinfoomitdate=1
 \pdftrailerid{}
 \pdfsuppressptexinfo=-1
-\newif\ifanonymous
-\anonymousfalse
-\ifdefined\BurnsideAuthorVersion
-  \anonymousfalse
-\fi
 \documentclass[smallextended]{svjour3}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage{microtype}
 \usepackage{amsmath,amssymb}
 \usepackage{array,booktabs,graphicx,xurl}
+\journalname{Journal of Automated Reasoning}
 \smartqed
 \raggedbottom
 \renewcommand{\makeheadbox}{}
@@ -23,33 +19,14 @@
 
 \title{Machine-Checked Orders of Classical Free Burnside Groups in Lean 4}
 \titlerunning{Machine-Checked Orders of Free Burnside Groups}
-\newcommand*{\BurnsideAuthorName}{Xinchen Yang}
-\newcommand*{\BurnsideAffiliation}{}
-\newcommand*{\BurnsideAuthorEmail}{}
-\newcommand*{\BurnsideAuthorORCID}{}
-\ifanonymous
-  \author{}
-  \institute{}
-  \pdfinfo{/Title() /Author() /Subject() /Keywords() /Creator() /Producer()}
-\else
-  \InputIfFileExists{author-details.tex}{}{}
-  \author{\BurnsideAuthorName}
-  \institute{\BurnsideAffiliation
-    \ifx\BurnsideAuthorEmail\empty\else\\\email{\BurnsideAuthorEmail}\fi
-    \ifx\BurnsideAuthorORCID\empty\else\\ORCID: \BurnsideAuthorORCID\fi}
-  \pdfinfo{/Title(Machine-Checked Orders of Classical Free Burnside Groups in Lean 4) /Author(\pdfescapestring{\BurnsideAuthorName})
-    /Subject() /Keywords() /Creator() /Producer()}
-\fi
+\author{Xinchen Yang}
+\institute{Wuhan University of Technology, Wuhan, China\\
+\email{skywalker20060728@163.com}}
+\pdfinfo{/Title(Machine-Checked Orders of Classical Free Burnside Groups in Lean 4) /Author(Xinchen Yang)}
 \date{}
 
 \begin{document}
-\ifanonymous
-  \typeout{Burnside manuscript mode: anonymous}
-  {\renewcommand{\footnotetext}[2][]{}\maketitle}
-\else
-  \typeout{Burnside manuscript mode: author}
-  \maketitle
-\fi
+\maketitle
 
 \begin{abstract}
 We formalize the classical finite cases of the bounded Burnside problem in Lean 4, an interactive theorem prover. The free Burnside group \(B(r,n)\) imposes \(w^n=1\) for every word on \(r\) free generators. We prove finiteness at every finite rank for exponents one, two, three, four, and six. We verify exact orders in exponents one, two, three, and six, and verify that the rank-two exponent-four group has order \(4096\) and nilpotency class five. The quartic proof uses checked word identities and a permutation model whose power law is reduced in the kernel. The sextic proof uses a common-inversion cube law to establish finiteness, then separates the iterated power subgroups to identify the natural diagonal model. Counting the two branches via free subgroup ranks yields the sextic order formula for arbitrary positive rank. We also formalize divisibility and truncation criteria that locate the unresolved cases. A separate arithmetic theorem converts explicit multiplicity inputs into a lower bound for a nontrivial complementary factor at exponent five. Historical computations supplying those inputs and finite truncation data are distinguished from kernel-checked proofs. The artifact links the statements to their Lean declarations and provides a short finite-model regression and a transitive axiom audit.

@@ -1,15 +1,16 @@
 cff-version: 1.2.0
 message: "If you use these formal proofs or certificates, please cite this release and cite Faisal's preprint for the original eight-dimensional proof."
-title: "Machine-Checked Formalization of All-Copy 8D NPT Bound Entanglement and Exact No-Go Obstructions for Dimensions 2–7"
+title: "All-Copy Undistillability of Werner States above Dimension Seven and the Exact Covariant Frontier"
 type: software
 authors:
   - given-names: Xinchen
     family-names: Yang
     email: skywalker20060728@163.com
     affiliation: Wuhan University of Technology
-version: "1.0.0"
+version: "2.0"
+date-released: "2026-12-04"
 license: MIT
-repository-code: "https://github.com/SEKIRO-RANCE/burnside-werner-research/tree/main/werner-all-copy"
+repository-code: "https://github.com/SEKIRO-RANCE/burnside-werner-research/tree/v2.0/werner-all-copy"
 keywords:
   - Werner states
   - bound entanglement
@@ -23,3 +24,10 @@ references:
         family-names: Faisal
     year: 2026
     url: "https://arxiv.org/abs/2611.34921v1"
+  - type: article
+    title: "Bound Entanglement with Negative Partial Transpose Exists in Every Local Dimension at Least Three"
+    authors:
+      - given-names: Islam
+        family-names: Faisal
+    year: 2026
+    url: "https://arxiv.org/abs/2611.34921v2"

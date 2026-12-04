@@ -1,0 +1,11 @@
+RECOVERED_FLOW bytes=315096987 sha256=2E55CAF6F970AAE513E427B3587AE02DB7FE7864A7EC344A5FCCDA0837D363D3
+AGGREGATE_ADMISSION step=Nanoda planned_bytes=4329357952 guest_bytes=2284007424 windows_cap=100000000 linux_cap=1750000000 stop_bytes=4550000000 acceptance_bytes=4800000000
+thread 'main' (6659) panicked at src/util.rs:338:93:
+called `Option::unwrap()` on a `None` value
+note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+double free or corruption (out)
+Command exited with non-zero status 134
+LINUX_NANODA_PEAK_KIB=394156 LINUX_NANODA_SECONDS=14.32
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 3292352768 step=Nanoda WSL_RESIDENT_PEAK_BYTES 2991271936 SECONDS 15.6264707
+LINUX_NANODA_EXIT 134
+RAW_EXPORT_REMAINS 0

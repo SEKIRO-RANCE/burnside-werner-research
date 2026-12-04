@@ -1,0 +1,38 @@
+\section{Introduction}
+
+Entanglement distillation asks whether local operations and classical communication can extract nearly pure maximally entangled pairs from many identical copies of a state. The partial transpose detects entanglement by a single negative eigenvalue. Distillation requires more: for some finite tensor power, a vector of Schmidt rank at most two must see a negative expectation of the partial transpose~\cite{horodecki1998,dur2000}. A Schmidt-rank-two vector is a sum of at most two product vectors. The distinction between these two spectral tests is particularly sharp for Werner states~\cite{werner1989}. Write \(F\ket{i,j}=\ket{j,i}\) and \(u_d=\sum_i\ket{i,i}\). With \(\Gamma\) denoting transposition on Bob's register, our conventions are
+\begin{equation}
+ \rhoW(d,\alpha)=\frac{I+\alpha F}{d^2+d\alpha},\quad -1\le\alpha\le1,\qquad
+ F^\Gamma=u_du_d^*,\quad \|u_d\|^2=d. \label{eq:werner}
+\end{equation}
+For \(d\ge2\) the denominator is positive. The partial transpose has one distinguished eigenvalue \((1+d\alpha)/(d^2+d\alpha)\), so negative partial transpose (NPT) occurs precisely for \(\alpha<-1/d\).
+
+Faisal exhibited an NPT state at \(d=8\), \(\alpha=-3/23\), and bounded the Bell fidelity obtainable by any finite separable operation on any number of copies~\cite{faisal2026}. His construction couples a pair of local covariant maps with an auxiliary matrix subject to three positivity tests and a linear constraint. We take the state and the certificate framework from that work. They lead to two different optimization questions. How deep can a state produced \emph{directly} by the four-parameter maps lie in the NPT region? How much of that region can one reach if local processing after the maps is allowed?
+
+The coordinate separating these questions is the negative swap expectation
+\begin{equation}
+ r=-\tr(F\rhoW)=-\frac{1+d\alpha}{d+\alpha},\qquad
+ \alpha=A_d(r)=-\frac{1+dr}{d+r}. \label{eq:rate}
+\end{equation}
+It is positive throughout the NPT region. An isometric embedding followed by a common local unitary average preserves \(r\) across dimensions. Direct certificates, in contrast, constrain the size of \(r\) through matrix inequalities whose strength depends on \(d\). Table~\ref{tab:results} states the four results in terms of these two operations.
+
+\begin{table}[htbp]\centering\small
+\caption{Main results and their evidence. A kernel proof checks a quantified statement. An exact certificate checks finitely many identities and signs in an ordered field. In the frontier theorems the passage from these signs to the global conclusion is given in the text.}\label{tab:results}
+\begin{tabularx}{\linewidth}{@{}p{.20\linewidth}XX@{}}\toprule
+Question & Result & Verification\\\midrule
+Direct frontier & Unique peak of \(r\) at 29. The sharp coefficient of \(d^{-1/2}\) has degree six. &
+Rational dimension comparisons, analytic tail and exact limiting interpolation. Kernel proofs for the stated root, compressions and explicit subfamily.\\[3pt]
+Exact endpoints & Isolated degree-seven roots give the deepest direct \(\alpha\) at eight and greatest \(r\) at 29. &
+Matching primal and dual matrices over the same real number field for each dimension.\\[3pt]
+All-copy intervals & Three embedded seeds give positive limiting widths from dimensions 8, 9 and 29 onward. &
+Kernel proofs for all three intervals. For the 29-dimensional seed and lift, Comparator, the default Lean kernel and Nanoda replay the declarations.\\[3pt]
+Low dimensions & Direct maps fail for \(2\le d\le7\). Further exclusions depend on the source rank, sector structure or target. &
+Kernel proof for direct maps. Compression, rank arguments and exact arithmetic for specified extensions.\\
+\bottomrule\end{tabularx}\end{table}
+
+For a normalized state, all-copy undistillability means that for every \(k\ge1\) and every matrix \(X\) of rank at most two the expectation in \(\operatorname{vec} X\) is nonnegative. For Werner states it is convenient to remove the positive normalization and write
+\begin{equation}
+ Q_{d,k}(\alpha;X)=\sum_{S\subseteq\{1,\ldots,k\}}\alpha^{|S|}
+        \|\tr_S X\|_{\rm F}^2. \label{eq:q}
+\end{equation}
+Here the squared Frobenius norm is the sum of squared entry moduli. Expanding \((I+\alpha u_du_d^*)^{\otimes k}\) gives one contraction of matching row and column indices per site of \(S\), hence exactly \eqref{eq:q}. For one copy, \(|\tr X|^2\le2\|X\|_{\rm F}^2\) for rank at most two, with equality attained by a rank-two projection. The one-copy threshold is thus \(-1/2\). The intervals below control the same test at \emph{every} positive copy count.

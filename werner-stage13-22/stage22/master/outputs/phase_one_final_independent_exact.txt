@@ -1,0 +1,209 @@
+BEGIN scalar_symmetric_input_and_noncoordinate_examples
+AGGREGATE_ADMISSION guest_rss=1736589312 controller=95604736 windows_cap=130000000 windows_charge=173876352 linux_cap=0 planned=2006070400 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 130000000
+SCALAR_PASS substitution, irreducible cubic mod 5, non-square norm 32/3
+ROOT_ISOLATION 12380713569977763909975133158837259844818884562244940143/20000000000000000000000000000000000000000000000000000000 15475891962472204887468916448546574806023605702806175179/25000000000000000000000000000000000000000000000000000000
+RATIONAL_BRACKET 309517831/500000000 3095178393/5000000000 width=83/5000000000
+FIXED_LEFT_PROBE squared_upper=2219816729988145909979055394390832250027/5792762980522073545678163017120275250063 gap_interval=(75130796576904032084274038797/1000000000000000000000000000000000000000000000000000000000,9391349572113004010534254851/125000000000000000000000000000000000000000000000000000000)
+SYMMETRIC_INPUT_PASS three-output compression for all six left matchings
+PROJECTED_RELAXATION_PASS first_sector=16 exchange=-37665695135202721/250000000000000016 partial_min=-37665695135202721/1000000000000000064
+QUTRIT_PASS Toeplitz_support_minor=288 full_output_rank=9 branch_vector_minor=197568
+WINDOWS_JOB_PEAK {"process_commit_bytes": 11427840, "job_commit_bytes": 20312064}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2015155328 WSL_RESIDENT_PEAK_BYTES 1736589312 WINDOWS_RESIDENT_PEAK_BYTES 148566016
+EXIT scalar_symmetric_input_and_noncoordinate_examples 0
+BEGIN six_site_80_digit_rational_root
+AGGREGATE_ADMISSION guest_rss=1736589312 controller=112005120 windows_cap=130000000 windows_charge=173876352 linux_cap=0 planned=2022470784 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 130000000
+{"new_finite_lower": "30951751/50000000", "asymptotic_family_limit": "4890366504748610/7899982561341783", "certified_d_min": 391231547621476, "upper": "3095178393/5000000000", "interval_width": "3293/5000000000", "root_decimal_scale_digits": 80, "root_interval_numerators": [61903567849888819549875665794186299224094422811224700715320342599878864150064886, 61903567849888819549875665794186299224094422811224700715320342599878864150064887], "saddle_interval_numerators": [63889691947135262236535343784097186047358509237974934912213850850585141074752353, 63889691947135262236535343784097186047358509237974934912213850850585141074752354], "left_standard_minus_for_antisymmetric_spectral_match": "2972473910569/12500000000000"}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 11898880, "job_commit_bytes": 19574784}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2023822464 WSL_RESIDENT_PEAK_BYTES 1736589312 WINDOWS_RESIDENT_PEAK_BYTES 157233152
+EXIT six_site_80_digit_rational_root 0
+BEGIN six_site_earlier_finite_threshold
+AGGREGATE_ADMISSION guest_rss=1736589312 controller=113463296 windows_cap=450000000 windows_charge=493876352 linux_cap=0 planned=2343928960 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 450000000
+{"limit": "4890366504748610/7899982561341783"}
+{"cone": "L", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "M", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 5}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 8}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 9, "u_denominator": 10}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 14}
+{"cone": "J_plus_Q", "blocks": 15, "cumulative_u_denominator": 14}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 2, "u_denominator": 163774}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 163847}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 4, "u_denominator": 232509}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 6, "u_denominator": 232510}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 232646}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 8, "u_denominator": 1334677}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 2139053}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 12, "u_denominator": 2139065}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 12, "u_denominator": 9570911}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 13, "u_denominator": 9627615}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 14, "u_denominator": 9890709}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 15, "u_denominator": 9890797}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 16, "u_denominator": 9890883}
+{"cone": "P_plus_pin", "blocks": 15, "cumulative_u_denominator": 9890883}
+{"cone": "Q_input_PT", "weight": [0, 0, 0, 0, 0, -2], "minor": 10, "u_denominator": 19779574}
+{"cone": "Q_input_PT", "blocks": 15, "cumulative_u_denominator": 19779574}
+{"all_cones_valid_d_min": 391231547621476}
+{"target": "30951751/50000000", "uniform_valid_d_min": 391231547621476, "u_denominator": 19779574, "source_x": "{-3: Fraction(2633327520447261, 4000000000000000), -1: Fraction(-2999963928254921, 2000000000000000), 0: Fraction(96348677894053979, 192000000000000000), -2: Fraction(-5296638706679613, 128000000000000000), 1: Fraction(3366601291605497, 4000000000000000), 2: Fraction(-111097842622981401, 128000000000000000)}", "source_y": "{0: Fraction(163009285733879, 200000000000000), -2: Fraction(-489036650474861, 1200000000000000)}"}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 157605888, "job_commit_bytes": 169414656}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2361177216 WSL_RESIDENT_PEAK_BYTES 1736589312 WINDOWS_RESIDENT_PEAK_BYTES 180461568
+EXIT six_site_earlier_finite_threshold 0
+BEGIN six_site_tuned_family
+AGGREGATE_ADMISSION guest_rss=1729773568 controller=136241152 windows_cap=450000000 windows_charge=493876352 linux_cap=0 planned=2359891072 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 450000000
+{"limit": "152870494553787309754813979/246949419627980424972449602"}
+{"cone": "L", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "M", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 5}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 8}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 9, "u_denominator": 10}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 14}
+{"cone": "J_plus_Q", "blocks": 15, "cumulative_u_denominator": 14}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 2, "u_denominator": 1529176}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 1530408}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 4, "u_denominator": 2170707}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 6, "u_denominator": 2170708}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 2172726}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 8, "u_denominator": 12430415}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 19910295}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 12, "u_denominator": 19910307}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 12, "u_denominator": 142007617}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 13, "u_denominator": 142654512}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 14, "u_denominator": 145140830}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 15, "u_denominator": 145140980}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 16, "u_denominator": 145141121}
+{"cone": "P_plus_pin", "blocks": 15, "cumulative_u_denominator": 145141121}
+{"cone": "Q_input_PT", "weight": [0, 0, 0, 0, 0, -2], "minor": 10, "u_denominator": 295897234}
+{"cone": "Q_input_PT", "blocks": 15, "cumulative_u_denominator": 295897234}
+{"all_cones_valid_d_min": 87555173088850756}
+{"target": "15475891/25000000", "uniform_valid_d_min": 87555173088850756, "u_denominator": 295897234, "source_x": "{-3: Fraction(123474709813990212486224801, 187500000000000000000000000), -1: Fraction(-1499998064290079, 1000000000000000), 0: Fraction(187934871816287173036063979, 375000000000000000000000000), -2: Fraction(-82101168680296308066488587, 2000000000000000000000000000), 1: Fraction(157774932047626225013775199, 187500000000000000000000000), 2: Fraction(-1735524252523888475151527189, 2000000000000000000000000000)}", "source_y": "{0: Fraction(50956731776880686584937993, 62500000000000000000000000), -2: Fraction(-152870494553787309754813979, 375000000000000000000000000)}"}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 153006080, "job_commit_bytes": 164806656}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 2365424768 WSL_RESIDENT_PEAK_BYTES 1729773568 WINDOWS_RESIDENT_PEAK_BYTES 185651200
+EXIT six_site_tuned_family 0
+BEGIN six_site_extrapolant
+AGGREGATE_ADMISSION guest_rss=0 controller=136925184 windows_cap=450000000 windows_charge=493601920 linux_cap=0 planned=630527104 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 450000000
+{"limit": "611482048319589497829804253/987797771968053844178532522"}
+{"cone": "L", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "M", "blocks": 3, "cumulative_u_denominator": 3}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 5}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 8}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 9, "u_denominator": 10}
+{"cone": "J_plus_Q", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 14}
+{"cone": "J_plus_Q", "blocks": 15, "cumulative_u_denominator": 14}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 2, "u_denominator": 2521971}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 3, "u_denominator": 2524450}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 4, "u_denominator": 3590073}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 6, "u_denominator": 3590074}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 7, "u_denominator": 3594080}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 8, "u_denominator": 20631612}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 11, "u_denominator": 33046516}
+{"cone": "P_plus_pin", "weight": [0, 0, 0, 0, -1, -1], "minor": 12, "u_denominator": 33046527}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 12, "u_denominator": 203836751}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 13, "u_denominator": 205956003}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 14, "u_denominator": 212345791}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 15, "u_denominator": 212345919}
+{"cone": "P_plus_pin", "weight": [1, 0, 0, 0, -1, -2], "minor": 16, "u_denominator": 212346042}
+{"cone": "P_plus_pin", "blocks": 15, "cumulative_u_denominator": 212346042}
+{"cone": "Q_input_PT", "weight": [0, 0, 0, 0, 0, -2], "minor": 10, "u_denominator": 1147853375}
+{"cone": "Q_input_PT", "blocks": 15, "cumulative_u_denominator": 1147853375}
+{"all_cones_valid_d_min": 1317567370498890625}
+{"target": "309517831/500000000", "uniform_valid_d_min": 1317567370498890625, "u_denominator": 1147853375, "source_x": "{0: Fraction(751739641516055501736054253, 1500000000000000000000000000), -2: Fraction(-985215616218654359499522709, 24000000000000000000000000000), -3: Fraction(164632961994675640696422087, 250000000000000000000000000), -1: Fraction(-5999995345133419, 4000000000000000), 1: Fraction(210366750929529421803577913, 250000000000000000000000000), 2: Fraction(-6942102780674470919518071129, 8000000000000000000000000000)}", "source_y": "{0: Fraction(611481328836549747829804253, 750000000000000000000000000), -2: Fraction(-611482048319589497829804253, 1500000000000000000000000000)}"}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 156356608, "job_commit_bytes": 168009728}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 634471552 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 184471552
+EXIT six_site_extrapolant 0
+BEGIN four_dimensional_full_projected_algebra
+AGGREGATE_ADMISSION guest_rss=0 controller=140738560 windows_cap=450000000 windows_charge=493581440 linux_cap=0 planned=634320000 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 450000000
+{"process": 47528}
+{"sector": "left", "physical_dimension": 100, "blocks": 6, "maximum_order": 2, "independent_operators": 15}
+{"sector": "right", "physical_dimension": 100, "blocks": 6, "maximum_order": 2, "independent_operators": 15}
+{"sector": "joint", "physical_dimension": 10000, "blocks": 38, "maximum_order": 25, "independent_operators": 3560}
+{"sector": "joint_input_transpose", "physical_dimension": 10000, "blocks": 38, "maximum_order": 25, "independent_operators": 3560}
+{"product_d5_projected_to_d4": {"cone_ranks": {"J+Q": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 25, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 25, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}, "J-Q": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 24, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 24, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}, "Q_input_PT": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 25, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 25, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}}, "source_kernel": "0/1", "alpha": "-4197289506522297989364234117/20839457901301470420831667363", "exchange": "810059975042455692674946179/15832108419736716738792487067", "minimum_output_pt": "810059975042455692674946179/63328433678946866955169948268", "negative_control": "J-Q=-J rejected when Q=2J", "source_kernel_negative_control": "Q=0 rejected", "local_complete_positivity_negative_control": "L negation rejected", "one_copy_werner_negative_control": {"alpha": "-51/100", "rank_two_pt_expectation": "-1/698"}}}
+{"strict_product_d4_in_25": {"cone_ranks": {"J+Q": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 25, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 25, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}, "J-Q": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 24, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 24, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}, "Q_input_PT": {"(0, 0, 0, 0)": 2, "(1, 0, 0, -1)": 4, "(1, 0, 0, 0)": 16, "(1, 1, -1, -1)": 1, "(1, 1, 0, -2)": 1, "(1, 1, 0, -1)": 14, "(1, 1, 0, 0)": 25, "(1, 1, 1, -2)": 2, "(1, 1, 1, -1)": 11, "(1, 1, 1, 0)": 10, "(1, 1, 1, 1)": 1, "(2, 0, -1, -1)": 1, "(2, 0, 0, -2)": 1, "(2, 0, 0, -1)": 14, "(2, 0, 0, 0)": 25, "(2, 1, -1, -1)": 4, "(2, 1, 0, -2)": 4, "(2, 1, 0, -1)": 24, "(2, 1, 0, 0)": 20, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 6, "(2, 1, 1, 0)": 3, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 4, "(2, 2, 0, 0)": 2, "(3, 0, -1, -1)": 2, "(3, 0, 0, -2)": 2, "(3, 0, 0, -1)": 12, "(3, 0, 0, 0)": 10, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 6, "(3, 1, 0, 0)": 3, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 2, "(4, 0, 0, 0)": 1}}, "source_kernel": "0/1", "alpha": "-725128286271777574086241419/3306732071568178652962377098", "exchange": "406218926481068356617411422/12501800000000937037763266973", "minimum_output_pt": "203109463240534178308705711/25003600000001874075526533946", "strict_local_and_joint_cones_modulo_source": true}}
+{"separable_d4_extended_to_25": {"cone_ranks": {"J+Q": {"(0, 0, 0, 0)": 0, "(1, 0, 0, -1)": 0, "(1, 0, 0, 0)": 0, "(1, 1, -1, -1)": 0, "(1, 1, 0, -2)": 0, "(1, 1, 0, -1)": 0, "(1, 1, 0, 0)": 12, "(1, 1, 1, -2)": 0, "(1, 1, 1, -1)": 7, "(1, 1, 1, 0)": 0, "(1, 1, 1, 1)": 0, "(2, 0, -1, -1)": 0, "(2, 0, 0, -2)": 0, "(2, 0, 0, -1)": 0, "(2, 0, 0, 0)": 12, "(2, 1, -1, -1)": 0, "(2, 1, 0, -2)": 0, "(2, 1, 0, -1)": 16, "(2, 1, 0, 0)": 0, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 0, "(2, 1, 1, 0)": 0, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 0, "(2, 2, 0, 0)": 0, "(3, 0, -1, -1)": 0, "(3, 0, 0, -2)": 0, "(3, 0, 0, -1)": 8, "(3, 0, 0, 0)": 0, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 0, "(3, 1, 0, 0)": 0, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 0, "(4, 0, 0, 0)": 0}, "J-Q": {"(0, 0, 0, 0)": 0, "(1, 0, 0, -1)": 0, "(1, 0, 0, 0)": 0, "(1, 1, -1, -1)": 0, "(1, 1, 0, -2)": 0, "(1, 1, 0, -1)": 0, "(1, 1, 0, 0)": 11, "(1, 1, 1, -2)": 0, "(1, 1, 1, -1)": 7, "(1, 1, 1, 0)": 0, "(1, 1, 1, 1)": 0, "(2, 0, -1, -1)": 0, "(2, 0, 0, -2)": 0, "(2, 0, 0, -1)": 0, "(2, 0, 0, 0)": 11, "(2, 1, -1, -1)": 0, "(2, 1, 0, -2)": 0, "(2, 1, 0, -1)": 16, "(2, 1, 0, 0)": 0, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 0, "(2, 1, 1, 0)": 0, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 0, "(2, 2, 0, 0)": 0, "(3, 0, -1, -1)": 0, "(3, 0, 0, -2)": 0, "(3, 0, 0, -1)": 8, "(3, 0, 0, 0)": 0, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 0, "(3, 1, 0, 0)": 0, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 0, "(4, 0, 0, 0)": 0}, "Q_input_PT": {"(0, 0, 0, 0)": 0, "(1, 0, 0, -1)": 0, "(1, 0, 0, 0)": 0, "(1, 1, -1, -1)": 0, "(1, 1, 0, -2)": 0, "(1, 1, 0, -1)": 0, "(1, 1, 0, 0)": 12, "(1, 1, 1, -2)": 0, "(1, 1, 1, -1)": 7, "(1, 1, 1, 0)": 0, "(1, 1, 1, 1)": 0, "(2, 0, -1, -1)": 0, "(2, 0, 0, -2)": 0, "(2, 0, 0, -1)": 0, "(2, 0, 0, 0)": 12, "(2, 1, -1, -1)": 0, "(2, 1, 0, -2)": 0, "(2, 1, 0, -1)": 16, "(2, 1, 0, 0)": 0, "(2, 1, 1, -2)": 3, "(2, 1, 1, -1)": 0, "(2, 1, 1, 0)": 0, "(2, 2, -1, -1)": 2, "(2, 2, 0, -2)": 2, "(2, 2, 0, -1)": 0, "(2, 2, 0, 0)": 0, "(3, 0, -1, -1)": 0, "(3, 0, 0, -2)": 0, "(3, 0, 0, -1)": 8, "(3, 0, 0, 0)": 0, "(3, 1, -1, -1)": 3, "(3, 1, 0, -2)": 3, "(3, 1, 0, -1)": 0, "(3, 1, 0, 0)": 0, "(4, 0, -1, -1)": 1, "(4, 0, 0, -2)": 1, "(4, 0, 0, -1)": 0, "(4, 0, 0, 0)": 0}}, "source_kernel": "0/1", "alpha": "-26710852036054060/69177713009013519", "exchange": "-37665695135202721/250000000000000016", "minimum_output_pt": "-37665695135202721/1000000000000000064"}}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 42053632, "job_commit_bytes": 53481472}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 636327040 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 186327040
+EXIT four_dimensional_full_projected_algebra 0
+BEGIN four_dimensional_separable_gaussian_rational_factors
+AGGREGATE_ADMISSION guest_rss=0 controller=138051584 windows_cap=220000000 windows_charge=263581440 linux_cap=0 planned=401633024 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 220000000
+SEPARABLE_GAUSSIAN_RATIONAL_PASS terms=36 one_copy_branch_exclusions=20
+WINDOWS_JOB_PEAK {"process_commit_bytes": 65253376, "job_commit_bytes": 77168640}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 401690368 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 181690368
+EXIT four_dimensional_separable_gaussian_rational_factors 0
+BEGIN four_dimensional_separable_physical_cones
+AGGREGATE_ADMISSION guest_rss=0 controller=138199040 windows_cap=1250000000 windows_charge=1293581440 linux_cap=0 planned=1431780480 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 1250000000
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-4, 0, 0, 2) order=1
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-4, 0, 1, 1) order=2
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-3, -1, 0, 2) order=4
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-2, -2, 0, 2) order=6
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-3, -1, 1, 1) order=8
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-2, -2, 1, 1) order=12
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-2, -1, -1, 2) order=12
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-3, 0, 0, 1) order=22
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-2, -1, 0, 1) order=56
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-1, -1, -1, 1) order=96
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-2, 0, 0, 0) order=115
+PHYSICAL_PHASE_PASS cone=J_plus_Q phase=(-1, -1, 0, 0) order=188
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-4, 0, 0, 2) order=1
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-4, 0, 1, 1) order=2
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-3, -1, 0, 2) order=4
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-2, -2, 0, 2) order=6
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-3, -1, 1, 1) order=8
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-2, -2, 1, 1) order=12
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-2, -1, -1, 2) order=12
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-3, 0, 0, 1) order=22
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-2, -1, 0, 1) order=56
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-1, -1, -1, 1) order=96
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-2, 0, 0, 0) order=115
+PHYSICAL_PHASE_PASS cone=P_plus_pin phase=(-1, -1, 0, 0) order=188
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-4, 0, 0, 2) order=1
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-4, 0, 1, 1) order=2
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-3, -1, 0, 2) order=4
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-2, -2, 0, 2) order=6
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-3, -1, 1, 1) order=8
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-2, -2, 1, 1) order=12
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-2, -1, -1, 2) order=12
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-3, 0, 0, 1) order=22
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-2, -1, 0, 1) order=56
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-1, -1, -1, 1) order=96
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-2, 0, 0, 0) order=115
+PHYSICAL_PHASE_PASS cone=Q_input_PT phase=(-1, -1, 0, 0) order=188
+PHYSICAL_PHASE_PASS cone=J phase=(-4, 0, 0, 2) order=1
+PHYSICAL_PHASE_PASS cone=J phase=(-4, 0, 1, 1) order=2
+PHYSICAL_PHASE_PASS cone=J phase=(-3, -1, 0, 2) order=4
+PHYSICAL_PHASE_PASS cone=J phase=(-2, -2, 0, 2) order=6
+PHYSICAL_PHASE_PASS cone=J phase=(-3, -1, 1, 1) order=8
+PHYSICAL_PHASE_PASS cone=J phase=(-2, -2, 1, 1) order=12
+PHYSICAL_PHASE_PASS cone=J phase=(-2, -1, -1, 2) order=12
+PHYSICAL_PHASE_PASS cone=J phase=(-3, 0, 0, 1) order=22
+PHYSICAL_PHASE_PASS cone=J phase=(-2, -1, 0, 1) order=56
+PHYSICAL_PHASE_PASS cone=J phase=(-1, -1, -1, 1) order=96
+PHYSICAL_PHASE_PASS cone=J phase=(-2, 0, 0, 0) order=115
+PHYSICAL_PHASE_PASS cone=J phase=(-1, -1, 0, 0) order=188
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(-1, 0, 0, 5) order=1
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(-1, 0, 1, 4) order=5
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(-1, 0, 2, 3) order=10
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(0, 0, 0, 4) order=16
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(-1, 1, 1, 3) order=20
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(-1, 1, 2, 2) order=30
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(0, 0, 1, 3) order=55
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(0, 0, 2, 2) order=80
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(0, 1, 1, 2) order=140
+PHYSICAL_PHASE_PASS cone=J_left_Choi_PT phase=(1, 1, 1, 1) order=240
+RECTANGULAR_CONVEX_PASS d=4 exchange=-37665695135202721/250000000000000016 coeff_minor=54850154233776330353227583193/1000000000000000000000000000000000000 source_kernel=0/1 exact_negative=true
+WINDOWS_JOB_PEAK {"process_commit_bytes": 29155328, "job_commit_bytes": 41046016}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 1435974784 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 185974784
+EXIT four_dimensional_separable_physical_cones 0
+BEGIN three_dimensional_noncoordinate_support
+AGGREGATE_ADMISSION guest_rss=0 controller=142397440 windows_cap=130000000 windows_charge=173581440 linux_cap=0 planned=315978880 stop=4300000000 acceptance=4500000000 limit=5000000000
+WINDOWS_JOB_COMMIT_CAP_BYTES 130000000
+{"process": 65252, "local_ranks": [5, 5], "source_output_rank": 9, "source_output_trace": 219, "source_kernel": "0/1", "output_pt": "positive definite", "grassmannian_complex_dimension": 20, "max_local_equivalence_orbit_complex_dimension": 16, "twisted_cubic_kernel_dimension": 4, "partially_conjugated_kernel_dimension": 6, "partially_conjugated_kernel_determinant": "16 - 16*I", "twisted_cubic_complement_invertible_determinant": 1}
+WINDOWS_JOB_PEAK {"process_commit_bytes": 49025024, "job_commit_bytes": 60448768}
+AGGREGATE_SAMPLED_CHARGE_PEAK_BYTES 316044416 WSL_RESIDENT_PEAK_BYTES 0 WINDOWS_RESIDENT_PEAK_BYTES 186044416
+EXIT three_dimensional_noncoordinate_support 0

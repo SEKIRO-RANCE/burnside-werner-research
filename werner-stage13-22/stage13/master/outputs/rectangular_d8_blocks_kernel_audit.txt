@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1020805120, "job_commit_bytes": 1059004416}
+EXPORTING RectangularBlocks8 declarations=1
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4226228224, "job_commit_bytes": 4268335104}
+EXPORT_BYTES 66349104
+COMPARATOR_BEGIN RectangularBlocks8 limit_bytes=6442450944
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=252512 COMPARATOR_SECONDS=27.42
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN RectangularBlocks8
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=350888 DEFAULT_KERNEL_SECONDS=27.15
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN RectangularBlocks8
+WINDOWS_JOB_COMMIT_CAP_BYTES 6442450944
+WINDOWS_JOB_PEAK {"process_commit_bytes": 240349184, "job_commit_bytes": 250687488}
+NANODA_EXIT 0 NANODA_SECONDS=15.8965315
+STAGE13_BATCH_PASS RectangularBlocks8 declarations=1 kernels=Comparator,Default,Nanoda

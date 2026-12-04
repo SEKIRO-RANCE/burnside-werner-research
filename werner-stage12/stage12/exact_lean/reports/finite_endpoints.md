@@ -46,11 +46,11 @@ $$
 
 ## 复跑
 
-从 `D:/math/werner_k4` 执行。Conda 是 Python 环境管理器。这里复用已有符号计算环境 `jijin`。
+从研究项目根目录执行。Conda 是 Python 环境管理器。这里复用已有符号计算环境 `jijin`。
 
 ```powershell
-$base = 'Y:/miniconda/python.exe'
-$python = 'Y:/miniconda/envs/jijin/python.exe'
+$base = '<path-to-base-python>'
+$python = '<path-to-jijin-python>'
 foreach ($d in 8,29) {
     & $base -B stage11/master/scripts/measure_windows.py --bytes 8589934592 -- $python -B stage12/exact_lean/scripts/endpoint_algebraic_certificate.py "stage12/exact_lean/outputs/endpoint_exact_$d.json"
     & $base -B stage11/master/scripts/measure_windows.py --bytes 8589934592 -- $python -B stage12/exact_lean/scripts/endpoint_bracket.py "stage12/exact_lean/outputs/endpoint_bracket_$d.json"

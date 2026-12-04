@@ -1,0 +1,8 @@
+HISTORICAL_CHALLENGE_SIGNATURE_TEXT_MATCH 1
+DECLARATION_UTF8_BYTES 332
+theorem npt_bound_entanglement_d5_historical_uncond :
+    rectangularAlpha5 < -(1 : ℝ) / 5 ∧
+      IsState (rhoW 5 rectangularAlpha5) ∧ IsNPT (rhoW 5 rectangularAlpha5) ∧
+      MainA 5 rectangularAlpha5 ∧
+      ∀ α : ℝ, rectangularAlpha5 ≤ α → α ≤ 1 →
+        ∀ k : ℕ, 1 ≤ k → IsUndistillable 5 k α

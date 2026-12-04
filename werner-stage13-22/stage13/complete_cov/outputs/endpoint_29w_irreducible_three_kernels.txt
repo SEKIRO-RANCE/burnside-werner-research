@@ -1,0 +1,21 @@
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 1019715584, "job_commit_bytes": 1059377152}
+EXPORTING EndpointIrreducible29w declarations=1
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 4804632576, "job_commit_bytes": 4853026816}
+EXPORT_BYTES 146478540
+COMPARATOR_BEGIN EndpointIrreducible29w limit_bytes=10737418240
+Running Lean default kernel on solution
+Lean default kernel accepts the solution
+Your solution is okay!
+COMPARATOR_PEAK_KIB=426124 COMPARATOR_SECONDS=32.69
+COMPARATOR_EXIT 0
+DEFAULT_KERNEL_BEGIN EndpointIrreducible29w
+Lean default kernel accepts the solution
+DEFAULT_KERNEL_PEAK_KIB=315976 DEFAULT_KERNEL_SECONDS=20.94
+DEFAULT_KERNEL_EXIT 0
+NANODA_BEGIN EndpointIrreducible29w
+WINDOWS_JOB_COMMIT_CAP_BYTES 8589934592
+WINDOWS_JOB_PEAK {"process_commit_bytes": 273588224, "job_commit_bytes": 283414528}
+NANODA_EXIT 0 NANODA_SECONDS=13.5304337
+STAGE13_COMPLETE_COV_BATCH_PASS EndpointIrreducible29w declarations=1
